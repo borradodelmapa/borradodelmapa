@@ -1,0 +1,151 @@
+{
+ "_revisa": {
+  "estado": "ℹ",
+  "como": "REVISOR DE IMAGEN (subagente nuevo, 26 nov 2026) sobre salida/viajeros-2-bird-vida-v44.mp4 (137 s, guion v8). Sustituye la revisión de la v42. Mirado: hojas a 1 fps con segundo impreso (scratchpad/rev44/hoja-01..06.jpg) contra el .srt ES; primeros 3 s a 10 fps (tira-inicio.jpg); mapa «tres» a 4 fps de 35 a 38 s (tira-tres.jpg); fotogramas grandes 18,6 · 21,6 · 26,6 · 60,6 · 70,6 · 101,6 · 115,2 s; tiempos.json, acta, informe, bird-vida.cjs (como texto) y ATRIBUCIONES. Los 3 ❌ de la v42 están resueltos (etiquetas del mapa «tres», AINU · JAPÓN a la izquierda, rótulo «DE SU LIBRO, 1879», W10 → W9). VEREDICTO: NO APTO DE IMAGEN todavía: 3 ❌ nuevos con arreglo a 0 € (M25 subtítulo de 101-103 s que se sale, M40 etiqueta «2 · LO CONTABA TODO» cortada, M15 avatar sobre la «V» de VIAJEROS). Lo demás, de Paco (M18, S1, Y14) y de publicación (P2…)."
+ },
+ "F9": {
+  "estado": "✅",
+  "como": "W10-anciana ya no sale. En 70-72 s va W9-mujer («Married Aino couple», Museo Nacional de Dinamarca, sin restricciones; ainu/fotos/ATRIBUCIONES.txt): mujer ainu con el tatuaje de los labios, foto antigua sin rótulo de fecha, coherente con «apuntó cómo vivían». W7-mujer (Tamoto Kenzō, años 1880) en 12-13 s. El resto es de Bird o de su época (Jackson 1873, grabados 1879-1891, fotos de China 1896, Seúl 1894, Fildes 1891 rotulado como cuadro). Ninguna foto es de otro sitio."
+ },
+ "F10": {
+  "estado": "✅",
+  "como": "No hay vídeo de archivo ajeno. Recreaciones con RECREACIÓN (i-lago 9 s, Jim 63-64 s, escalera 113-120 s; el clip del capítulo 1 lo lleva impreso). Rótulos de fuente y fecha coinciden con ATRIBUCIONES (DE SU LIBRO 1879, Jackson 1873, ainu 1880, Kurdistán 1891, China 1896, Fildes 1891)."
+ },
+ "P4": {
+  "estado": "✅",
+  "como": "Bird y Jim recreados llevan RECREACIÓN; no hay datos personales."
+ },
+ "S1": {
+  "estado": "❌",
+  "motivo": "Decide Paco: según el acta no hay ambiente real marcado (amb.real); no comprobado de oído por este revisor."
+ },
+ "S4": {
+  "estado": "✅",
+  "como": "Ningún sonido se presenta como real del lugar; no se simulan voces."
+ },
+ "M15": {
+  "estado": "✅",
+  "como": "v46: 0-0,1 s la carátula nueva a pantalla completa (Bird recreada, cara a toda la imagen); de 0,2 a 2,5 s caratula/serie-intro.png reducida y bajada, el avatar va arriba a la izquierda sobre el fondo negro, por encima del sello BORRADO DEL MAPA y de «VIAJEROS DEL MUNDO», sin tapar ninguna letra (scratchpad/rev46/inicio.jpg a 10 fps, f0.3, f1.2, f2.3). Persona en portada y primer fotograma."
+ },
+ "Y4": {
+  "estado": "✅",
+  "como": "v46: la carátula nueva (bird-vida-caratula-desafio.png) va en los fotogramas 0,0 y 0,1 s a pantalla completa (scratchpad/rev46/f0.0, f0.1): cara expresiva, contraste frío/naranja, «5 HOSPITALES» en naranja; el texto complementa el título."
+ },
+ "Y14": {
+  "estado": "❌",
+  "paco": "carátula nueva «desafío» con OK de Paco el 28 nov (textos-youtube.txt)",
+  "motivo": "Decide Paco: la carátula nueva lleva unas 11 palabras (ISABELLA BIRD / LA VIAJERA QUE / DESAFIÓ AL MUNDO / Y LEVANTÓ / 5 HOSPITALES), más de 3-4, y la cara es recreación (excepción L1). Paco le dio el OK el 28 nov; no hay arreglo de imagen."
+ },
+ "Y18": {
+  "estado": "✅",
+  "como": "Carátula nueva a tamaño completo (caratula/bird-vida-caratula-desafio.png): una protagonista muy cerca mirando a cámara, fondo oscuro, color y contraste altos, palabra fuerte «5 HOSPITALES» en naranja y resto en blanco; ningún texto pisa ojos ni boca (los textos van arriba y debajo de la barbilla). Sello BORRADO DEL MAPA arriba al centro. El número de palabras va en Y14 (decisión de Paco)."
+ },
+ "Y23": {
+  "estado": "✅",
+  "como": "Carátula nueva a 160 px (scratchpad/rev46/c160.png): se lee «VIAJEROS DEL MUNDO», «ISABELLA BIRD», «DESAFIÓ AL MUNDO» y «5 HOSPITALES»; las líneas pequeñas («la viajera que», «y levantó») casi no se leen. Alguien que no sabe nada entendería: «Isabella Bird, una viajera que desafió al mundo y levantó 5 hospitales». Es la historia del vídeo."
+ },
+ "N7": {
+  "estado": "✅",
+  "como": "Segundo a segundo casa con la voz. Mapa «tres» ahora: «1 · LA INVÁLIDA» (32-34 s), «2 · LO CONTABA TODO» (34-35,7 s, sobre «la que lo contaba todo») y «3 · LOS HOSPITALES» (36,8-37,5 s, sobre «y la de los hospitales»). Pueblos ainu/kurdos/coreanos con sus grabados y fotos, mapa pueblos con AINU · JAPÓN y COREA, grabado de las Rocosas con «acabaron siendo libros», barco 1854 Yorkshire→Canadá, Fildes con «inválida» y «cansada», Jackson con «más alto que el Teide», Jim con «forajido tuerto», ainu con «durmió en las casas de los ainu», W9 con «apuntó», Kurdistán con «casas junto a las mulas», fotos de China con «hacía sus propias fotos», retrato con la boda, mapa de los 5 hospitales con Cachemira/Amritsar/Seúl/China ×2, escalera con «¡con una escalera!», clip del capítulo 1 con «capítulo uno»."
+ },
+ "M18": {
+  "estado": "❌",
+  "motivo": "Decide Paco: el último plano antes de la tarjeta (127,9-133,6 s) es el clip de enlace del capítulo 1 (Bird de espaldas a caballo). Es de paso, no el más fuerte."
+ },
+ "M21": {
+  "estado": "✅",
+  "como": "Mirada a cámara en el grabado de Bird (2,5-9 s, 50-54 s, 121-123 s), Bird 1899 (23-28 s, 109-112 s), retrato de la boda (90-96 s) y Jim (63-64 s)."
+ },
+ "M24": {
+  "estado": "✅",
+  "como": "Planos de escala: grabado de montaña (57-58 s), pico Longs de Jackson (60-62 s), fotos del Yangtsé (82-87 s)."
+ },
+ "M26": {
+  "estado": "✅",
+  "como": "No hay oficio grabado: no aplica."
+ },
+ "M28": {
+  "estado": "✅",
+  "como": "Los cortes empiezan resueltos; los oscuros son fundidos a propósito (datoFuerte; 31, 59, 89, 121 s) y la tarjeta en 133 s. La escalera (113-120 s) es recreación sin medio gesto en el primer fotograma."
+ },
+ "M35": {
+  "estado": "✅",
+  "como": "El grabado de Bird entra en 2,55 s con ISABELLA BIRD y el nombre suena hacia 5,5 s; Jim entra con «forajido tuerto»."
+ },
+ "M36": {
+  "estado": "✅",
+  "como": "No hay plano de reacción real: no aplica."
+ },
+ "M37": {
+  "estado": "✅",
+  "como": "Alterna mapas animados (4), grabados, fotos de época, cuadro, retratos, recreaciones y dos vídeos. Repite retratos porque solo hay tres reales (informe M3)."
+ },
+ "M40": {
+  "estado": "✅",
+  "como": "v46: mapa «tres» mirado de 31 a 38 s a 4 fps (scratchpad/rev46/m40.jpg): el globo con «TRES PARTES 1831-1904» abre el bloque como plano general; «1 · LA INVÁLIDA» (32-34,5 s), «2 · LO CONTABA TODO» (34,5-35,5 s) y «3 · LOS HOSPITALES» (36,5-37,7 s) se leen enteros y sobre su punto. Los planos generales de los demás bloques no cambian respecto a la v45 (solo cambió la portada)."
+ },
+ "M43": {
+  "estado": "✅",
+  "como": "La voz acaba en 132,3 s y el clip sigue sin voz hasta 133,6 s antes de la tarjeta."
+ },
+ "M44": {
+  "estado": "✅",
+  "como": "No hay entrevistas: no aplica."
+ },
+ "M47": {
+  "estado": "✅",
+  "como": "No hay tomas de Bird sonriendo en el material."
+ },
+ "M48": {
+  "estado": "✅",
+  "como": "Jim tuerto sale con «forajido tuerto»; la escalera se explica en la misma frase."
+ },
+ "M10": {
+  "estado": "✅",
+  "como": "Subtítulos hacia 560-600 px de 960 (≈1.150 de 1.920), fuera de la zona de botones; rótulos y cifras arriba."
+ },
+ "M25": {
+  "estado": "✅",
+  "como": "v46: de 101 a 103,5 s a 4 fps (scratchpad/rev46/m25.jpg) el subtítulo va en dos líneas, «uno en Cachemira» / «con el nombre de él,», centrado, dentro de la imagen y cortado por sentido. Igual que en la v45."
+ },
+ "Y3": {
+  "estado": "✅",
+  "como": "Título nuevo «Mujeres viajeras: medio mundo SOLA para contarlo todo 🇬🇧» (textos-youtube.txt) frente a la carátula «ISABELLA BIRD / LA VIAJERA QUE DESAFIÓ AL MUNDO Y LEVANTÓ 5 HOSPITALES»: no repiten ninguna frase; el reparto se cumple (carátula = 5 HOSPITALES y la cara; título = SOLA y contarlo todo, con la búsqueda «mujeres viajeras» a la izquierda). Comparten la palabra «viajera(s)» (la palabra clave) y, de forma suelta, «mundo» (medio mundo / desafió al mundo; además es el nombre de la serie): ⚠ menor, no es la misma frase."
+ },
+ "P2": {
+  "estado": "❌",
+  "motivo": "Publicación: sin textos-youtube.txt en bird-vida/ no se puede cruzar. Deben ir en la descripción: W. H. Jackson (LoC y NARA, DP), Luke Fildes («The Doctor», 1891, DP), Isabella Bird (grabados de «A Lady's Life in the Rocky Mountains», «Unbeaten Tracks in Japan», «Journeys in Persia and Kurdistan»; fotos de «The Yangtze Valley and Beyond»; «1894 seoul»; DP), «Torii by Isabella Bird» y «Ainu by Isabella Bird» (CC BY-SA 4.0), Tamoto Kenzō (W7, DP), Museo Nacional de Dinamarca (W9, sin restricciones) y los retratos de Bird (DP; Bird-manchu de G.P. Putnam's Sons, 1899)."
+ },
+ "P3": {
+  "estado": "❌",
+  "motivo": "Sin publicar todavía."
+ },
+ "P10": {
+  "estado": "❌",
+  "motivo": "Sin publicar todavía."
+ },
+ "P11": {
+  "estado": "❌",
+  "motivo": "Sin publicar todavía."
+ },
+ "Y1": {
+  "estado": "❌",
+  "motivo": "Sin publicar todavía."
+ },
+ "Y9": {
+  "estado": "❌",
+  "motivo": "Sin publicar todavía."
+ },
+ "Y17": {
+  "estado": "❌",
+  "motivo": "Sin publicar todavía."
+ },
+ "_avisos": {
+  "estado": "ℹ",
+  "como": "⚠ menores, sin bloquear: (a) «5 HOSPITALES» (26-27 s) pisa la frente y el pelo del retrato de 1899; los ojos quedan libres (f-26.6.jpg). (b) El rótulo de Jackson (60-61 s) toca el borde derecho sin margen. (c) 78 s: la foto del kurdo con fusil (persia-alijan) va sobre «las vacas y las ovejas», no es una casa; el plano anterior (Libasgun) sí lo es. (d) 0,2-1,8 s el subtítulo «Viajeros del mundo.» cruza la boca de la cara de la portada. (e) El mapa «pueblos» marca AINU y COREA pero no a los kurdos. (f) Las etiquetas 2 y 3 del mapa «tres» se apagan antes de que acabe su frase (35,7 s y 37,5 s): se entienden igual. (g) ULTIMA/ todavía guarda la exportación antigua con el título «viajó sola cuando era imposible». (h) v46: en el primer plano (0,2-2,5 s) la carátula reducida deja «Y LEVANTÓ / 5 HOSPITALES» hacia 1.600-1.780 px, dentro de la zona de botones de M10; en 0-0,1 s va a pantalla completa (portada para elegir). Ya pasaba igual con la portada «insensata» de la v45. (d) sigue: «Viajeros del mundo.» y «Capítulo dos.» cruzan la boca de la cara de 0,2 a 2,5 s."
+ },
+ "_revisado": {
+  "estado": "ℹ",
+  "como": "REVISOR DE IMAGEN (subagente nuevo, 28 nov 2026) sobre salida/viajeros-2-bird-vida-v46.mp4 (= v45 con la portada de la serie cambiada a la carátula «desafío» y título nuevo). Mirados: primeros 3 s a 10 fps, f0.0/0.1/0.3/1.2/2.3/2.6, carátula a tamaño completo y a 160 px, 101-103,6 s y 31-38 s a 4 fps (scratchpad/rev46/). Revisadas de nuevo M15, Y4, Y14, Y18, Y23, Y3, M25, M40. Sin ❌ de imagen nuevos; siguen los de Paco (M18, S1, Y14) y los de publicación (P2…). El resto de claves es de la revisión de la v44/v45."
+ }
+}

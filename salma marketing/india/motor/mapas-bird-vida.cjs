@@ -89,7 +89,7 @@ const ESC = {
   // v8: los pueblos que contó (Japón · Corea · China · Kurdistán)
   pueblos: { T: 7, f: t => { const u0 = easeIO(clamp((t - 0.3) / 5.5)), b = base([lerp(140, 50, u0), lerp(40, 36, u0)], 520), et = [[[142.5, 43], 'AINU · JAPÓN'], [SEUL, 'COREA'], [MIANZHOU, 'CHINA'], [[44, 37.5], 'KURDOS']];
     let s = ''; et.forEach(([p, n], i) => { const a = clamp((t - [0.4, 1.8, 3.2, 4.8][i]) / 0.35); const q = b.P(p); const o = { 'AINU · JAPÓN': [-28, -30, 'end'], 'COREA': [-28, 60, 'end'] }[n] || [0, 70, 'middle']; s += (q && q[1] > 600 ? pin(q, t, a) + etq(q, n, a, ...o, 42) : ''); });
-    return fin(marco(b.globe + b.land + s) + arriba('LO CONTABA TODO', '', clamp((t - 0.1) / 0.4), NAR, 430, 130)); } },
+    return fin(marco(b.globe + b.land + s)); } }, /* sin título arriba desde el 29 nov 2026: la franja «GUÁRDALO Y COMPÁRTELO» (P19) cae justo ahí; la parte 2 ya se nombra en el mapa «tres» */
   // v8: cinco hospitales (Cachemira · Amritsar · Seúl · dos en China)
   hospitales: { T: 7, f: t => { const b = base([95, 32], 650), et = [[[75.15, 33.73], 'CACHEMIRA', [-24, -30, 'end']], [[74.87, 31.63], 'AMRITSAR', [-24, 60, 'end']], [SEUL, 'SEÚL', [0, 70, 'middle']], [[105.97, 31.56], 'CHINA ×2', [0, 70, 'middle']]];
     let s = ''; et.forEach(([p, n, o], i) => { const a = clamp((t - 0.6 - i * 1.1) / 0.35); s += pin(b.P(p), t, a) + etq(b.P(p), n, a, ...o, 42); });

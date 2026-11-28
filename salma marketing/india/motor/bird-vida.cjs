@@ -19,13 +19,13 @@ const SALMA_C = { ...SALMA_DOC, vs: { stability: 0.0, similarity_boost: 1.0 } };
 const S = b => ({ who: 'salma', scene: true, sceneEnd: true, ...b });
 const cfg = {
   titulo: 'VIAJEROS DEL MUNDO · 2',
-  id: 'viajeros-2-bird-vida-v45' + (TT ? '-tiktok' : ''),
+  id: 'viajeros-2-bird-vida-v52' + (TT ? '-tiktok' : ''),
   nombre: ['Isabella Bird'],
-  out: B + '/salida', fotosSerie: B + '/fotos', ultima: B + (TT ? '/ULTIMA-tiktok' : '/ULTIMA'), ultimaNombre: 'mujeres-viajeras-viajo-sola-cuando-era-imposible',
+  out: B + '/salida', fotosSerie: B + '/fotos', ultima: B + (TT ? '/ULTIMA-tiktok' : '/ULTIMA'), ultimaNombre: 'mujeres-viajeras-recorrio-medio-mundo-sola-para-contar-como-vivian',
   look: 'portra', counter: 'RECREACIÓN', // F10/L1: cartel de esquina en las recreaciones; fotos, grabados, cuadros y mapas con real:true
-  portada: { png: B + '/caratula/bird-vida-caratula.png' },
+  portada: { png: B + '/caratula/bird-vida-caratula-desafio.png' },
   voices: { salma: SALMA_C }, voiceDb: { salma: -25 },
-  cardSecs: 3.5, kb: 0.8, seguir: { activo: true, texto: 'Si te está gustando, sígueme', seg: 20 },
+  cardSecs: 3.5, kb: 0.8, seguir: { activo: true, texto: 'GUÁRDALO Y COMPÁRTELO', en: 'cartas' },
   cardP1: 3.5, card: TT ? { l1: 'VIAJEROS DEL MUNDO', l2: 'SÍGUEME PARA MÁS', l3: '', l4: '', l5: '' } : { l1: 'VIAJEROS DEL MUNDO', l2: 'SUSCRÍBETE AL CANAL', l3: '', l4: '', l5: '' },
   descartes: {
     N10: 'serie «Viajeros del mundo» en formato de 2-3 min, como el capítulo 1 (excepción de Paco del 22 nov); pendiente de que Paco la confirme para la serie',
@@ -136,6 +136,11 @@ const cfg = {
       text: 'Su viaje con los ainu es el capítulo uno.',
       en: ['Her journey with the Ainu is chapter one.'],
       shots: [{ ...REAL, a: `FILE:${AB}/clips/caballo-v4.mp4`, sc: 'GP', rotulo: 'CAPÍTULO 1 · LOS AINU' }] }),
+    // P19 (Paco 28 nov: «Sí, genérala»): pregunta final de comunidad antes de la tarjeta
+    S({ id: 'pregunta-final', pause: 0.8,
+      text: '¿Qué viajera quieres que sea la siguiente?',
+      en: ['Which traveller do you want next?'],
+      shots: [{ ...REAL, a: ABF('Portrait_of_Isabella_Bird'), sc: 'PP' }, { ...REAL, a: ABF('Isabella_Bird'), sc: 'PM', from: 'quieres' }, { ...REAL, a: ABF('Bird-manchu'), sc: 'PP', from: 'siguiente' }] }),
   ],
 };
 build(cfg).catch(e => { console.error('FALLO:', e.message); process.exit(1); });

@@ -1,0 +1,232 @@
+{
+  "_revisado": "Revisor de guion (subagente nuevo), 26 nov 2026, sobre viajeros-2-bird-vida-v44 (guion v8, gancho C, 137 s, voz C). Leído: .srt ES y EN de la v44, acta e informe de reglas, bird-vida.cjs (como texto, sin ejecutar), guion v8, la revisión de la v42 y la biografía de Stoddart (hospitales p. 206, 219 y 325; gastos «to the uttermost»; casas kurdas con mulas, vacas y ovejas). VEREDICTO: APTO DE GUION. Los arreglos de la v42 están hechos y comprobados en el .srt (F4 cuatro frases, N20 Teide, M46 sub de la cifra). Sin ❌ con arreglo pendiente. Quedan las decisiones de Paco (N33/Y20 título, N23, L1, S6) y lo de publicación (Y15, Y21, P1, P8, P16, P17).",
+  "_guion_vs_montaje": "La voz montada (.srt ES) dice lo mismo que bird-vida.cjs. Respecto al guion v8 cambian las frases corregidas por el revisor de la v42 (rocosas «un pico más alto que el Teide», ainu «apuntó con todo detalle cómo vivían», kurdos «casas junto a las mulas, las vacas y las ovejas», hospitales «en recuerdo de los suyos…», minimo «Para poder dar a otros, gastaba lo mínimo en sí misma»). Son correcciones de dato que se le dicen a Paco al entregar (F3).",
+  "_subtitulos": {
+    "estado": "✅",
+    "como": "ES: 50 cues seguidos, sin huecos de palabras; las frases nuevas salen tal cual en el .srt (cues 25, 29, 31, 38-43). EN: una traducción por cada frase española en los 19 bloques, también las nuevas (Teide, «wrote down in great detail», «alongside mules, cows and sheep», «in memory of her loved ones», «To be able to give to others…»). El corte del subtítulo de 101-103 s que se sale de la imagen va en el revisor de imagen (M25)."
+  },
+  "_subtitulos_en_solape": {
+    "estado": "⚠",
+    "como": "Del motor general, no del guion: algunos cues EN acaban 0,05-0,13 s después de que empiece el siguiente. No bloquea; lo decide el chat del motor."
+  },
+  "L1": {
+    "estado": "❌",
+    "motivo": "Lo decide Paco. La excepción de recreaciones con IA es para Isabella Bird (ok-paco.json L1). En la v44 sigue i-jim-ojo (Jim Nugent, persona real, recreado; 63-64 s, «con un forajido tuerto»), sin frase de Paco que lo cubra. Lleva el cartel RECREACIÓN."
+  },
+  "L2": {
+    "estado": "✅",
+    "como": "Biografía de una viajera para la serie Viajeros del mundo, no el contenido de un país."
+  },
+  "L3": {
+    "estado": "✅",
+    "como": "Vida de una viajera por lugares concretos (Rocosas, Japón, Kurdistán, China, Cachemira, Marruecos): encaja en la serie (checklist 25 nov · 23:00)."
+  },
+  "F2": {
+    "estado": "✅",
+    "como": ".srt ES: ningún «yo» ni nada personal de Paco; todo en tercera persona."
+  },
+  "F4": {
+    "estado": "✅",
+    "como": "Comprobado en el .srt v44 contra Stoddart y la tabla de fuentes: hospitales «en recuerdo de los suyos» (p. 325: memorials of my husband, my parents, and my sister), Cachemira con el nombre de él (John Bishop Memorial, p. 206), India con el de su hermana (Henrietta Bird Hospital, Bias/Amritsar, p. 219), tres más en Corea y China (Seúl, Paoning-fu, Chow-fu) = cinco; «Para poder dar a otros, gastaba lo mínimo en sí misma» (recortaba sus gastos «to the uttermost» para dar); ainu «durmió en las casas… y apuntó con todo detalle cómo vivían» (Unbeaten Tracks in Japan); kurdos «casas junto a las mulas, las vacas y las ovejas» (carta de 1890: houses shared with mules, asses, cows, and sheep); pico Longs 4.346 m > Teide 3.715 m; boda a los 49 (1881) y muerte de John Bishop cinco años después (1886); 22 años en 1854, 64 en China, 69 en Marruecos 1901; muerte en 1904."
+  },
+  "N4": {
+    "estado": "✅",
+    "como": "Salma no huele, no prueba ni toca nada; lo vivido es de Bird."
+  },
+  "N6": {
+    "estado": "✅",
+    "como": "Cada frase es un hecho; el cierre manda al capítulo 1, sin moraleja."
+  },
+  "N12": {
+    "estado": "✅",
+    "como": "Sin saludo, sin «yo», frases cortas, la fuente dentro del relato («Un médico lo resumió así»)."
+  },
+  "N13": {
+    "estado": "✅",
+    "como": "Biografía narrada, no vídeo de destino: el formato por preguntas no aplica."
+  },
+  "N33": {
+    "estado": "❌",
+    "motivo": "Lo decide Paco: el título y la carátula son del 25 nov, del gancho anterior. «SOLA» sí sale en el s. 7,2 («recorrió medio mundo, sola»), pero «cuando era imposible» y «LA INSENSATA VIAJERA» no se dicen en ningún momento. Título propuesto que casa con el gancho C: «Mujeres viajeras: recorrió medio mundo SOLA con una misión 🇬🇧». Si Paco prefiere el de antes, se queda y se apunta su decisión en ok-paco.json."
+  },
+  "N14": {
+    "estado": "✅",
+    "como": "Tono de aventura, sin «trampa», «peligro», «ruina» ni dramatizar; la pedrada se cierra con «Y siguió»."
+  },
+  "F1": {
+    "estado": "✅",
+    "como": "bird-vida.cjs cita el guion v8, el gancho C elegido por Paco y sus órdenes («LA C», «SI CON MATERIAL REAL…»), con los descartes."
+  },
+  "G1": {
+    "estado": "✅",
+    "como": "Paco dijo «Sí, monta» al guion v8 (26 nov), gancho C incluido, y los 20 primeros segundos del montaje dicen lo del guion (filas 0-3: serie, misión, pueblos, cartas). Sígueme en el s. 20."
+  },
+  "G3": {
+    "estado": "✅",
+    "como": "El capítulo 1 empezaba «Mira esta isla del norte de Japón…»; este empieza «Viajeros del mundo. Capítulo dos.» y «Esta señora tan seria…»."
+  },
+  "G4": {
+    "estado": "✅",
+    "como": "En 20 s se sabe quién es (nombre en el s. 3,7-7,0) y por qué es insólita: sola por medio mundo con una misión, contar cómo vivían pueblos lejanos, cartas que acabaron en libros (s. 7,2-23,4); los cinco hospitales llegan en el 24,4."
+  },
+  "N2": {
+    "estado": "✅",
+    "como": "Fotograma 0 = carátula con la voz de la serie; en el s. 3,6 ya está la foto real de Bird."
+  },
+  "N9": {
+    "estado": "✅",
+    "como": "Gancho (misión, cartas, hospitales, pregunta) → tres partes → inválida → la que lo contaba todo → hospitales → giro (escalera a los 69) → muerte → capítulo 1."
+  },
+  "N15": {
+    "estado": "✅",
+    "como": "«Su vida tiene tres partes: la inválida, la que lo contaba todo… y la de los hospitales» (s. 31,9-38,3) y se cumplen en ese orden."
+  },
+  "N16": {
+    "estado": "✅",
+    "como": "La pregunta «¿Cómo llega a eso una niña a la que daban por inválida?» (s. 27,7) se responde: el viaje la curaba (Sansón), contaba lo que veía y con su dinero hizo hospitales."
+  },
+  "N27": {
+    "estado": "✅",
+    "como": "No es avance de un largo; cierra mandando al capítulo 1, ya publicado."
+  },
+  "M1": {
+    "estado": "✅",
+    "como": "Pieza de 2:15 de la serie (excepción N10 en la config) que sigue N9."
+  },
+  "M20": {
+    "estado": "✅",
+    "como": "El bloque humano es «boda» (humano, emocion calida, lluvia, sin música)."
+  },
+  "M32": {
+    "estado": "✅",
+    "como": "Recurso a valorar; no hay gesto de oficio que ralentizar."
+  },
+  "M33": {
+    "estado": "✅",
+    "como": "Recurso a valorar. Los saltos de lugar van con mapa o rótulo. Valoración: «boda» vuelve de China 1896 a 1881 sin marca; si se rehace el bloque, un rótulo «1881» en su primer plano lo aclara (0 €)."
+  },
+  "M39": {
+    "estado": "✅",
+    "como": "Jim sale una sola vez (bloque rocosas): no hay personaje que vuelva."
+  },
+  "M46": {
+    "estado": "✅",
+    "como": "La cifra «5 HOSPITALES» lleva ahora el sub «CACHEMIRA · INDIA · COREA · CHINA» (26-27 s): añade dónde. «THE INVALID AT HOME AND THE SAMSON ABROAD» e «ISABELLA BIRD 1831 – 1904» también añaden información."
+  },
+  "N1": {
+    "estado": "✅",
+    "como": ".srt ES: frases cortas; la más larga (hospitales) va en cuatro trozos."
+  },
+  "N3": {
+    "estado": "✅",
+    "como": "Un dato fuerte por bloque; datoFuerte en pregunta, sanson, china, hospitales y escalera."
+  },
+  "N11": {
+    "estado": "✅",
+    "como": "En la voz solo sale 1904; lo demás va con edades (22, 49, 64, 69) que marcan cada etapa."
+  },
+  "N17": {
+    "estado": "✅",
+    "como": "Pregunta antes del desarrollo: «¿Cómo llega a eso una niña…?»."
+  },
+  "N18": {
+    "estado": "✅",
+    "como": "Sin prueba social en la voz."
+  },
+  "N19": {
+    "estado": "✅",
+    "como": "De menos a más: Rocosas → ainu → Kurdistán → pedrada en China; y el giro final de la escalera."
+  },
+  "N20": {
+    "estado": "✅",
+    "como": "«subió un pico más alto que el Teide» (s. 60-63): la altura va con su comparación conocida. «cinco hospitales» va con el mapa de dónde están; las edades no necesitan comparación."
+  },
+  "N21": {
+    "estado": "✅",
+    "como": "Sin tramo práctico: no aplica."
+  },
+  "N23": {
+    "estado": "❌",
+    "motivo": "Lo decide Paco: aprobó el guion v8 con estas frases y no se quitan sin cambiar su texto: «Y recorrió medio mundo…» (s. 7,2), «Y con su dinero levantó cinco hospitales» (s. 24,4) y «Y siguió.» (s. 28,1, remate a propósito). «Y ella le dedicó hospitales» ya no está. Se le dice a Paco al enseñárselo."
+  },
+  "N24": {
+    "estado": "✅",
+    "como": "Dentro de cada parte la causa va antes que el efecto: enferma → barco → sana → «Sansón»; boda → muerte de él → hospitales → gastar lo mínimo para dar. Las partes van por tema, no por fecha (ver M33)."
+  },
+  "N26": {
+    "estado": "✅",
+    "como": "No hay cifra general frente a caso concreto."
+  },
+  "N28": {
+    "estado": "✅",
+    "como": "La acción (Rocosas, Japón, Kurdistán, China) y lo humano (boda, hospitales) van en tramos separados."
+  },
+  "N29": {
+    "estado": "✅",
+    "como": "Testimonios: el médico de Edimburgo (cita en pantalla) y Bird en sus cartas."
+  },
+  "N30": {
+    "estado": "✅",
+    "como": "Primero el contexto y luego el dato (pregunta tras los hospitales; edad antes de la pedrada)."
+  },
+  "N31": {
+    "estado": "✅",
+    "como": "Pedrada → «Y siguió»; muerte del marido → hospitales en recuerdo de los suyos; muerte de Bird → sus libros se siguen leyendo."
+  },
+  "N32": {
+    "estado": "✅",
+    "como": "1904 va con «ISABELLA BIRD 1831 – 1904» en pantalla; las etapas van con edades."
+  },
+  "S6": {
+    "estado": "❌",
+    "motivo": "Lo elige Paco: todavía no hay música (descarte S5: «sin música hasta que Paco la elija de oído»). Las marcas cambioTono, datoFuerte y humano están puestas."
+  },
+  "Y2": {
+    "estado": "✅",
+    "como": "El guion de dirección apunta el predictivo del 25 nov: «mujeres viajeras», «mujeres viajeras solas», «mujer viajera»."
+  },
+  "Y11": {
+    "estado": "✅",
+    "como": "Título y carátula los eligió Paco el 25 nov (ok-paco.json, Y13); su encaje con el gancho nuevo va en N33/Y20."
+  },
+  "Y15": {
+    "estado": "❌",
+    "motivo": "Falta textos-youtube.txt (no está en ULTIMA): se prepara en la publicación (ficha ④)."
+  },
+  "Y19": {
+    "estado": "✅",
+    "como": "Es una prueba, no una obligación; el título no va como «lo que se pierde»."
+  },
+  "Y20": {
+    "estado": "❌",
+    "motivo": "Lo decide Paco: mismo punto que N33. El gancho dice «sola» (s. 7,2) pero no «cuando era imposible»; la carátula «LA INSENSATA VIAJERA» no se oye. Título propuesto: «Mujeres viajeras: recorrió medio mundo SOLA con una misión 🇬🇧»."
+  },
+  "Y21": {
+    "estado": "❌",
+    "motivo": "Falta textos-youtube.txt. Para entonces: «Isabella Bird» y «Viajeros del mundo» escritos igual que en el capítulo 1 y en la voz."
+  },
+  "P1": {
+    "estado": "❌",
+    "motivo": "Falta textos-youtube.txt. Lleva recreaciones realistas (i-lago, i-jim-ojo, escalera): marca de contenido alterado en YouTube y TikTok, sin escribir «IA» en los textos."
+  },
+  "P8": {
+    "estado": "❌",
+    "motivo": "Falta textos-youtube.txt. Vídeo nuevo: no toca nada publicado."
+  },
+  "P16": {
+    "estado": "❌",
+    "motivo": "Falta textos-youtube.txt. Las 2-3 primeras líneas repiten la promesa del gancho C: recorrió medio mundo sola para contar cómo vivían pueblos lejanos y con su dinero levantó cinco hospitales."
+  },
+  "P17": {
+    "estado": "❌",
+    "motivo": "Falta textos-youtube.txt. Orden propuesto: #IsabellaBird → #MujeresViajeras → #historia."
+  },
+  "F3": {
+    "estado": "✅",
+    "como": "Paco dijo «Sí, monta» al guion v8 (26 nov) y el montaje dice lo del guion salvo las cinco frases corregidas por dato tras la revisión de la v42 (ver _guion_vs_montaje); se le dicen al entregar."
+  },
+  "P19": {
+    "estado": "✅",
+    "como": "v52 mirada en fotogramas: (1) franja de 16 a 25 s cada 0,5 s: entra a ~17,5 s y sale a ~22,5 s con «GUÁRDALO Y COMPÁRTELO» entero y legible, sin 📌, ♥ delante; debajo solo el globo sin título (AINU·JAPÓN/COREA quedan bajo la franja, sin solaparse) y luego el grabado de 1879 (la etiqueta «DE SU LIBRO, 1879» va más abajo, sin tocarla); no tapa caras ni subtítulos. (2) Final: pregunta «¿Qué viajera quieres que sea la siguiente?» en la voz (srt 51, 2:13,85-2:16,42) justo antes de la tarjeta (~137 s); tres imágenes distintas: retrato ~131,7-134,7 s (≈3,0 s), grabado ~134,7-135,6 s (≈1 s), foto de 1899 ~135,6-137,1 s (≈1,5 s), cortes medidos con detección de escena; ninguna fija pasa de 3,5 s; subtítulo legible sobre el grabado. (3) Comentario fijado en textos-youtube.txt: la misma pregunta arriba y «📌 Guárdalo para tu viaje y compártelo con quien iría contigo» al final, antes de los créditos de fotos."
+  }
+}
