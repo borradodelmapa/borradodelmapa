@@ -1,0 +1,240 @@
+{
+  "_meta": {
+    "video": "pueblos-cormoranes-short-v1 (borrador 23, 59,9 s)",
+    "revisor": "subagente nuevo F13, 28 nov 2026, ojos nuevos; todas las reglas repasadas otra vez contra el borrador 23.",
+    "miré": "revisor-guion.md; checklist (P19 y filas 28 nov 23:50/23:55/23:59 y 29 nov 00:20); .srt ES y EN, tiempos.json, informe de reglas y acta del motor del borrador 23; hoja 1 fps (E:/tmp-motor/corm/rev-guion23/hoja.jpg); config cormoranes-short.cjs (C27 sin rótulo, pan nuevo); textos-youtube.txt, ok-paco.json, acta-chat.txt; revisión del borrador 19."
+  },
+  "_extra": {
+    "estado": "✅",
+    "como": "Comprobado en acta-chat.txt: cabecera «borrador 23 (29 nov 2026)»; línea 3 con rondas de revisores 5-23 y el reencuadre de C27 (19-22 s, sin franja de P19 en el cuello, sin rótulo); G1, P19, S10 y N10 al día."
+  },
+  "L1": {
+    "estado": "✅",
+    "como": "cultura que se borra con dato (+100 → 11) y fuentes; sin exotismo; excepción oficio/pueblo anotada en el guion."
+  },
+  "L2": {
+    "estado": "✅",
+    "como": "no aplica: short de la serie Pueblos."
+  },
+  "L3": {
+    "estado": "✅",
+    "como": "historia detrás del lugar (Uji, Hitachi); tarjeta «MÁS PUEBLOS BORRADOS» al final (hoja, 56-57 s)."
+  },
+  "F2": {
+    "estado": "✅",
+    "como": "narra solo Salma, sin «yo» ni vivencias (.srt ES, 21 líneas; la 21 es la pregunta al espectador)."
+  },
+  "F4": {
+    "estado": "✅",
+    "como": "las 20 primeras líneas del .srt ES son las del borrador 19 (sin cambios en el 23) (mismas cifras y nombres, con fila en FUENTES); la línea 21 «¿Irías a Uji a verlo?» no trae datos. Rótulos («1.300 AÑOS», «600 AÑOS ANTES QUE LA ALHAMBRA», «+100 → 11», «5 HUEVOS · 2014 · UJI», «UTTY · 29 JUNIO 2014 · UJI», «12 · TODOS NACIDOS EN UJI», «MARIKO SAWAKI · MAESTRA DE UJI · 2010») con fila. Carátula sin bandera; la descripción dice que es China."
+  },
+  "N4": {
+    "estado": "✅",
+    "como": "Salma no huele, prueba ni toca nada; ningún hallazgo inventado."
+  },
+  "N6": {
+    "estado": "✅",
+    "como": "sin moraleja: cierra con dato («es el único sitio de Japón donde se hace», 50,2-52,8 s) y la pregunta de P19 (53,1-55 s)."
+  },
+  "N12": {
+    "estado": "✅",
+    "como": "abre con el gancho, sin saludo; frases cortas; datos con fuente dentro del relato."
+  },
+  "N13": {
+    "estado": "✅",
+    "como": "no aplica: short de Pueblos."
+  },
+  "N33": {
+    "estado": "✅",
+    "como": "«Este cormorán pesca para una mujer» a 0,2 s con la maestra y el pájaro; «más de mil trescientos años» a 8,2-12 s con «1.300 AÑOS»; la historia (huevos, Utty, sin cuerda) antes del minuto."
+  },
+  "N14": {
+    "estado": "✅",
+    "como": "tono sin dramatizar; sin «trampa», «peligro» ni «ruina»; «Los pequeños, sí»; bloque utty sin música (informe N14-4). La pregunta final es de curiosidad, no de miedo."
+  },
+  "F1": {
+    "estado": "✅",
+    "como": "leída revisor-guion.md entera y P19; contrastado con .srt, tiempos, hoja y textos del borrador 23."
+  },
+  "G1": {
+    "estado": "✅",
+    "como": "gancho + promesa (0-15,6 s), mapa de 2,5 s (15,62-18,12), C27 (cormorán en la roca, sin rótulo) desde 18,1 s y a los 20 s la franja «GUÁRDALO Y COMPÁRTELO» con corazón (hoja 20-24 s), que sustituye al «sígueme» (P19); 20 s aprobados por Paco (ok-paco F3); acta-chat ya lo dice así."
+  },
+  "G3": {
+    "estado": "✅",
+    "como": "«Este cormorán pesca para una mujer» no repite la apertura de otros shorts de Pueblos."
+  },
+  "N2": {
+    "estado": "✅",
+    "como": "desde 0,2 s la maestra con el cormorán, en movimiento (hoja)."
+  },
+  "N9": {
+    "estado": "✅",
+    "como": "gancho → promesa → mapa → origen → antes → pico (2014, cinco) → utty → cierre con dato → pregunta → silencio 0,75 s → tarjeta (tiempos.json y hoja)."
+  },
+  "N15": {
+    "estado": "✅",
+    "como": "promesa concreta tras el gancho: «Sus maestros creían que en cautividad no ponían huevos» (11,97-15,54 s)."
+  },
+  "N16": {
+    "estado": "✅",
+    "como": "bucle abierto a los 12-15 s (¿ponen huevos?), cerrado en el pico (30,6-35 s) y rematado en el cierre (sin cuerda)."
+  },
+  "N27": {
+    "estado": "✅",
+    "como": "no es avance de un largo; tarjeta con «Mira el vídeo relacionado»."
+  },
+  "M1": {
+    "estado": "✅",
+    "como": "short: gancho → mapa → desarrollo → pico datoFuerte → cierre → pregunta → silencio 0,75 s → tarjeta (tiempos.json)."
+  },
+  "M20": {
+    "estado": "✅",
+    "como": "no aplica a shorts."
+  },
+  "M32": {
+    "estado": "✅",
+    "como": "recurso a valorar; velocidad real, no hace falta cámara lenta."
+  },
+  "M33": {
+    "estado": "✅",
+    "como": "saltos de lugar (Uji → mapa → Hitachi/Kushiro → Nagara → Uji) con cambio de bloque, mapa y rótulos."
+  },
+  "M39": {
+    "estado": "✅",
+    "como": "no aplica (largos); al volver a Uji la voz lo nombra («En 2014, en Uji»)."
+  },
+  "M46": {
+    "estado": "✅",
+    "como": "rótulos de énfasis añaden lugar/año y no repiten la frase (hoja)."
+  },
+  "N1": {
+    "estado": "✅",
+    "como": ".srt ES: frases cortas; la más larga (Hitachi, 18,3-24,7 s) se entiende de un tirón; la pregunta tiene 5 palabras."
+  },
+  "N3": {
+    "estado": "✅",
+    "como": "un dato por bloque colgado del hilo del huevo; 0,6 s de silencio antes del pico (informe S9)."
+  },
+  "N11": {
+    "estado": "✅",
+    "como": "no aplica (largos); en voz una sola fecha (2014)."
+  },
+  "N17": {
+    "estado": "✅",
+    "como": "ningún dato adivinable que pida pregunta; la pregunta final es la de P19, no de dato."
+  },
+  "N18": {
+    "estado": "✅",
+    "como": "sin prueba social en la voz."
+  },
+  "N19": {
+    "estado": "✅",
+    "como": "no hay listas."
+  },
+  "N20": {
+    "estado": "✅",
+    "como": "«1.300 AÑOS» con «600 AÑOS ANTES QUE LA ALHAMBRA» en pantalla; +100 → 11, 5 y 12 son cifras pequeñas y visualizables."
+  },
+  "N21": {
+    "estado": "✅",
+    "como": "sin tramo práctico en la voz; «Para ir» va en la descripción."
+  },
+  "N23": {
+    "estado": "✅",
+    "como": "ninguna de las 21 líneas del .srt ES empieza por Y, Pero, Entonces ni Además."
+  },
+  "N24": {
+    "estado": "✅",
+    "como": "causa antes que efecto: «Un nudo… le impide tragarse»; «Como no temen a las personas, … los sueltan sin cuerda»."
+  },
+  "N26": {
+    "estado": "✅",
+    "como": "caso concreto (este cormorán, esta mujer) antes de lo general; Utty antes de «doce»."
+  },
+  "N28": {
+    "estado": "✅",
+    "como": "datos duros (origen, antes, pico) separados del tramo emocional (utty)."
+  },
+  "N29": {
+    "estado": "✅",
+    "como": "sin testimonios."
+  },
+  "N30": {
+    "estado": "✅",
+    "como": "«Antes se pescaba así en más de cien lugares. Hoy, en once»: contexto antes de la cifra."
+  },
+  "N31": {
+    "estado": "✅",
+    "como": "tras el declive (+100 → 11) se dice cómo está hoy: doce nacidos en Uji y pesca sin cuerda."
+  },
+  "N32": {
+    "estado": "✅",
+    "como": "1.300 años con la Alhambra en pantalla; «antes… más de cien» sin época porque la fuente (SPF 2022) solo dice «かつて»; 2014 es reciente."
+  },
+  "S6": {
+    "estado": "✅",
+    "como": "música solo en origen-antes y cierre; nada en pico ni en utty (informe N14-4). Misma música que Mustang la misma semana: excepción de Paco (ok-paco S10). No escuchada por este revisor."
+  },
+  "P19": {
+    "estado": "✅",
+    "como": "(1) franja «GUÁRDALO Y COMPÁRTELO» sin 📌, con corazón, de 20 a 24 s (hoja), versión corta aprobada (ok-paco P19; checklist 29 nov 00:20). (2) pregunta con voz «¿Irías a Uji a verlo?» (.srt ES 53,11-55,04) justo antes del silencio y la tarjeta; recorte por N10 anotado en ok-paco. (3) comentario fijado: primera línea ya es la aprobada «¿Irías a Uji a ver cómo los sueltan sin cuerda? Te leo en comentarios 👇» y «📌 Guárdalo para tu viaje y compártelo con quien iría contigo» va antes de los créditos (textos-youtube.txt). (4) respuestas en 24 h: tarea diaria con OK de Paco, fuera del vídeo."
+  },
+  "Y2": {
+    "estado": "✅",
+    "como": "estudio-titulo.md: búsquedas predictivas ES/EN («pesca con cormoranes», «…en japon», «cormorant fishing japan/cruel»)."
+  },
+  "Y3": {
+    "estado": "❌",
+    "paco": "Decide Paco",
+    "motivo": "Decisión de Paco (ok-paco Y13 y F6-caratula). La búsqueda principal «pesca con cormoranes» no va a la izquierda del título (sí en descripción, etiquetas, archivo y hashtag), y carátula «PESCA PARA ÉL» y título «…pesca para el hombre…» cuentan lo mismo. El acta-chat ya lo pone ❌ decisión de Paco, 53 caracteres."
+  },
+  "Y11": {
+    "estado": "✅",
+    "como": "título y carátula aprobados por Paco (ok-paco Y13); el vídeo cumple lo que prometen (0,2 s y 8-12 s)."
+  },
+  "Y12": {
+    "estado": "✅",
+    "como": "estudio-titulo.md: 10 primeros ES y EN con visualizaciones, patrones y apartado de miniaturas con el porqué de la foto 17."
+  },
+  "Y13": {
+    "estado": "✅",
+    "como": "estudio-titulo.md: 3 propuestas ES con EN, la 1 elegida por Paco; ≤ 60 caracteres, mayúsculas y bandera."
+  },
+  "Y15": {
+    "estado": "❌",
+    "motivo": "aún no se puede: la entrada de blog y la Web Story con la misma carátula las hace 🌍 Web al programar."
+  },
+  "Y19": {
+    "estado": "✅",
+    "como": "regla PROBAR: el título no usa encuadre de pérdida y no hace falta."
+  },
+  "Y20": {
+    "estado": "✅",
+    "como": "lo que prometen título y carátula está en el gancho (0,2 s y 8,2-12 s). El «ÉL» de la carátula frente a la «mujer» de la voz no engaña: reparto decidido por Paco."
+  },
+  "Y21": {
+    "estado": "✅",
+    "como": "«Uji», «Kioto», «Japón», «Hitachi» iguales en voz (también la pregunta), rótulos, mapa, descripción, comentario y TikTok; EN «Uji/Kyoto/Japan»."
+  },
+  "P1": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: YouTube «alterado o sintético: NO»; TikTok etiqueta IA SÍ; ningún texto público dice «IA»."
+  },
+  "P8": {
+    "estado": "✅",
+    "como": "vídeo nuevo, no toca nada publicado."
+  },
+  "P16": {
+    "estado": "✅",
+    "como": "primeras líneas de la descripción repiten título y promesa del gancho con la keyword («la pesca con cormoranes tiene más de 1.300 años. Sus maestros creían…»)."
+  },
+  "P17": {
+    "estado": "✅",
+    "como": "ES «#PescaConCormoranes #Kioto #Japón», EN «#CormorantFishing #Kyoto #Japan», TikTok + «#Tradiciones»: de específico a genérico."
+  },
+  "G4": {
+    "estado": "✅",
+    "como": "no aplica: G4 es para biografías y series de viajeros; este short de Pueblos trata un oficio (pesca con cormoranes en Uji), no la vida de una persona. Aun así, a 0,2 s presenta a la maestra con su pájaro y el dato insólito (1.300 años)."
+  }
+}

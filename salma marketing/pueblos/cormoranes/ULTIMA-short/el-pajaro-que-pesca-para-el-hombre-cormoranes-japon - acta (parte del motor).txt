@@ -1,0 +1,44 @@
+ACTA DE CUMPLIMIENTO (F12) · pueblos-cormoranes-short-v1 · 28/11/2026, 23:23:25
+Parte automática del motor. El acta no está completa hasta que el chat rellena las 📋.
+🔎 LO COMPRUEBA EL MOTOR
+✅ N14 (9) ninguna foto fija pasa de 3,5 s: la más larga dura 3.3 s (6 fotos)
+✅ G2 el nombre suena en el segundo 0.6
+✅ M14 tarjeta final de 4 s, entera hasta el final (ningún vídeo crudo la empuja)
+✅ N10 dura 59.9 s (short: máximo 60)
+✅ F11 picos marcados: pico; ninguno seguido de otro
+❌ [S10] la pista SFX_fading-shoreline sale otra vez la misma semana: mustang-ep.cjs (fecha 2026-12-03)
+✅ M12 movimiento suave: cfg.kb = 1, sin barridos largos
+✅ M17 ningún tramo de más de 45 s sin bloque nuevo, rótulo o cifra
+⚠ M31 los cortes caen al final de una frase · avisos: ⚠ [M31] 4 cortes a mitad de frase (suele ser para que ninguna foto pase de 3,5 s, N14-9): promesa «años», antes «cien», utty «que los», cierre «sueltan»
+✅ M38 las duraciones de los planos varían dentro de cada bloque
+✅ M42 acercamiento y alejamiento alternados; ningún paneo seguido en la misma dirección
+⚙️ LO HACE EL MOTOR (T30)
+✅ M19 · S9 datoFuerte en pico: el plano aguanta un 30 % más y antes hay 0,6 s de silencio total
+✅ S7 el ambiente entra 0.17 s antes de cada corte
+· S8 respiro de la música antes del cambio de tono (ningún bloque marcado cambioTono)
+✅ N14 (4) bloque humano más lento y sin música: utty
+· N14 (10) zoom de énfasis en las advertencias (ningún bloque marcado advertencia)
+✅ N14 (11) la música baja 6 dB bajo el ambiente real (amb.real)
+✅ F7 hoja de planos numerada en ULTIMA; en calidad máxima, copia con fecha en VIDEOS-TERMINADOS
+· P14 se mide al exportar en calidad máxima (el resultado va al final del acta de ULTIMA)
+✅ M22 golpe del batok al fotograma exacto de cada cifra (elegido por Paco de oído)
+⚙️ LO HACE EL MOTOR (T29)
+✅ M30 la cifra entra 0.5 s después de decir su palabra (5 bloques con cifra)
+✅ M41 el rótulo entra 0.5 s después del corte de su bloque
+✅ M23 temperatura de color por bloque: g0 calida, promesa calida, origen fria, antes fria, pico fria, utty calida, cierre calida, pregunta calida
+✅ M27 fondo oscurecido en el plano pico: pico (uji.mp4)
+✅ M34 el ritmo se acelera al final de cada bloque: g0 plano 2 partido en 2.64 · 1.82 s | promesa plano 3 partido en 2.2 · 1.46 s
+Además, del informe: M2 M3 M4 M6 M7 M8 M9 M10 M11 M13 N5 S1 S2 S3 (ver «informe de reglas»).
+
+📋 LAS RELLENA EL CHAT (✅ con cómo se comprobó / ❌ con el motivo y qué se hizo), con la ficha de cada paso delante (docs/video-fichas/):
+① guion, título y carátula · ② material · ③ revisión del montaje · ④ publicación
+
+⚠ [M45] subtítulo corto, sin hueco para alargarlo: g0 «Un nudo en el cuello» 1.1 s de 1.4
+
+ℹ [S7] larga: origen: el ambiente del lugar nuevo entra en 17.12 s, corte en 18.12 s
+ℹ [S7] larga: antes: el ambiente del lugar nuevo entra en 23.11 s, corte en 24.11 s
+ℹ [S7] larga: cierre: el ambiente del lugar nuevo entra en 41.78 s, corte en 42.78 s
+ℹ [S7] larga: pregunta: el ambiente del lugar nuevo entra en 51.21 s, corte en 52.21 s
+ℹ [S12] subida: de 28.43 a 29.87 s, justo antes del silencio de S9
+
+✅ P14 1080x1920, 14.7 Mb/s (mínimo 1080 px y 10 Mb/s)

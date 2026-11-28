@@ -1,0 +1,107 @@
+{
+  "_revision": "Revisor de imagen (F13), subagente nuevo, 29 nov 2026, 0 €. BORRADOR 23: E:/tmp-motor/corm/borrador23/pueblos-cormoranes-short-v1.mp4 (59,9 s). Qué miré (E:/tmp-motor/corm/rev-imagen23/): hoja01-05.jpg (vídeo entero a 2 fps, hora y línea roja en y = 1.260), z-inicio.jpg (0-3 s a 10 fps), z-final.jpg (50-59,9 s a 4 fps), z-c27.jpg (17,4-24,8 s a 5 fps), f0 y f18.5-f24.5.jpg; más informe de reglas, ok-paco.json, acta-chat.txt y ATRIBUCIONES. SRT ES y tiempos.json idénticos a los del borrador 19: lo único que cambia es C27. Revisión del 19 rehecha y confirmada. C27 (18,1-21,2 s): el cormorán va ahora más abajo, sobre la roca; la franja P19 «GUÁRDALO Y COMPÁRTELO · BORRADO DEL MAPA» (desde 20,0 s, ≈ 330-540 px) queda en el agua, muy por encima de la cabeza, sin tocar cuello ni pico (f20.3.jpg); el subtítulo cruza solo el pecho/cuerpo, no la cabeza. Sin rótulo. Desde 21,2 s, Kushiro: la franja sigue encima de la cabeza sin tocarla. Nota P19 del 19 resuelta. El ❌ _extra P19 del informe es del revisor de guion (acta-chat), no de imagen. S10: excepción de Paco.",
+  "F9": {
+    "estado": "✅",
+    "como": "Todo es Japón: Uji, Kushiro, C27 (Phalacrocorax capillatus en un arrecife, Alpsdake, 2021), Nagara, grabados y mapa. La portada (0,0-0,1 s, río Li, China) tiene la excepción expresa de Paco, sin bandera ni «JAPÓN». Aviso: C27 ya no lleva rótulo y queda bajo «un acantilado de Hitachi»; Commons no dice que sea Hitachi, pero sí cormorán japonés salvaje sobre roca de costa, que es lo que dice la frase; ningún rótulo afirma un sitio falso."
+  },
+  "F10": {
+    "estado": "✅",
+    "como": "Rótulos: UJI · KIOTO · 2010, MARIKO SAWAKI · MAESTRA DE UJI · 2010, CORMORÁN JAPONÉS · KUSHIRO · 2012, RÍO NAGARA · POSTAL ANTIGUA, CORMORÁN SALVAJE · KUSHIRO · 2012. Los clips ajenos (Uji, Kushiro) llevan rótulo de lugar y fecha y licencia en ATRIBUCIONES. C27 es foto (no clip), CC BY-SA 4.0 Alpsdake en ATRIBUCIONES; desde el 23 va sin rótulo, a petición del montaje, para despejar la franja. Portada C35: Pexels."
+  },
+  "P4": {
+    "estado": "✅",
+    "como": "Ningún niño ni nadie en situación humillante. La única persona nombrada es Mariko Sawaki, con rótulo; el nombre viene de la descripción de Commons. En el trozo nuevo, el maestro sale de lejos y de noche, trabajando."
+  },
+  "S1": {
+    "estado": "✅",
+    "como": "Ambiente real bajo la voz (Uji y Kushiro); el ambiente de Uji entra 1 s antes del corte de la pregunta (S7, 51,21 s); la música solo en origen-antes y cierre, 6 dB bajo el ambiente real (N14-11)."
+  },
+  "S4": {
+    "estado": "✅",
+    "como": "El único sonido presentado como real es el de los vídeos de Commons (fuego, agua). Los efectos (batok, subida, ♥ de la franja) son de diseño, no fingen ser del lugar."
+  },
+  "M15": {
+    "estado": "✅",
+    "como": "Igual que en el 13: 0,0-0,1 s portada; desde 0,2 s la maestra de perfil, cabeza entera, con el pájaro en las manos y «Este cormorán pesca para una mujer» (z-inicio.jpg). Se lee como giro respecto a «PARA ÉL»."
+  },
+  "Y4": {
+    "estado": "✅",
+    "como": "La portada ocupa 0,0-0,1 s (z-inicio.jpg, f0.png): «PESCA PARA ÉL · LA INCREÍBLE HISTORIA DEL CORMORÁN», pescador con el cormorán de alas abiertas y sello BORRADO DEL MAPA. Sin bandera ni país por la excepción de Paco."
+  },
+  "Y14": {
+    "estado": "✅",
+    "como": "Sin cambios desde el 13: persona del oficio con la cabeza entera y el cormorán nítido, foto de día, texto legible a 160 px, sello arriba a la derecha; sin bandera por excepción de Paco; «pesca para» compartido con el título aprobado en Y13."
+  },
+  "Y18": {
+    "estado": "✅",
+    "como": "Sin cambios desde el 13: un protagonista y su pájaro juntos y de cerca; el texto ocupa el cielo sin tocar cara ni pájaro; sello BORRADO DEL MAPA."
+  },
+  "Y23": {
+    "estado": "✅",
+    "como": "Misma carátula que el 13 (corm-L.png). A 160 px se entiende «un viejo pescador asiático en una balsa con un pájaro negro de alas abiertas; el pájaro pesca para él»: es la historia del vídeo."
+  },
+  "N7": {
+    "estado": "❌",
+    "motivo": "Límite del material, para el acta (sin cambios desde el 13, salvo los tiempos). (a) Pico 29,1-36,3 s («En 2014, en Uji, una pareja puso cinco»): maestro asomado a la barca con las cuerdas hacia el agua, pero los cormoranes del recorte siguen casi negros y no hay imagen libre de los huevos. Intento posible sin garantía (no hecho): picoPlano: -1 en el bloque pico de cormoranes-short.cjs para quitar la viñeta fuerte M27. (b) Cierre 48,7-52,2 s: cormorán salvaje de Kushiro con su rótulo sobre «sin cuerda»: no hay imagen libre del ukai sin cuerda. (c) Utty 36,3-40,6 s: fuego, farolillos y barca sin pájaro: no hay imagen libre del huevo ni de Utty. Lo nuevo encaja: la pregunta «¿Irías a Uji a verlo?» va sobre barcas y farolillos de Uji, y en 53,5 s se ve al maestro con las cuerdas."
+  },
+  "M18": {
+    "estado": "✅",
+    "como": "Último plano antes de la tarjeta (≈ 55,2-55,9 s): el fuego de la barca de Uji sobre el agua (z-final.jpg, 7,25-7,75 = 55,25-55,75 s), el plano más luminoso del oficio. Aviso que sigue: los cormoranes junto a la barca apenas se ven."
+  },
+  "M21": {
+    "estado": "✅",
+    "como": "No hay plano de la maestra mirando a cámara con luz; sale de cerca en el gancho (0,2-2,8 s) y de frente en 40,6-42,6 s, lo mejor que hay."
+  },
+  "M24": {
+    "estado": "✅",
+    "como": "Plano abierto: postal del río Nagara con montes y barcas (C23, 24,1-26,8 s). No hay panorámica libre de Uji."
+  },
+  "M26": {
+    "estado": "✅",
+    "como": "Primer plano de las manos con cuerdas y pájaro (2,9-6,3 s). Aviso que sigue: de 6,5 a 7,3 s («Los pequeños, sí») la imagen queda casi negra."
+  },
+  "M28": {
+    "estado": "✅",
+    "como": "Cortes resueltos: 0,2 maestra · 2,84 manos · 7,3 grabado · 10,5 grabado 2 · 12,0 fuego · 15,6 mapa · 18,1 C27 (entra desde oscuro; a 18,2 s el cormorán ya está entero y nítido) · 21,2 Kushiro · 24,1 C23 · 26,8 C22 · 28,0 C30 · 29,1 barca · 36,3 fuego · 40,6 Mariko · 42,8 barca · 48,7 Kushiro · 52,2 pregunta (Uji, entra desde negro con farolillos y barca; a 53,5 s el maestro con las cuerdas) · 55,2 fuego · 56,0 tarjeta. Avisos que siguen: 45,8 s, un instante casi negro antes del fuego; y ≈ 52,0 y 55,0 s, dos fundidos breves a negro en la entrada y salida del bloque pregunta (el plano de Uji es muy oscuro)."
+  },
+  "M35": {
+    "estado": "✅",
+    "como": "La maestra sale en 0,2 s y en 40,6 s, antes de su rótulo y de «los maestros eran sus padres»."
+  },
+  "M36": {
+    "estado": "✅",
+    "como": "No hay plano de reacción real libre tras 5 HUEVOS."
+  },
+  "M37": {
+    "estado": "✅",
+    "como": "Se alternan clip, grabados, clip, mapa, foto, clip, postales, foto actual, clip, cifras (1.300 AÑOS, +100 → 11, 5 HUEVOS, UTTY, 12), la franja P19 y el clip nuevo de la pregunta."
+  },
+  "M40": {
+    "estado": "✅",
+    "como": "El mapa (Madrid → Japón → Hitachi y Uji, 15,5-18,0 s) abre el origen; la postal del Nagara abre «antes»; la barca con fuego y «UJI · KIOTO · 2010» abre la promesa; la pregunta se abre con barcas de Uji."
+  },
+  "M43": {
+    "estado": "✅",
+    "como": "La voz acaba en 55,04 s («¿Irías a Uji a verlo?»); de ≈ 55,1 a 55,9 s imagen sola del fuego en el agua; tarjeta desde ≈ 56,0 s."
+  },
+  "M44": {
+    "estado": "✅",
+    "como": "No hay entrevistas."
+  },
+  "M47": {
+    "estado": "✅",
+    "como": "La maestra no sonríe en ningún plano con luz del material; se usa el más cercano."
+  },
+  "M48": {
+    "estado": "✅",
+    "como": "Las cuerdas (12,5-15 s, 42,8-48,3 s) se resuelven con «los sueltan sin cuerda» (48,0-50,2 s)."
+  },
+  "M10": {
+    "estado": "✅",
+    "como": "Nada por debajo de 1.260 px en las 5 hojas. Mapa (15,6-18,1 s): «JAPÓN» y «LOS MAESTROS DEL CORMORÁN» por encima de la línea. Franja P19 ≈ 330-540 px, ahora sobre el agua de C27 sin tapar al pájaro. Subtítulos, rótulos, cifras y tarjetas, todos por encima."
+  },
+  "M25": {
+    "estado": "✅",
+    "como": "Ningún subtítulo pasa de 2 líneas (SRT y fotogramas); el nuevo «¿Irías a Uji a verlo?» es de una línea y dura 1,9 s. Avisos que siguen: «Un nudo en el cuello» 1,1 s (M45 del motor) y «el único sitio de Japón… capturarlos» se queda ≈ 0,4 s sobre la postal del Nagara (24,1-24,5 s)."
+  }
+}

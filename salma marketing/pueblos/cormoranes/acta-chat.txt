@@ -1,0 +1,86 @@
+ACTA DE CUMPLIMIENTO (F12) · «El PÁJARO que pesca para el hombre hace 1.300 años» · short 9:16 · borrador 23 (29 nov 2026)
+Hecha por 🎬 Vídeo contra docs/video-checklist.md (versión 25 nov 2026 · 13:00) y las fichas ①-④.
+Parte del motor: «<nombre> - acta (parte del motor).txt» e «informe de reglas». Revisores con ojos nuevos sobre este borrador: revision-guion.json y revision-imagen.json (rondas sobre los borradores 5, 7, 8, 9, 10, 13, 19 y 23; sus ❌ con arreglo se arreglaron). OKs de Paco con sus palabras: ok-paco.json. Desde el 19: la foto C27 (cormorán salvaje, 19-22 s) se reencuadró para que la franja de P19 no le cruce el cuello y va sin rótulo (es foto, no clip).
+Comprobado con: hojas de fotogramas cada 0,5-1 s, tiempos.json, .srt ES/EN, la config india/motor/cormoranes-short.cjs, fotos/ATRIBUCIONES.txt y las fuentes del guion de dirección (docs/pueblos-cormoranes-short-guion-direccion.md).
+✅ = se cumple (cómo se comprobó) · ❌ = no se cumple (por qué y qué se hizo) · ⏳ = pendiente de Paco o de otro chat · ⚠ = aviso.
+
+① GUION, TÍTULO Y CARÁTULA
+Y11 ✅ Título y carátula aprobados con el guion antes de la voz (ok-paco.json: Y13).
+Y2 · Y12 ✅ estudio-titulo.md: buscador predictivo (YouTube y Google, ES/EN) y los 10 primeros vídeos.
+Y13 ✅ Título «El PÁJARO que pesca para el hombre hace 1.300 años 🇯🇵» y carátula «PESCA PARA ÉL · LA INCREÍBLE HISTORIA DEL CORMORÁN»: Paco, «OK A LA CARATULA Y AL TITULO 1» (28 nov), tras estudiar títulos y miniaturas de los vídeos con más visitas (estudio-titulo.md y checklist 28 nov · 23:30).
+Y3 ❌ Decisión de Paco (Y13): carátula («PESCA PARA ÉL») y título («El PÁJARO que pesca para el hombre…», 53 caracteres) dicen lo mismo con otras palabras, y el título no lleva «pesca con cormoranes» a la izquierda: sigue el patrón de los títulos con más visitas.
+Y20 ✅ El título promete el pájaro que pesca para el hombre: es la primera frase del vídeo (0,2 s) y se ve en el gancho.
+Y19 ✅ El título no se plantea como pérdida.
+Y4 · M15 ✅ Portada en 0-0,2 s; la maestra en la portada y en el primer plano de vídeo.
+Y14 ❌ Excepción de Paco solo en este short (checklist 28 nov · 23:30): la carátula es un pescador con cormorán del río Li (China), foto libre de Pexels (Willian Justen de Vasconcellos), no de Japón, porque no hay foto libre así del ukai japonés. Va sin bandera ni país (F4). Color intenso, contraste alto, persona y pájaro enteros.
+Y18 ✅ Un protagonista (pescador) con su cormorán, texto en el lado libre (cielo), sin tapar caras, palabra fuerte en naranja, sello arriba a la derecha. Sin bandera (foto de China).
+Y23 ✅ A 160 px se lee «PESCA PARA ÉL» y se ven el pájaro con las alas abiertas y el pescador.
+L1 ⚠ Es un oficio, no un pueblo: entra en la serie como «los maestros de Uji». Sin exotismo, con datos y fuente.
+L3 ✅ Serie «Pueblos borrados del mapa».
+F2 ✅ Paco no ha estado: narra solo Salma, sin «yo».
+F4 ✅ Cada dato de la voz tiene fuente en el guion de dirección (Uda 2015 y 2022, Asociación de Turismo de Uji, BE-PAL 2026, National Geographic 2018, nippon.com 2017, culturehub 2023, souda 2024). Corregido tras los revisores: «se creía en 1.300 años» → «Sus maestros creían…»; «puso uno» → «puso cinco» (cinco huevos del 19 de mayo al 2 de junio de 2014; nació uno el 29 de junio); «en mayo» → «en 2014»; «todos nacidos en Uji». Lo que no se pudo confirmar (que Sawaki criara en persona a Utty) no va en la voz.
+N6 ✅ Cierra con un dato (único sitio de Japón donde se pesca sin cuerda), sin moraleja.
+N4 · N12 ✅ Crónica, Salma no toca ni huele.
+N7 ✅ Revisado plano a plano por el revisor de imagen. El metraje de Uji (2010) nunca se presenta como Utty ni como la pareja de 2014: las cifras dicen la fecha y el lugar, y los rótulos, el año real.
+N13 · N33 ✅ Una idea por bloque; lo que promete el título llega en el primer minuto.
+F3 ✅ Guion v2 aprobado por Paco («Sí, adelante»). Después, cambios de texto solo para ajustarse a las fuentes (arriba, F4).
+G1 ✅ 20 primeros segundos en el guion; a los 20 s, la franja «GUÁRDALO Y COMPÁRTELO» (P19), sobre los cormoranes salvajes.
+N2 ✅ Movimiento y persona desde el fotograma 1.
+G3 ✅ Apertura distinta de los otros shorts de Pueblos.
+N15 ✅ Promesa concreta: «Sus maestros creían que en cautividad no ponían huevos».
+N16 ✅ El bucle del huevo se abre a los ~13 s y se cierra en el pico y el cierre.
+M1 · N9 ✅ Gancho → promesa → mapa → origen → antes/hoy → pico → humano → cierre → tarjeta.
+N14 (1)(2)(5)(6)(7) ✅ Sin alarmismo: el nudo se explica con su matiz («Los pequeños, sí»).
+M20 · M39 ✅ No aplican a shorts.
+M40 ✅ Mapa de Japón con Uji y Hitachi antes de Hitachi.
+M48 ✅ El nudo del cuello se ve antes de explicarlo.
+M35 ✅ La maestra entra con su rótulo en «que los maestros eran sus padres».
+M32 · M33 ✅ Velocidad real; fundido al cambiar de lugar.
+N1 N3 N23 N17 N19 N20 N26 N30 N24 N28 N29 N31 N21 N11 N18 ✅ (revisor de guion). N32 ✅ «1.300 AÑOS · 600 AÑOS ANTES QUE LA ALHAMBRA».
+
+② MATERIAL
+F9 ✅ Fotos revisadas una a una (hoja de contactos); fuera los clips de Pexels de garzas y barcas, los de Dali (384×288) y la sesión de fotos de Yangshuo (otro hilo).
+F10 ✅ Solo licencias libres: Lens on Japan (Commons, CC BY 3.0), Junichi Kubota (Commons, CC BY 3.0), fotos de Commons (dominio público, CC BY, CC BY-SA). Cada clip con rótulo de lugar y año real (UJI · KIOTO · 2010; CORMORÁN JAPONÉS · KUSHIRO · 2012; CORMORÁN SALVAJE · KUSHIRO · 2012).
+⚠ No hay imagen libre del huevo, de Utty, del acantilado de Ishihama ni de la pesca sin cuerda de Uji. Qué se hizo: barca y cormoranes de Uji (2010) con cifra de fecha bajo el huevo y Utty; cormoranes japoneses salvajes (Kushiro, Jogashima) bajo «acantilado» y «sin cuerda», con su rótulo, sin decir que sean esos pájaros. Wikimedia bloqueó (429) parte de las descargas: faltan C09-C16, C18-C20, C26, C28.
+P4 ✅ Adultos; la maestra se nombra porque la fuente (descripción de Commons y prensa) da su nombre y es figura pública de Uji.
+P2 ✅ Autor y licencia de cada pieza en fotos/ATRIBUCIONES.txt y en la descripción.
+F6 ✅ Imagen de cada frase aprobada con la hoja frase → imagen (ok-paco.json). La hoja de contactos va con este borrador.
+M21 · M47 ⚠ La maestra no mira a cámara en ningún plano nítido; en «sus padres» se le ve la cara (2010, 720p).
+M26 ✅ Primer plano de las manos sacando el pez (2,8-7 s). ⚠ Está oscuro: es de noche, a la luz del fuego.
+M36 · M44 ✅ Sin reacción real ni entrevistas en el material.
+M24 ⚠ No hay plano de asombro sostenido: el material abierto (postal del Nagara, ukai de Gifu) no aguanta 3,5 s sin cifra. Va al acta.
+S1 ✅ Sonido real: el del propio vídeo de Uji (fuego, agua, voces) y el del cormorán de Kushiro, sin música encima (motor/sfx/uji-ukai-real.mp3, kushiro-cormoran-real.mp3, sacados de los vídeos CC BY). ⏳ Paco confirma de oído que no lleva música.
+S4 ✅ Nada creado se presenta como sonido real.
+S5 ⏳ La música la elige Paco de oído (provisional: fading-shoreline).
+S6 ⏳ Tempo, cuando Paco elija la música.
+
+③ REVISIÓN DEL MONTAJE
+F13 ✅ Los dos revisores, subagentes nuevos, pasan sobre este borrador; sus ❌ de las rondas anteriores se arreglaron.
+P5 ✅ Informe del motor sin ❌ propios.
+F12 ✅ Esta acta + la parte del motor.
+M28 ✅ El gancho empieza con la cabeza de la maestra entera.
+M18 ✅ Último plano antes de la tarjeta: fuego y dos cormoranes en el agua.
+M37 ✅ El pico alterna grabado, postal, foto de hoy y vídeo.
+M10 · M25 ✅ Nada baja de 1.260 px (en el borrador 10 se subieron los textos del mapa); dos líneas como máximo. ⚠ «Un nudo en el cuello» dura 1,1 s (M45, lo avisa el motor: no hay hueco).
+M14 · M43 ✅ Silencio de 0,75 s y tarjeta de 4 s.
+Cabezas (22 nov) ✅ La maestra con la cabeza entera en gancho, carátula y «sus padres».
+M3 ⚠ El vídeo de Uji sale en 9 planos: es el único vídeo libre del ukai con persona; cada plano es un trozo distinto.
+M2 ⚠ Avisos del motor: planos cortos de vídeo (1,5-1,8 s) y la foto de Gifu de 1 s, marcados por la voz.
+N25 ⏳ Entonación: la valida Paco de oído.
+F8 ✅ Paco corrige y se remonta; nunca «arreglado».
+
+④ PUBLICACIÓN (textos-youtube.txt)
+P14 ⏳ Calidad máxima al exportar (el borrador sale por debajo de 10 Mb/s).
+Y7 ✅ Nombre: el-pajaro-que-pesca-para-el-hombre-cormoranes-japon.mp4.
+P6 · P16 · Y5 ✅ Paquete completo; la descripción abre con la promesa.
+P9 ✅ Datos de viaje con fecha (noviembre de 2026) y aviso de confirmarlos (temporada, horario y precio del ukai de Uji).
+Y6 ✅ Short: sin capítulos. P17 ✅ #PescaConCormoranes → #Kioto → #Japón. Y8 ✅ Etiquetas.
+Y21 ✅ Ningún vídeo previo del canal sobre cormoranes.
+P18 ✅ Comentario fijado con pregunta y autores. N18 ✅ Sin prueba social.
+Y10 ✅ Paquete EN y .srt EN entero. ⚠ Tres solapes de menos de 0,15 s en el .srt EN: se recortan al exportar.
+P1 ✅ YouTube: contenido alterado NO; TikTok: etiqueta de IA SÍ (voz de Salma).
+P19 ✅ Comunidad (Paco, 28 nov): franja «GUÁRDALO Y COMPÁRTELO» a los 20 s (versión corta aprobada por Paco, «Sí, así»: la frase larga no cabe); pregunta final con voz «¿Irías a Uji a verlo?» (acortada para N10: 59,9 s); comentario fijado con la pregunta arriba y «📌 Guárdalo para tu viaje y compártelo con quien iría contigo» antes de los créditos.
+S10 ❌ Excepción de Paco: misma música (fading-shoreline) que el short de Mustang del jue 3 dic («Misma música»; ok-paco S10 y checklist 29 nov · 00:40). No hay otra música aprobada.
+N10 ✅ 59,9 s con la tarjeta (el mapa pasa a 2,5 s y la pregunta final se acorta).
+Y15 ⏳ Blog y Web Story: los hace 🌍 Web al programar.
+P10 · P13 · Y1 · Y17 · P11 · P7 · P8 · P3 · P12 · P15 · Y9 ⏳ Fecha, hora, vídeo relacionado y registro: los fija Estrategia y se rellenan al programar.
