@@ -260,6 +260,10 @@ f.addEventListener("click",function(e){e.preventDefault();pon(ini);});
 document.addEventListener("click",function(e){var a=e.target.closest("a[data-t]");if(!a)return;e.preventDefault();pon(Number(a.dataset.t));});})();</script>
 `;
 // Vídeo horizontal (c.formato = '16:9'): a lo ancho encima del texto, no en la columna estrecha de los verticales. Va en la propia página para no cambiar el ?v= de las demás.
+// Short con carátula (Bird, cormoranes; 29 nov 2026): la carátula entera arriba y el título debajo, como en los largos (la regla vivía solo en CSS_16_9)
+const CSS_CAR = `<style>
+.bd-hero.car{min-height:0;display:block;background:none}.bd-hero.car>img{position:static;display:block;width:100%;height:auto;aspect-ratio:16/9}.bd-hero.car::after{display:none}.bd-hero.car .bd-hero-txt{padding:20px 16px 0}.pg .bd-hero.car .bd-title{color:var(--text-primary);text-shadow:none}.pg .bd-hero.car .bd-lead{color:var(--text-secondary)!important;text-shadow:none}
+</style>`;
 const CSS_16_9 = `<style>
 .bd-layout.h .bd-media{max-width:none}.bd-layout.h .bd-video{aspect-ratio:16/9}
 .pg .bd-cap a,.pg .bd-enlaces a,.pg .bd-ia a,.pg .bd-ficha a[data-t]{color:var(--accent);text-decoration:none;font-weight:600}.pg .bd-cap a:hover,.pg .bd-enlaces a:hover,.pg .bd-ficha a[data-t]:hover{text-decoration:underline}.pg .bd-ficha a[data-t] strong{color:var(--text-primary)}
@@ -347,7 +351,7 @@ ${c.fuentes.map((f) => `        <li><a href="${esc(f.u)}" target="_blank" rel="n
 
 ${ld}
 
-${HEAD_COMUN}${c.formato === '16:9' ? '\n' + CSS_16_9 : ''}
+${HEAD_COMUN}${c.formato === '16:9' ? '\n' + CSS_16_9 : c.caratula ? '\n' + CSS_CAR : ''}
 </head>
 <body class="pg">
 

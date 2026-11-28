@@ -163,4 +163,113 @@ module.exports = [
     ],
     cierre: 'Diario de grandes viajeros: viajeros que contaron lo que vieron, y lo que pasó después.',
   },
+  // Short 9:16 · T40 (encargo de Estrategia, 29 nov 2026) · montaje: salma marketing/pueblos/cormoranes (ULTIMA-short) · guion y fuentes: docs/pueblos-cormoranes-short-guion-direccion.md
+  // Textos: pueblos/cormoranes/textos-youtube.txt. YouTube mié 2 dic 2026 a las 16:00, TikTok a las 18:00. Las fotos de C01-C35 llevan su autor aquí (su ATRIBUCIONES.txt va con «|»).
+  {
+    orden: 168,
+    slug: 'el-pajaro-que-pesca-para-el-hombre-cormoranes-japon',
+    fecha: '2026-12-02',
+    serie: 'Pueblos borrados del mapa',
+    cap: 'Japón',
+    pais: 'Japón',
+    caratula: 'salma marketing/pueblos/cormoranes/caratula/corm-L.png', // carátula de YouTube (aprobada por Paco el 28 nov) = portada del blog y de la story (Y15)
+    titulo: 'La pesca con cormoranes en Japón: el pájaro que pesca para el hombre',
+    resumen: 'En Japón, la pesca con cormoranes tiene más de 1.300 años, y sus maestros creían que en cautividad no ponían huevos. En 2014, en Uji, una pareja puso cinco. De uno nació Utty, y con él la única pesca sin cuerda de Japón.',
+    video: 'pueblos-cormoranes.mp4',
+    realidad: 'Capítulo documental narrado por Salma con fotos y vídeos de Wikimedia Commons (autores al final). La portada es un pescador con su cormorán en el río Li, en Guilin (China), de Pexels; lo demás es de Japón. Los vídeos de Uji son de antes de 2010: ningún pájaro que se ve es Utty. No hemos estado en Uji: cada dato sale de las fuentes que citamos.',
+    creditosDe: 'salma marketing/pueblos/cormoranes',
+    creditosIds: [], // sin tiempos.json: todos los autores van en creditosExtra
+    creditosIntro: 'Fotos y vídeos de Wikimedia Commons y Pexels con licencia libre. Gracias a sus autores:',
+    atrFotos: {
+      'C29.jpg': { autor: 'Ludger Heide', lic: 'CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Cormorant_fishing_on_the_Nagara_River_-_Jul_7,_2025.jpg' },
+      'C30.jpg': { autor: 'Kenichi Inagaki', lic: 'CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Gifu_Nagaragawa_Ukai_xl.jpg' },
+      'C31.jpg': { autor: 'KKPCW', lic: 'CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Usyou_explaining_Ukai_to_customers_-_2.jpg' },
+      'C32.jpg': { autor: 'yellow_bird_woodstock', lic: 'CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:Phalacrocorax_capillatus_-head.jpg' },
+      'C05.jpg': { autor: 'Hide-sp', lic: 'CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Ukai_Gifu_Nagaragawa_Ukago_01.JPG' },
+      'C23.jpg': { autor: 'KITLV', lic: 'CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Ayu-fishing_by_cormorants._River_of_Nagara,_Gifu,_KITLV_1402369.tiff' },
+      'C24.jpg': { autor: 'KITLV', lic: 'CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Ayu-fishing_by_cormorants_river_of_Nagara,_Gifu,_KITLV_1402560.tiff' },
+      'C17.jpg': { autor: 'Utagawa Kunisada I y Utagawa Kuniteru II', lic: 'Dominio público', u: 'https://commons.wikimedia.org/wiki/File:Enjoying_Cormorant_Fishing,_Utagawa_Kunisada_I_and_Utagawa_Kuniteru_II,_1852,_print_-_Jordan_Schnitzer_Museum_of_Art,_University_of_Oregon_-_Eugene,_Oregon_-_DSC09325.jpg' },
+      'C27.jpg': { autor: 'Alpsdake', lic: 'CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Phalacrocorax_capillatus_on_the_reef.jpg' },
+      'C33.jpg': { autor: 'Klaus Rassinger y Gerhard Cammerer, Museum Wiesbaden', lic: 'CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Phalacrocorax_capillatus_MWNH_0529.JPG' },
+    },
+    creditosExtra: [
+      ['Portada: Willian Justen de Vasconcellos (Pexels), pescador del río Li, China', 'Licencia Pexels', 'https://www.pexels.com/photo/traditional-fisherman-with-cormorant-in-guilin-china-36398285/'],
+      ['Vídeo «Ujigawa Ukai» · Lens on Japan', 'CC BY 3.0', 'https://commons.wikimedia.org/wiki/File:Ujigawa_Ukai,_-2010%3F_a.ogv'],
+      ['Vídeo de cormorán japonés en Kushiro · Junichi Kubota', 'CC BY 3.0', 'https://commons.wikimedia.org/wiki/File:Phalacrocorax_capillatus_at_the_riviermouth_of_the_Shin-Kushiro,_-1_Jul._2012_a.webm'],
+      ['Grabado de 1852 · Utagawa Kunisada I y Utagawa Kuniteru II', 'Dominio público', 'https://commons.wikimedia.org/wiki/File:Enjoying_Cormorant_Fishing,_Utagawa_Kunisada_I_and_Utagawa_Kuniteru_II,_1852,_print_-_Jordan_Schnitzer_Museum_of_Art,_University_of_Oregon_-_Eugene,_Oregon_-_DSC09325.jpg'],
+      ['Postales antiguas del río Nagara · KITLV', 'CC BY 4.0', 'https://commons.wikimedia.org/wiki/File:Ayu-fishing_by_cormorants_river_of_Nagara,_Gifu,_KITLV_1402560.tiff'],
+      ['Ukai del río Nagara · Kenichi Inagaki', 'CC BY 4.0', 'https://commons.wikimedia.org/wiki/File:Gifu_Nagaragawa_Ukai_xl.jpg'],
+      ['Pesca en el río Nagara (2025) · Ludger Heide', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Cormorant_fishing_on_the_Nagara_River_-_Jul_7,_2025.jpg'],
+      ['Cormoranes japoneses en la roca · Alpsdake', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Phalacrocorax_capillatus_on_the_reef.jpg'],
+      ['Cabeza de cormorán del ukai · yellow_bird_woodstock', 'CC BY-SA 2.0', 'https://commons.wikimedia.org/wiki/File:Phalacrocorax_capillatus_-head.jpg'],
+      ['Maestro del ukai del río Kiso · KKPCW', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Usyou_explaining_Ukai_to_customers_-_2.jpg'],
+      ['Cestas de los cormoranes · Hide-sp', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Ukai_Gifu_Nagaragawa_Ukago_01.JPG'],
+      ['Huevos de cormorán japonés · Klaus Rassinger y Gerhard Cammerer, Museum Wiesbaden', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Phalacrocorax_capillatus_MWNH_0529.JPG'],
+    ],
+    fotos: { portada: 'C29.jpg', galeria: [
+      ['C30.jpg', 'El ukai del río Nagara, en Gifu, de noche.'],
+      ['C29.jpg', 'Un maestro y sus cormoranes en el río Nagara (julio de 2025).'],
+      ['C32.jpg', 'La cabeza de un cormorán del ukai, en Gifu.'],
+      ['C05.jpg', 'Las cestas donde viajan los cormoranes, en Gifu.'],
+      ['C23.jpg', 'Las barcas del ukai en el río Nagara, en una postal antigua.'],
+      ['C31.jpg', 'Un maestro del ukai del río Kiso, en Inuyama, con su cormorán.'],
+    ] },
+    cifras: [['1.300', 'Años de oficio en Japón'], ['+100 → 11', 'Lugares donde se pesca así'], ['12', 'Cormoranes nacidos en Uji']],
+    story: {
+      portadaSola: true, // la carátula corm-L es vertical y ya lleva su texto: va sola delante
+      portada: 'C29.jpg',
+      slides: [
+        { foto: 'C29.jpg', h: 'Pesca para el hombre', t: 'El cormorán lleva un nudo en el cuello: no puede tragarse los peces grandes. Los pequeños, sí.', credito: ['Ludger Heide', 'CC BY-SA 4.0'] },
+        { foto: 'C17.jpg', h: '1.300 años', t: 'Así de antiguo es el oficio en Japón. Este grabado es de 1852.', credito: ['Utagawa Kunisada I y Utagawa Kuniteru II', 'Dominio público'] },
+        { foto: 'C24.jpg', h: 'De cien a once', t: 'Antes se pescaba así en más de cien lugares de Japón. Hoy quedan once.', credito: ['KITLV', 'CC BY 4.0'] },
+        { foto: 'C33.jpg', h: 'Cinco huevos', t: 'Sus maestros creían que en cautividad no ponían huevos. En 2014, en Uji, una pareja puso cinco. Nació uno: Utty.', credito: ['Museum Wiesbaden', 'CC BY-SA 3.0'] },
+        { foto: 'C32.jpg', h: 'Sin cuerda', t: 'Hoy hay doce Utty. No temen a las personas, y en Uji los sueltan sin cuerda: es el único sitio de Japón donde se hace.', credito: ['yellow_bird_woodstock', 'CC BY-SA 2.0'] },
+        { foto: 'C30.jpg', h: 'Todavía se pesca así', t: 'En once sitios de Japón, como este del río Nagara. El de Uji se ve de julio a septiembre, de noche y en barca.', credito: ['Kenichi Inagaki', 'CC BY 4.0'], salida: 'Leer la historia completa' },
+      ],
+    },
+    secciones: [
+      { h: 'Un nudo en el cuello', foto: ['C29.jpg', 'Pesca con cormoranes en el río Nagara, en Gifu (julio de 2025).'], p: [
+        'El cormorán pesca para el hombre. Lleva un nudo en el cuello: no puede tragarse los peces grandes, que se queda el maestro, pero los pequeños sí (National Geographic, 2018).',
+        'En japonés se llama **ukai**. Se pesca de noche, desde una barca con fuego en la proa, y el pez que se busca es el **ayu**.',
+      ] },
+      { h: 'Más de 1.300 años', foto: ['C17.jpg', 'Grabado de Utagawa Kunisada I y Utagawa Kuniteru II (1852): un paseo en barca para ver la pesca con cormoranes.'], p: [
+        'En Japón, el oficio tiene **más de 1.300 años**. Textos chinos de principios del siglo VII ya lo describen allí (nippon.com).',
+      ] },
+      { h: 'Un solo acantilado', foto: ['C27.jpg', 'Cormoranes japoneses salvajes sobre una roca de la costa.'], p: [
+        'Durante siglos, sus maestros creyeron que en cautividad **no ponían huevos** (Fundación Sasakawa para la Paz, 2022).',
+        'Casi todos los cormoranes del ukai se capturan salvajes en la costa de **Ishihama**, en Hitachi (Ibaraki), el único lugar de Japón donde está permitido. Desde allí se reparten a los sitios donde aún se pesca así (BE-PAL, 2026).',
+      ] },
+      { h: 'De más de cien a once', foto: ['C24.jpg', 'Pesca con cormoranes en el río Nagara, en una postal antigua.'], p: [
+        'Antes se pescaba así en **más de cien lugares** de Japón. Hoy quedan **once** (Fundación Sasakawa para la Paz, 2022; BE-PAL, 2026).',
+      ] },
+      { h: 'Cinco huevos', foto: ['C33.jpg', 'Huevos de cormorán japonés en la colección del Museo de Wiesbaden (no son los de Uji).'], p: [
+        'En **2014**, en el ukai del río **Uji** (Kioto), una pareja puso **cinco huevos** entre el 19 de mayo y el 2 de junio. Los incubaron y solo nació uno, el 29 de junio.',
+        'Lo llamaron **Utty** (ウッティー), un nombre elegido por concurso. Según la Asociación de Turismo de Uji, fue el primer cormorán de Japón nacido por incubación artificial, y creció creyendo que los maestros eran sus padres.',
+      ] },
+      { h: 'Sin cuerda', foto: ['C31.jpg', 'Un maestro del ukai del río Kiso, en Inuyama, explica el oficio con su cormorán.'], p: [
+        'Desde entonces nacen más cada año: hoy hay **doce**, y todos se llaman Utty. Como no temen a las personas, en Uji se ha recuperado el **hanachi ukai**: los sueltan sin cuerda y vuelven cuando los llaman. Es el único sitio de Japón donde se hace.',
+        'Para el etnólogo **Shūhei Uda**, del Museo Nacional de Etnología de Japón, criarlos así será clave para que el oficio siga.',
+        'En Uji pesca **Mariko Sawaki**, la primera mujer maestra cormoranera de la ciudad.',
+      ] },
+    ],
+    ficha: [
+      '**Dónde:** el ukai del río Uji, en Uji (Kioto), junto a la isla de Tō-no-shima, donde viven los cormoranes.',
+      '**Cuándo:** de julio a septiembre, de noche y en barca (Asociación de Turismo de Uji). Se suspende con mal tiempo o si el río crece.',
+      '**Respeto:** pregunta antes de fotografiar de cerca a los maestros.',
+    ],
+    nota: 'Datos de noviembre de 2026; la temporada, el horario y el precio cambian: confírmalos en la web de la Asociación de Turismo de Uji antes de ir.',
+    fuentes: [
+      W('Uda Shūhei: Ocean Newsletter n.º 357, Fundación Sasakawa para la Paz (2015)', 'https://www.spf.org/opri/newsletter/357_3.html'),
+      W('Uda Shūhei: Ocean Newsletter n.º 526, Fundación Sasakawa para la Paz (2022)', 'https://www.spf.org/opri/newsletter/526_2.html'),
+      W('Asociación de Turismo de Uji: el ukai del río Uji', 'https://www.kyoto-uji-kankou.or.jp/ukai-en.html'),
+      W('Asociación de Turismo de Uji: el hanachi ukai y Utty', 'https://www.kyoto-uji-kankou.or.jp/hanachi-ukai.html'),
+      W('Asociación de Turismo de Uji: folleto del ukai (2026)', 'https://kyoto-uji-kankou.or.jp/pdf/ukai-pamphlet2026.pdf'),
+      W('BE-PAL: los once lugares del ukai y la costa de Ishihama (2026)', 'https://www.bepal.net/archives/713440'),
+      W('National Geographic: la pesca con cormoranes (2018)', 'https://www.nationalgeographic.com/animals/article/ukai-comorant-fishing-japan-news'),
+      W('nippon.com: la pesca con cormoranes del río Nagara', 'https://www.nippon.com/en/articles/-/12654'),
+      W('Culture Hub Kyoto: los Utty de Uji (2023)', 'https://culturehub.kyoto/980'),
+      W('Uji News: Mariko Sawaki (2019)', 'https://uji-news.com/?p=4144'),
+    ],
+    cierre: 'Pueblos borrados del mapa: pueblos, oficios y costumbres que se están borrando, y cómo verlos con respeto.',
+  },
 ];
