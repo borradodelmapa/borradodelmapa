@@ -273,7 +273,7 @@ module.exports = [
     cierre: 'Pueblos borrados del mapa: pueblos, oficios y costumbres que se están borrando, y cómo verlos con respeto.',
   },
   // Short 9:16 · «Viajeros del mundo · 2» (P12/P15; Paco: «Sí, hazla», 29 nov 2026) · montaje: salma marketing/pueblos/bird-vida (ULTIMA, v52)
-  // Textos y fuentes: pueblos/bird-vida/textos-youtube.txt y docs/bird-biografia-guion-v8.md (+ la tabla F4 de bird-biografia-guion-direccion.md). YouTube mar 1 dic 2026 a las 16:00.
+  // Textos y fuentes: pueblos/bird-vida/textos-youtube.txt y docs/bird-biografia-guion-v8.md (+ la tabla F4 de bird-biografia-guion-direccion.md). YouTube uskIvjNyo5o, mar 1 dic 2026 a las 16:00 (poner youtube: 'uskIvjNyo5o' SOLO cuando sea público).
   // Las recreaciones de Runway no se usan como fotos: todo lo de la entrada son grabados y fotos reales de Wikimedia Commons.
   {
     orden: 169,
