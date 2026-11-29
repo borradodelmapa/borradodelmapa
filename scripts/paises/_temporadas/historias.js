@@ -551,7 +551,6 @@ module.exports = [
     orden: 222,
     slug: 'wodaabe-concurso-de-belleza-para-hombres-gerewol-niger',
     variosPaises: true,
-    borrador: true, // hasta que Vídeo exporte el montaje final y Paco dé el OK a la entrada
     fecha: '2026-12-03',
     serie: 'Pueblos borrados del mapa',
     cap: 'Níger',
