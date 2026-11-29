@@ -544,4 +544,109 @@ module.exports = [
       W('ABC Color: la querella de 2014 en Argentina', 'https://www.abc.com.py/edicion-impresa/internacionales/garzon-apoya-querella-por-genocidio-contra-etnia-ache-1233028.html'),
     ],
   },
+  // Short 9:16 · Pueblos (encargo de 🎬 Vídeo, 29 nov 2026; P12/P15) · montaje: salma marketing/pueblos/wodaabe · guion y fuentes: docs/pueblos-wodaabe-short-guion-direccion.md
+  // Textos: pueblos/wodaabe/textos-youtube.txt. Fecha de YouTube: la pone Estrategia (pendiente). Sus ATRIBUCIONES.txt van con «|»: los autores, aquí en atrFotos.
+  // Fuera (sin fuente seria): «robo de esposas», edad de las juezas, premio al ganador. Sin niños ni juezas en primer plano (no consta su edad).
+  {
+    orden: 222,
+    slug: 'wodaabe-concurso-de-belleza-para-hombres-gerewol-niger',
+    variosPaises: true,
+    borrador: true, // hasta que Vídeo exporte el montaje final y Paco dé el OK a la entrada
+    fecha: '2026-12-03',
+    serie: 'Pueblos borrados del mapa',
+    cap: 'Níger',
+    pais: 'Níger',
+    caratula: 'salma marketing/pueblos/wodaabe/caratula/w-D.png', // carátula de YouTube (aprobada por Paco el 29 nov) = portada del blog y de la story (Y15)
+    titulo: 'Wodaabe: el concurso de belleza para hombres del Gerewol, en Níger',
+    resumen: 'Los wodaabe, pastores nómadas de Níger, celebran un concurso de belleza al revés: ellos se maquillan y ellas eligen. En el Gerewol bailan siete días y siete noches poniendo los ojos en blanco y enseñando los dientes.',
+    video: 'pueblos-wodaabe.mp4',
+    realidad: 'Capítulo documental narrado por Salma con un vídeo y fotos de Wikimedia Commons (autores al final). Las fotos son de 1997 y el vídeo de 2005; las vacas flacas del vídeo son de Senegal (2024), porque no hay fotos libres de Níger. No hemos estado en Níger: cada dato sale de las fuentes que citamos.',
+    creditosDe: 'salma marketing/pueblos/wodaabe',
+    creditosIds: [], // los autores van en atrFotos y creditosExtra
+    creditosIntro: 'Vídeo y fotos de Wikimedia Commons con licencia libre. Gracias a sus autores:',
+    atrFotos: {
+      'W01': { autor: 'Dan Lundberg', lic: 'CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:1997_273-13A_sky_boxes.jpg' },
+      'W03': { autor: 'Dan Lundberg', lic: 'CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:1997_274-24_Gerewol.jpg' },
+      'W05': { autor: 'Dan Lundberg', lic: 'CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:1997_274-29_Gerewol.jpg' },
+      'W06': { autor: 'Dan Lundberg', lic: 'CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:1997_274-5_Gerewol.jpg' },
+      'W08': { autor: 'Dan Lundberg', lic: 'CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:1997_275-27_Wodaabe_fashion.jpg' },
+      'W45': { autor: 'Dan Lundberg', lic: 'CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:Flickr_-_Dan_Lundberg_-_1997_%5E276-27A_Wodaabe_camp.jpg' },
+      'W46': { autor: 'Dan Lundberg', lic: 'CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:1997_277-2A_Wodaabe_leaving_camp.jpg' },
+      'W25': { autor: 'Angeline A. van Achterberg (ASC Leiden)', lic: 'CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File%3AASC_Leiden_-_van_Achterberg_Collection_-_02_-_92_-_Ch%C3%A2teau_1_(Chateau_d%27eau_1)%2C_le_quartier_de_nombreux_forgerons_et_vendeurs_de_bijoux_touaregs_et_wodaab%C3%A9s_-_Niamey%2C_Niger_-_27_d%C3%A9cembre_1996_-_11_janvier_1997.tif' },
+      'W44': { autor: 'Alfred Weidinger', lic: 'CC BY 2.0', u: 'https://commons.wikimedia.org/wiki/File%3AWodaabe_during_Gerewol%2C_Cure_Salee%2C_In-Gall%2C_Niger_(15380276990).jpg' },
+      'S01-skylab-1973.jpg': { autor: 'NASA, Skylab 3', lic: 'Dominio público', u: 'https://commons.wikimedia.org/wiki/File:Skylab_(SL)-3_-_East_Africa_View_-_Ravaged_by_Drought_(s73-35082).jpg' },
+    },
+    creditosExtra: [
+      ['Vídeo «Niger Foudouk Geerewol der Wodaabe Sept. 05» · Syydehaas Basel', 'CC BY 3.0', 'https://commons.wikimedia.org/wiki/File:Niger_Foudouk_Geerewol_der_Wodaabe_Sept._05-SD_(extrait).webm'],
+      ['Portada y fotos del Gerewol de 1997 · Dan Lundberg', 'CC BY-SA 2.0', 'https://commons.wikimedia.org/wiki/File:1997_274-29_Gerewol.jpg'],
+      ['Fotos de Agadez y Niamey (1996-1997) · Angeline A. van Achterberg (ASC Leiden)', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File%3AASC_Leiden_-_van_Achterberg_Collection_-_02_-_12_-_Deux_hommes_wodaab%C3%A9s_dehors_devant_un_mur_ajour%C3%A9_-_Agadez%2C_Niger_-_27_d%C3%A9cembre_1996_-_11_janvier_1997.tif'],
+      ['Gerewol en In-Gall (2014) · Alfred Weidinger', 'CC BY 2.0', 'https://commons.wikimedia.org/wiki/File%3AWodaabe_during_Gerewol%2C_Cure_Salee%2C_In-Gall%2C_Niger_(15380276990).jpg'],
+      ['Níger desde el Skylab 3 (1973) · NASA', 'Dominio público', 'https://commons.wikimedia.org/wiki/File:Skylab_(SL)-3_-_East_Africa_View_-_Ravaged_by_Drought_(s73-35082).jpg'],
+      ['Cebúes en Djilor, Senegal (2024) · Monicacomma', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Zebu_cattle_drinking_salt_water_-_Troupeau_de_z%C3%A9bus_approvisionnant_d%E2%80%99eau_sal%C3%A9e_-_G%C3%A9ttu_zebuus_yu_nan_doxum_xorom.jpg'],
+    ],
+    fotos: { portada: 'W05', galeria: [
+      ['W06', 'Concursantes del Gerewol en 1997. Según el fotógrafo, ganó el joven alto del centro.'],
+      ['W01', 'Desde lo alto del camello se ve el concurso por encima del público (Níger, 1997).'],
+      ['W08', 'Un hombre wodaabe vestido para la fiesta (Níger, 1997).'],
+      ['W45', 'Varios clanes wodaabe acampados para el Gerewol (1997).'],
+      ['W46', 'Wodaabe de viaje con su campamento (1997).'],
+      ['W44', 'Wodaabe al amanecer en el Gerewol de In-Gall, en 2014.'],
+    ] },
+    cifras: [['7', 'Días y noches de baile'], ['100.000', 'Wodaabe (estimación de 2001)'], ['1968-1974', 'La gran sequía']],
+    story: {
+      portadaSola: true, // la carátula ya lleva su texto: va sola delante
+      portada: 'W05',
+      slides: [
+        { foto: 'W05', h: 'Un concurso al revés', t: 'Los wodaabe celebran un concurso de belleza para hombres: ellos se maquillan y ellas eligen.', credito: ['Dan Lundberg', 'CC BY-SA 2.0'] },
+        { foto: 'W06', h: 'Siete días y siete noches', t: 'Cada septiembre, al acabar las lluvias, bailan en fila durante una semana para que los elijan.', credito: ['Dan Lundberg', 'CC BY-SA 2.0'] },
+        { foto: 'W03', h: 'Los ojos y los dientes', t: 'Ellas buscan ojos y dientes muy blancos y un hombre alto. Por eso abren los ojos al máximo y sonríen.', credito: ['Dan Lundberg', 'CC BY-SA 2.0'] },
+        { foto: 'W01', h: 'Ellas eligen', t: 'Juzgan mujeres jóvenes. A veces, el elegido acaba casado.', credito: ['Dan Lundberg', 'CC BY-SA 2.0'] },
+        { foto: 'S01-skylab-1973.jpg', h: 'Las sequías', t: 'Las de 1968-1974 y los años 80 mataron sus rebaños. Muchos se fueron a Niamey, a vender té.', credito: ['NASA, Skylab 3', 'Dominio público'] },
+        { foto: 'W44', h: 'Sigue vivo', t: 'En 2021, en In-Gall, los jóvenes volvieron a maquillarse para la fiesta.', credito: ['Alfred Weidinger', 'CC BY 2.0'], salida: 'Leer la historia completa' },
+      ],
+    },
+    secciones: [
+      { h: 'Un concurso al revés', foto: ['W05', 'Concursantes wodaabe cantan y bailan en el Gerewol (Níger, 1997).'], p: [
+        'Los **wodaabe** son pastores nómadas de vacas, un grupo de los fulani (o peul), que viven sobre todo en **Níger** y Chad.',
+        'Una vez al año celebran el **Gerewol**, un concurso de belleza al revés: los jóvenes se maquillan con mucho cuidado, y son las mujeres jóvenes quienes los juzgan.',
+      ] },
+      { h: 'Siete días y siete noches', foto: ['W06', 'La fila de concursantes del Gerewol en 1997.'], p: [
+        'Se celebra en **septiembre**, al acabar la estación de lluvias. El lugar más conocido es **In-Gall**, en el norte de Níger, durante la **Cure Salée**, la reunión anual de pastores tuareg y wodaabe.',
+        'La etnomusicóloga **Sandrine Loncke**, que lo estudió, lo cuenta así: dura «*sept jours et sept nuits*», siete días y siete noches. Los hombres bailan en fila, cogidos del brazo y de puntillas.',
+      ] },
+      { h: 'Los ojos y los dientes', foto: ['W03', 'Los concursantes presumen de lo blancos que tienen los ojos y los dientes (Níger, 1997).'], p: [
+        'Para los wodaabe, un hombre es guapo si es **alto** y tiene los **ojos y los dientes muy blancos**.',
+        'Por eso, al bailar, ponen los ojos en blanco, los abren al máximo y enseñan los dientes en una sonrisa enorme.',
+      ] },
+      { h: 'Ellas eligen', foto: ['W01', 'El público sigue el concurso, algunos desde el camello (Níger, 1997).'], p: [
+        'Juzgan **mujeres jóvenes**. Las fuentes no coinciden en cuántas son ni en cómo se las escoge, así que no damos un número.',
+        'Lo que sí coinciden en contar es que a veces el elegido acaba casado.',
+      ] },
+      { h: 'Las sequías', foto: ['S01-skylab-1973.jpg', 'Níger desde el Skylab 3 en agosto de 1973, en plena sequía (NASA).'], p: [
+        'Las grandes sequías del Sahel, la de **1968-1974** y la de mediados de los **años 80**, acabaron con muchos de sus rebaños.',
+        'Muchos wodaabe se fueron a trabajar a las ciudades. En **Niamey**, la capital, los hombres venden té, acarrean agua o trabajan de vigilantes, y vuelven al campo cuando terminan las lluvias.',
+      ] },
+      { h: 'Siguen bailando', foto: ['W44', 'Wodaabe en el Gerewol de In-Gall, en 2014.'], p: [
+        'Según una estimación de 2001 que recoge la antropóloga **Elisabeth Boesen**, son unos **100.000**.',
+        'En **2021**, en la Cure Salée de In-Gall, los jóvenes wodaabe volvieron a maquillarse para la fiesta.',
+      ] },
+    ],
+    ficha: [
+      '**Dónde y cuándo:** el Gerewol más conocido es el de In-Gall, en el norte de Níger, en septiembre, durante la Cure Salée.',
+      '**Viajar a Níger:** hoy no es un destino recomendable por la inseguridad en el Sahel. Consulta las recomendaciones de viaje del Ministerio de Asuntos Exteriores antes de plantearlo.',
+      '**Respeto:** el Gerewol es una fiesta suya, no un espectáculo; pregunta siempre antes de fotografiar a nadie.',
+    ],
+    nota: 'Datos de noviembre de 2026; la situación de seguridad cambia, confírmala en las recomendaciones de viaje oficiales.',
+    fuentes: [
+      W('Sandrine Loncke: «Mémoire et transmission musicale… les Peuls WoDaaBe du Niger», Cahiers d\'ethnomusicologie 22 (2009)', 'https://journals.openedition.org/ethnomusicologie/967'),
+      W('Wikipedia: Wodaabe', 'https://en.wikipedia.org/wiki/Wodaabe'),
+      W('Wikipedia: Guérewol', 'https://en.wikipedia.org/wiki/Gu%C3%A9rewol'),
+      W('Africa Geographic: The Wodaabe, nomads of the north (2019)', 'https://africageographic.com/stories/the-wodaabe-nomads-north/'),
+      W('Cultural Survival Quarterly: A difficult time, migrant work and the WoDaaBe in Niger', 'https://www.culturalsurvival.org/publications/cultural-survival-quarterly/difficult-time-migrant-work-and-wodaabe-nigera-difficult'),
+      W('Al Jazeera / AFP: Niger\'s nomadic herders get together to celebrate cultural ties (18 sep 2021)', 'https://www.aljazeera.com/news/2021/9/18/niger-nomadic-herders-get-together-celebrate-culture'),
+      W('NASA, Skylab 3: S73-35082, el Sahel en la sequía (1973)', 'https://commons.wikimedia.org/wiki/File:Skylab_(SL)-3_-_East_Africa_View_-_Ravaged_by_Drought_(s73-35082).jpg'),
+      W('Ministerio de Asuntos Exteriores: recomendaciones de viaje a Níger', 'https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Niger'),
+    ],
+    cierre: 'Pueblos borrados del mapa: pueblos, oficios y costumbres que se están borrando, y cómo verlos con respeto.',
+  },
 ];
