@@ -1,0 +1,146 @@
+{
+ "_revisa": {
+  "estado": "ℹ",
+  "como": "REVISOR DE IMAGEN Y SONIDO nuevo (F13), 29 nov 2026, BORRADOR 12. Sustituye entera la revisión del borrador 10. Vídeo: E:/tmp-motor/wod/borrador12/pueblos-wodaabe-short-v1.mp4 (59,8 s, 1080x1920; ULTIMA/VERSION.txt: borrador rápido, 29/11/2026 17:57:54). Mirado con ffmpeg (en borrador12/rev-imagen/): hoja a 1 fps de todo el vídeo (hoja1/hoja2.png), bloque de sequías a 2,5 fps (31,5-39,5 s, sequias.png), los 6 primeros fotogramas (inicio.png), el final 54,6-58 s a 6 fps (final.png), portada a 160 px (portada160.png). Sonido medido con las pistas del motor de este mismo montaje (E:/tmp-motor/work_pueblos-wodaabe-short-v1, 17:56: voz.wav, amb.wav, musica.wav y música ya agachada = mixm − mix, RMS cada 0,5 s); silencedetect y ebur128 sobre el mp4: −14,3 LUFS, pico real −0,1 dBTP (el +0,6 dBFS del borrador 10 ya no está; queda justo bajo 0, sin margen de −1 dBTP: no es de las 27 reglas). Subtítulos .srt ES y EN: ningún solape (cada final antes del siguiente inicio). No se ha escuchado con oídos: la percepción se deduce de los niveles."
+ },
+ "F9": {
+  "estado": "❌",
+  "motivo": "S03 (cebúes muy flacos en un abrevadero) es de Djilor, SENEGAL, julio 2024 (Monicacomma, ATRIBUCIONES), no de Níger ni de los wodaabe. Lo pidió Paco («busca fotos de sequía y de vacas famélicas») y no existe foto libre de ganado flaco de Níger; el rótulo ya dice el país de verdad: «GANADO SIN LLUVIAS · SENEGAL · 2024» (visto en 35,9-37,0 s), así que no engaña. Pendiente solo de que Paco confirme la excepción de F9 para esta foto. Lo demás es del sitio: W03-W06, W46 (Lundberg, Níger 1997), W25 (Niamey 1996-97), W44 (In-Gall 2014), clip de Foudouk 2005 y S01 (NASA: sureste de Níger, ~200 millas náuticas al ENE de Niamey, ago 1973)."
+ },
+ "F10": {
+  "estado": "✅",
+  "como": "Único clip ajeno: Syydehaas Basel (CC BY 3.0, Commons), con «FOUDOUK · NÍGER · 2005» en su primer plano tras el gancho (8-11 s, hoja). Sin personas heridas ni en peligro. Fotos de sequía con licencia y rótulo de lugar y fecha: S01 dominio público NASA, «NÍGER · 1973 · AÑOS DEL VIAJE A LA LUNA» (32,4-35,2 s); S03 CC BY-SA 4.0 Monicacomma, «GANADO SIN LLUVIAS · SENEGAL · 2024»."
+ },
+ "P4": {
+  "estado": "✅",
+  "como": "La jueza W04 sale con su ropa de fiesta en su papel público (6,7-7,5 s y 26,9-30,0 s), sin nombre ni dónde vive, nunca en portada. En S03, con el encuadre abierto, no entra ninguna persona (las mujeres del fondo del original quedan fuera; fotogramas 35-37 s). Sin niños reconocibles, desnudos humillantes ni pobreza exhibida; los animales flacos se ven vivos, bebiendo, sin cadáveres."
+ },
+ "S1": {
+  "estado": "✅",
+  "como": "Medido por pistas. La voz manda: en los tramos con voz (−21/−24 dB) va 8-15 dB por encima de la música ya agachada (−30/−38 dB), p. ej. 9-14 s y sequías 32-39 s. Silencio total de S9 en 39,89-40,45 s (silencedetect −50 dB). EXCEPCIÓN DE PACO, no fallo: en los huecos sin voz (mapa 15-17 s, 23,5 s, 46,5-47 s) la música sube a −22/−27 dB, igual o por encima del canto real del Gerewol (ambiente −23/−30 dB), lo contrario del orden de S1 (ambiente > música) y de N14 (11). Es lo que pidió Paco el 29 nov: «la música no la escucho» (música a −3 dB en el tramo 1 y −1 dB en el tramo 2, canto real a −25 dB). Anotarlo como excepción suya en el acta: el acta del motor sigue diciendo «la música baja 6 dB bajo el ambiente real», que ya no es así."
+ },
+ "S4": {
+  "estado": "✅",
+  "como": "El canto es el sonido real del clip CC BY de Foudouk. La música (Fading Shoreline, licencia de Paco), la subida, el golpe del batok y la sintonía son sonidos creados y no se presentan como sonido del lugar. No se simula ningún canto ni voz."
+ },
+ "M15": {
+  "estado": "✅",
+  "como": "Portada en los 6 primeros fotogramas (inicio.png): concursante con la cara pintada de rojo (Lundberg). Primer plano del vídeo (hoja, 0-3 s): concursante de turbante con la cara amarilla y los ojos en blanco, entero en el cuadro. Persona en los dos."
+ },
+ "Y4": {
+  "estado": "✅",
+  "como": "Portada en los 6 primeros fotogramas: cara expresiva, rojo intenso, texto corto con bandera de Níger y marca. A 160 px se lee «LOS WODAABE / ELLOS SE MAQUILLAN / ELLAS ELIGEN»."
+ },
+ "Y14": {
+  "estado": "✅",
+  "como": "Persona del lugar muy cerca, foto real de color intenso, una sola protagonista; texto de 6 palabras elegido por Paco el 29 nov. No repite el título."
+ },
+ "Y18": {
+  "estado": "✅",
+  "como": "Un solo protagonista nítido (cara roja, dientes), texto encima sin tapar la cara, el hombre de la derecha borroso y oscurecido."
+ },
+ "Y23": {
+  "estado": "✅",
+  "como": "A 160 px (rev-imagen/portada160.png): «en Níger hay un pueblo, los wodaabe, donde los hombres se maquillan y las mujeres eligen». Es la historia del short."
+ },
+ "Y3": {
+  "estado": "✅",
+  "como": "Título «Wodaabe: el concurso de belleza para hombres» y carátula «LOS WODAABE · ELLOS SE MAQUILLAN · ELLAS ELIGEN»: solo comparten el nombre del pueblo."
+ },
+ "P2": {
+  "estado": "✅",
+  "como": "Cada autor de ATRIBUCIONES está en textos-youtube.txt: línea 29 Syydehaas Basel (vídeo); línea 30 (descripción ES) Lundberg, van Achterberg, Weidinger, «NASA, Skylab 3 (Níger, 1973, dominio público)» y «Monicacomma (Djilor, Senegal, 2024, CC BY-SA 4.0)»; línea 50 (EN) los mismos, con NASA y Monicacomma. S02, S04 y S05 no se usan en el montaje."
+ },
+ "N7": {
+  "estado": "✅",
+  "como": "Segundo a segundo, cada imagen es de lo que dice el subtítulo. Sequías (2,5 fps): 31,86-~35,2 s S01, tierra seca vista desde Skylab, con «Las sequías de los setenta y los ochenta» (los 0,5 s primeros, «…acaba casado», en corte en L); ~35,2-~37,0 s S03, ahora con encuadre abierto: se ven los cuerpos de los cebúes, costillas y caderas marcadas, bajo «mataron sus rebaños»; ~37,0-~37,9 s W46 (wodaabe en marcha) bajo «Muchos se fueron»; ~37,9-39,15 s W25 con «NIAMEY · 1997» bajo «a Niamey, a vender té». Cifra: «100.000» sobre W44 (gente del Gerewol de In-Gall). Cierre «En 2021, en In-Gall» sobre el clip del Gerewol. Ninguna imagen contradice la voz."
+ },
+ "M18": {
+  "estado": "✅",
+  "como": "Lo último antes de la tarjeta (55,42-~56,2 s) es el clip de frente bajo el sombrero: ojos muy abiertos y sonrisa con dientes blancos (final.png). Es la imagen más fuerte y la idea del pico."
+ },
+ "M21": {
+  "estado": "✅",
+  "como": "En el gancho, g1 (4,15-6,6 s) enseña al concursante de frente, ojos muy abiertos hacia la cámara y dientes a la vista."
+ },
+ "M24": {
+  "estado": "❌",
+  "motivo": "No hay plano de asombro y no puede haberlo con el material que existe: la única panorámica (W01, espectadores en camello) es una tira 3:1 que en 9:16 no da escala; no hay aéreo ni general amplio del Gerewol; S01 (Skylab) es vista desde el espacio pero va bajo una frase de datos y se lee plana; y el short ya dura 59,8 s (N10: máximo 60). Ya conocido y explicado en el acta y en wodaabe-short.cjs; sin material para arreglarlo."
+ },
+ "M26": {
+  "estado": "✅",
+  "como": "No es un vídeo de oficio o destreza manual; en el material no hay planos de manos maquillándose."
+ },
+ "M28": {
+  "estado": "✅",
+  "como": "Primer fotograma de cada corte mirado: g0, g1 (4,15 s), W04 (6,7 s), promesa (7,56 s), ojos (17,4 s, tras el fundido del mapa), W05 (23,1 s), W03, W04 (26,9 s), W06 (30,0 s), S01 (31,86 s, la tierra ya entera), S03 (~35,2 s, cebúes ya bebiendo), W46 (~37,0 s), W25 (~37,9 s), cifra (39,15 s), cierre (47,2 s), pregunta (51,45 s) y silencio (55,42 s, el hombre del sombrero ya sonriendo). Ninguno empieza a medio gesto ni con otra persona."
+ },
+ "M35": {
+  "estado": "✅",
+  "como": "Las caras entran antes de su dato: el concursante antes de «ellas eligen», la jueza a la vez que «Las juezas son…», los ojos antes de «por eso los abren», W03/W44 antes del 100.000."
+ },
+ "M36": {
+  "estado": "✅",
+  "como": "No hay plano de reacción real tras un dato fuerte en el material; la regla dice no buscarlo ni provocarlo."
+ },
+ "M37": {
+  "estado": "✅",
+  "como": "Los bloques mezclan recursos: promesa con clip y cifra «7 DÍAS Y 7 NOCHES», mapa animado Madrid → In-Gall, ojos con clip, dientes y juezas con fotos, sequías con cuatro fotos distintas (espacio, ganado, gente en marcha, ciudad con rótulo), cifra con foto + «100.000» + clip, cierre con clip."
+ },
+ "M40": {
+  "estado": "✅",
+  "como": "El mapa (14,87-17,37 s) sitúa Madrid → In-Gall (Níger). Niamey lleva «NIAMEY · 1997» sobre una foto de Niamey (38,4 s); no hay plano de la ciudad desde fuera en el material."
+ },
+ "M43": {
+  "estado": "✅",
+  "como": "La voz acaba en 55,34 s (voz.wav: nada desde 55,5 s) y la tarjeta entra hacia 56,2 s: casi 1 s sin voz con el canto real, sobre el plano de frente del silencio."
+ },
+ "M44": {
+  "estado": "✅",
+  "como": "No hay entrevistas ni testimonios; los primeros planos del clip están a la altura de los ojos."
+ },
+ "M47": {
+  "estado": "✅",
+  "como": "Sonrisa o calidez en las apariciones principales: g1 (4-6 s), W05 cantando (23-26 s), W44 sonriendo (41-44 s), el hombre del turbante (47-55 s) y el silencio (55,4 s)."
+ },
+ "M48": {
+  "estado": "✅",
+  "como": "Bucle visual: desde el gancho se ven caras pintadas y ojos en blanco sin explicación, y en 17,5-27 s se resuelve («¿Por qué ponen esos ojos?… los abren al máximo y enseñan los dientes»)."
+ },
+ "M10": {
+  "estado": "✅",
+  "como": "En la hoja a 1 fps (escala ×5): rótulos hacia y≈920 px, subtítulos hacia y≈1.110-1.240 px, cifras hacia y≈620 px, «GUÁRDALO Y COMPÁRTELO» arriba (20-24 s), avatar y «PUEBLOS BORRADOS» en la franja de arriba, tarjeta final con «borradodelmapa.com» hacia y≈1.120 px. Nada entre 1.260 y 1.920 px en todo el vídeo."
+ },
+ "M25": {
+  "estado": "✅",
+  "como": "Ningún subtítulo en pantalla pasa de 2 líneas (hoja a 1 fps y .srt ES: 23 entradas cortas, sin solapes). El .srt EN tiene entradas largas («Every September… to be chosen», 4-14 s) pero es pista aparte que YouTube parte en líneas; la ES va grabada."
+ },
+ "cabezas_cortadas": {
+  "estado": "✅",
+  "como": "Portada, gancho, pregunta, cierre y silencio con la cara entera. W06 (30,0-31,86 s): el elegido del centro entra entero; los de los lados son la fila, cortados por el borde lateral. W25: el hombre del turbante blanco entra con la cabeza entera. S01 y S03 sin personas."
+ },
+ "P3": {
+  "estado": "❌",
+  "motivo": "Revisor nuevo (29 nov 2026), con git show de origin/main (81249de53, 🌍 Web): la entrada blog/viajes/wodaabe-concurso-de-belleza-para-hombres-gerewol-niger.html lleva su propio mp4 (blog/viajes/video/…mp4, 8,4 MB, recomprimido) y todavía no el reproductor de YouTube (id rnykTBFnLic, lo pone Web el día que sea público); la Web Story está en stories/wodaabe-concurso-de-belleza-para-hombres-gerewol-niger/. Que sea el mismo vídeo en blog, Shorts y TikTok y que la pestaña Shorts del canal cuadre con la fila de la serie solo se puede ver tras el estreno del jue 3 dic (YouTube 16:00, TikTok 18:00); se comprueba ese día."
+ },
+ "P10": {
+  "estado": "❌",
+  "motivo": "Las redes están bien repartidas según lo anotado por 🎬 Vídeo al programar: YouTube en Studio (rnykTBFnLic, jue 3 dic 16:00), TikTok solo por Metricool (446684400, 18:00), nada en Instagram. Pero la regla pide dejar el comentario fijado como tarea programada y no hay tarea (en cormoranes se denegó el permiso para crearla): fijar el comentario de textos-youtube.txt queda pendiente para el 3 dic a partir de las 16:00, cuando el vídeo sea público. Tampoco consta cuántas publicaciones quedaban del mes en Metricool antes de programar TikTok."
+ },
+ "P11": {
+  "estado": "❌",
+  "motivo": "Mirar en cada red que título, descripción, etiquetas y comentario salieron tal cual y que el vídeo está público solo se puede hacer tras el estreno del jue 3 dic; a la hora de esta revisión docs/publicaciones-registro.md aún no tenía la línea de los wodaabe (la está anotando 🎬 Vídeo). Se comprueba en Studio y en TikTok ese día y se anota entonces."
+ },
+ "Y1": {
+  "estado": "✅",
+  "como": "Según lo que anotó 🎬 Vídeo al programar en Studio (no visto en pantalla por este revisor): título «Wodaabe: el CONCURSO de belleza para hombres 🇳🇪», descripción completa y las 10 etiquetas de textos-youtube.txt, miniatura caratula/w-D.jpg, lista «Pueblos borrados del mapa», vídeo relacionado «Whang-Od: 3 cosas antes de ir a tatuarte» (Estrategia), inglés con título, descripción y .srt EN. Todo cuadra con textos-youtube.txt. Capítulos y pantalla final no aplican a un short (la tarjeta final va dentro del vídeo, M14)."
+ },
+ "Y9": {
+  "estado": "✅",
+  "como": "git show origin/main (81249de53): en blog/viajes/wodaabe-concurso-de-belleza-para-hombres-gerewol-niger.html el <title> es «Wodaabe: el concurso de belleza para hombres del Gerewol, en Níger…» y la meta descripción empieza por «Los wodaabe, pastores nómadas de Níger, celebran un concurso de belleza…» y nombra el Gerewol; hay JSON-LD VideoObject con thumbnailUrl, contentUrl (el mp4 está en origin/main), duration PT1M0S y uploadDate 2026-12-03; sin capítulos por ser short. La Web Story (stories/…/index.html y portada.jpg) lleva el mismo título y enlaza a la entrada («Leer la historia completa»), y la entrada enlaza a la story."
+ },
+ "Y17": {
+  "estado": "✅",
+  "como": "Se prepararon cinco carátulas (caratula/w-A a w-E) y Paco eligió la D (ok-paco.json, Y13: «Vale, el concurso», 29 nov). «Probar y comparar» de Studio no existe para Shorts y la medición de la regla es de cada largo, así que la parte A/B no aplica a este short."
+ }
+}

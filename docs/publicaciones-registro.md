@@ -237,3 +237,9 @@ Hoy salieron a la vez Vietnam 2/5 y 3/5 (de casi 2 min, sin primer comentario: P
 - **TikTok (Metricool 446395113):** mié 2 dic 2026 **18:00**, vídeo de R2 `cormoranes-pajaro-que-pesca-tiktok.mp4` (200 OK), portada `cormoranes-pajaro-que-pesca.jpg`, contenido IA SÍ, primer comentario con la pregunta, la app, el enlace al blog, la franja P19 y los autores.
 - **Blog y Web Story:** de 🌍 Web (fd22e6b61); id de YouTube pasado a Web para el reproductor.
 - **Pendiente:** comentario fijado en YouTube el 2 dic a las 16:05 (la tarea programada no se pudo crear: permiso denegado) y comprobar en las redes que salen bien (P11).
+
+**29 nov 2026 — «Wodaabe: el CONCURSO de belleza para hombres 🇳🇪» (Pueblos · wodaabe y el Gerewol, Níger) programado (Paco: «Sí, jueves 3» a la propuesta de Estrategia; candado ✅ con excepciones de Paco P5, P13, F9 y S1):**
+- **YouTube Studio:** https://youtube.com/shorts/rnykTBFnLic · jue 3 dic 2026 **16:00** (segundo del día: Mustang a las 10:00; excepción P13 de Paco). Mp4 de ULTIMA-short en calidad máxima (1080×1920, 14,1 Mb/s), arrastrado por Paco. Descripción de textos-youtube.txt, miniatura w-D.jpg, lista «Pueblos borrados del mapa», no es para niños, contenido alterado NO, 10 etiquetas, Viajes y eventos, vídeo relacionado «Whang-Od: 3 cosas antes de ir a tatuarte» (Estrategia). Idiomas → Inglés: título, descripción y subtítulos EN publicados.
+- **TikTok (Metricool 446684400):** jue 3 dic 2026 **18:00**, vídeo de R2 `pueblos-wodaabe-gerewol-tiktok.mp4` (200 OK, 105.499.870 bytes), portada `pueblos-wodaabe-gerewol-portada.jpg`, contenido IA SÍ, primer comentario con la pregunta, el blog, «📌 Guárdalo…» y los créditos.
+- **Blog y Web Story:** de 🌍 Web; id de YouTube pasado a Web para el reproductor.
+- **Pendiente:** comentario fijado en YouTube el 3 dic a las 16:05 (a mano o con tarea si Paco la permite) y comprobar en las redes que salen bien (P11).

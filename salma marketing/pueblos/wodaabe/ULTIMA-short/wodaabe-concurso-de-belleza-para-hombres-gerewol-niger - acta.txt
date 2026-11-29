@@ -1,0 +1,129 @@
+ACTA DE CUMPLIMIENTO (F12) · «Wodaabe: el CONCURSO de belleza para hombres 🇳🇪» · short 9:16 · exportación final de CALIDAD MÁXIMA (ULTIMA, 29 nov 2026, 19:26 YouTube y 19:29 TikTok; mismo montaje que el borrador 12)
+Redactada por un revisor nuevo (F13) el 29 nov 2026 contra docs/video-checklist.md (versión 29 nov 2026 · 00:20, la que usó el motor) y las fichas ①-④.
+Parte del motor: «<nombre> - acta (parte del motor).txt» e «informe de reglas». Revisores con ojos nuevos: revision-guion.json (borrador 12 y, para P19, la exportación final) y revision-imagen.json (borrador 12; P3, P10, P11, Y1, Y9 e Y17 añadidas hoy tras programar). OKs de Paco con sus palabras: ok-paco.json (excepciones suyas: P5, F9, S1; fecha: P13).
+Comprobado con: hojas de fotogramas del borrador 12 (revisor de imagen), .srt ES/EN, tiempos.json, la config india/motor/wodaabe-short.cjs, fotos/ATRIBUCIONES.txt, textos-youtube.txt, estudio-titulo.md, el guion de dirección (docs/pueblos-wodaabe-short-guion-direccion.md) y, para el blog, git show de origin/main (81249de53).
+✅ = se cumple (cómo se comprobó) · ❌ = no se cumple (por qué y qué se hizo) · ⏳ = pendiente de Paco, de otro chat o del estreno · ⚠ = aviso.
+
+① GUION, TÍTULO Y CARÁTULA
+Y11 ✅ Título y carátula aprobados antes del guion v2 y de la voz (ok-paco.json: Y13, luego F3 y F5).
+Y2 · Y12 ✅ estudio-titulo.md: buscador predictivo de YouTube y Google en español e inglés («gerewol», «wodaabe tribu», «tribu donde las mujeres eligen a los hombres», «wodaabe tribe») y los 10 primeros vídeos con sus vistas.
+Y13 ✅ Título «Wodaabe: el CONCURSO de belleza para hombres 🇳🇪» y carátula w-D («LOS WODAABE · ELLOS SE MAQUILLAN · ELLAS ELIGEN», foto W05 de Dan Lundberg, 1997). Paco: «anade texto los Wodaabe» → «Vale, el concurso» (29 nov), tras mirar qué títulos funcionan (estudio-titulo.md).
+Y3 ✅ Título y carátula solo comparten el nombre del pueblo (revisor de imagen); el título lleva la búsqueda «wodaabe» a la izquierda y no pasa de 60 caracteres.
+Y20 ✅ Lo que promete el título es la primera frase del .srt ES (0,2-4,8 s).
+Y19 ✅ Ninguna propuesta de estudio-titulo.md va encuadrada como pérdida (es regla de PROBAR).
+Y4 · M15 · M11 ✅ Portada en los 6 primeros fotogramas (cara pintada de rojo, bandera de Níger, marca) y persona en el primer plano de vídeo (concursante de turbante, entero).
+Y14 ✅ Persona del lugar muy cerca, foto real de color intenso, una sola protagonista; texto de 6 palabras elegido por Paco.
+Y15 ✅ caratula/w-D-160.png: naranja y Barlow Condensed, sello BORRADO DEL MAPA arriba a la derecha (revisor de guion).
+Y16 · no aplica: anulada por Paco (22 nov).
+Y18 ✅ Un protagonista nítido, texto sin tapar la cara, el hombre de la derecha borroso y oscurecido.
+Y22 ✅ La miniatura de Studio (w-D.jpg) es la misma portada que va en el primer fotograma del vídeo, elegida con los criterios de Y18.
+Y23 ✅ A 160 px se lee la historia: en Níger, los wodaabe, ellos se maquillan y ellas eligen.
+L1 ✅ Serie Pueblos; cuenta qué buscan y por qué, sin «mira qué raros»; lo que se borra (sequías, Niamey) va con fuente; Níger no es destino recomendable y el aviso va una vez en la descripción.
+L2 ❌ No hay paquete del país Níger programado a la vez: Níger hoy no es destino recomendable (inseguridad en el Sahel) y se hizo un short suelto de Pueblos al aprobar el guion. Abrir o no el país lo deciden Estrategia y Paco.
+L3 ✅ Historia de un pueblo y su fiesta en el canal de historia y viajes; tarjeta «MÁS PUEBLOS BORRADOS» y lista de la serie.
+F1 ✅ Los revisores leyeron entera su ficha y las reglas que tocaban (revision-guion.json F1).
+F2 ✅ Paco no ha estado: narra solo Salma, sin «yo» (.srt ES entero).
+F3 ✅ Guion v2, leído entero en el chat: «ok, genera la voz» (ok-paco.json F3).
+F4 ✅ Cada cifra y nombre de la voz con fuente en el guion de dirección y en la descripción (Loncke 2009, Loftsdóttir 2010, Boesen 2007 con dato de 2001, Al Jazeera/AFP 2021, Africa Geographic 2019). Rótulos de S01 (NASA S73-35082, ago 1973) y S03 (Monicacomma, Djilor, jul 2024) cuadran con sus fichas.
+F5 ✅ Coste de la voz dicho antes: unos 720 caracteres de ElevenLabs, 0 € extra (ok-paco.json F5).
+N1 ✅ Frases cortas; la más larga (16 palabras) partida en tres subtítulos.
+N2 ✅ Cara pintada en primer plano desde el fotograma 0; el giro «… para hombres» antes del s. 4,8.
+N3 ✅ Un dato potente por intervención (7 días y 7 noches; cien mil), con 0,6 s de silencio antes de la cifra.
+N4 · N12 ✅ Crónica: Salma no huele, prueba, camina ni toca; sin saludo; la fuente dentro del relato («Según la antropóloga Elisabeth Boesen»).
+N5 ✅ La app no se nombra en la voz (lo comprueba el motor; va en la descripción y el comentario).
+N6 ✅ Sin relleno ni moraleja: cierra con un dato con fuente («En 2021, en In-Gall, volvieron a maquillarse para la fiesta»).
+N7 ✅ Revisado segundo a segundo por el revisor de imagen: cada imagen es de lo que dice el subtítulo; la foto de Senegal lleva su país en el rótulo.
+N8 ✅ Voz de Salma de voces.cjs (SALMA_DOC con estabilidad 0, «la de los episodios de Pueblos»); sin voz de Paco.
+N9 · M1 ✅ Gancho → promesa → mapa → la fiesta (ojos, dientes, juezas) → sequías → cifra → cierre → pregunta → silencio → tarjeta (tiempos.json).
+N11 ✅ Pocas fechas en la voz («los setenta y los ochenta», «En 2021»); el resto en rótulos.
+N13 · N33 ✅ Pregunta en pantalla con respuesta corta («¿Por qué ponen esos ojos?»); lo que promete el título se dice en los primeros 5 s.
+N14 ✅ Sin alarmismo (buscadas «trampa», «peligro», «ruina»: no salen); contraste sequías → 2021; cierre con pregunta y tarjeta, sin negro. ⚠ N14 (11) en el acta del motor dice «la música baja 6 dB bajo el ambiente real»: ya no es así por la excepción de Paco en S1 (ver ②).
+N15 ✅ Promesa concreta tras el gancho: «bailan siete días y siete noches para que los elijan», con «7 DÍAS Y 7 NOCHES» en pantalla. ⚠ El guion de dirección no tiene esa línea en «Texto que va al montaje»; está en la config y en el .srt.
+N16 ✅ Bucle abierto en el s. 1 (¿qué gana el elegido?) y cerrado con «A veces, el elegido acaba casado» y el cierre de 2021.
+N17 ✅ Una sola pregunta adivinable («¿Por qué ponen esos ojos?»).
+N18 ✅ Sin prueba social en la voz.
+N19 ✅ «ojos y dientes muy blancos, y un hombre alto»: lo más fuerte primero.
+N20 ✅ Cien mil con su comparación: «Cabrían todos en el Camp Nou» (105.000 al acabar la reforma).
+N21 ✅ La pregunta final en segunda persona.
+N22 ✅ PROBAR: Salma va con estabilidad 0 (más variación de tono).
+N23 · N24 · N28 · N30 · N31 · N32 ✅ (revisor de guion). N32: «NÍGER · 1973 · AÑOS DEL VIAJE A LA LUNA» sobre la foto del Skylab.
+N26 · N29 ✅ No aplican: no hay caso concreto de la misma cifra ni testimonios.
+N27 ✅ No es avance de un largo; cierra con la pregunta de P19.
+N10 ✅ 59,8 s con la tarjeta (motor).
+G1 ✅ 20 primeros segundos aprobados: «Sí, adelante» (ok-paco.json G1); después solo «Ellas eligen» sin «Y» y el orden de N19, sin dato nuevo. Franja «GUÁRDALO Y COMPÁRTELO» a los 20 s.
+G2 ✅ El nombre suena en el segundo 0,5 (motor).
+G3 ✅ Apertura distinta de los otros shorts de Pueblos (comparada con las configs del motor).
+G4 ✅ No aplica: no es biografía ni serie de viajeros.
+M20 · M39 ✅ No aplican a un short.
+M40 ✅ Mapa Madrid → In-Gall (14,9-17,4 s) antes de la fiesta; Niamey con «NIAMEY · 1997» sobre su foto.
+M48 ✅ Caras pintadas y ojos en blanco desde el gancho, explicados en 17,5-27 s.
+M35 ✅ Cada cara entra antes de su dato (la jueza con «Las juezas son…»).
+M32 · M33 ✅ Velocidad real en el baile; los saltos de tiempo y lugar los marcan los rótulos (en 60 s, los fundidos quitarían ritmo).
+M46 ✅ Ningún rótulo repite la voz palabra por palabra.
+
+② MATERIAL
+F6 ✅ Foto protagonista (W05 de la carátula) elegida por Paco; audios (voz, canto real, música) vistos y oídos en el borrador 12: «Me gusta, exporta» (ok-paco.json F6).
+F9 ❌ Excepción de Paco: S03 (cebúes flacos) es de Djilor, SENEGAL, 2024, no de Níger, porque no hay foto libre de ganado flaco de Níger; va rotulada «GANADO SIN LLUVIAS · SENEGAL · 2024», así que no engaña. Paco lo supo al mandarle el borrador 12 y contestó «Me gusta, exporta» (ok-paco.json F9). Lo demás es del sitio (Lundberg Níger 1997, Niamey 1996-97, In-Gall 2014, Foudouk 2005, NASA Níger 1973).
+F10 ✅ Único clip ajeno: Syydehaas Basel (CC BY 3.0, Commons), con «FOUDOUK · NÍGER · 2005» en su primer plano. Fotos de sequía con licencia y rótulo de lugar y fecha.
+P2 ✅ Cada autor de ATRIBUCIONES está en la descripción ES y en el paquete EN (Syydehaas Basel, Lundberg, van Achterberg, Weidinger, NASA, Monicacomma); el comentario dice «Autores de todas las fotos y vídeos en la descripción». S02, S04 y S05 no se usan.
+P4 ✅ La jueza sale en su papel público, sin nombre ni dónde vive, nunca en portada; sin niños reconocibles ni pobreza exhibida; los animales flacos, vivos.
+M21 ✅ En el gancho (4,15-6,6 s) el concursante mira de frente a cámara.
+M26 ✅ No es un vídeo de oficio; no hay planos de manos maquillándose.
+M5 ✅ No aplica: sin Runway ni vídeo generado; el movimiento de las fotos lo pone el motor.
+M36 · M44 ✅ No hay plano de reacción real ni entrevistas en el material.
+M47 ✅ Sonrisa o calidez en las apariciones principales (gancho, W05, W44, el hombre del turbante, el silencio).
+M24 ❌ No hay plano de asombro y no puede haberlo con el material que existe: la única panorámica (W01) es una tira 3:1 que en 9:16 no da escala, no hay aéreo ni general amplio del Gerewol y el short ya dura 59,8 s. Explicado en wodaabe-short.cjs.
+S1 ❌ Excepción de Paco: en los huecos sin voz (mapa 15-17 s, 23,5 s, 46,5-47 s) la música (−22/−27 dB) va igual o por encima del canto real del Gerewol (−23/−30 dB), lo contrario del orden de S1; con voz, la voz manda (8-15 dB sobre la música). Fue su petición «la musica no la escucho» y lo aprobó al ver el borrador 12: «Me gusta, exporta» (ok-paco.json S1). Medido por pistas, no escuchado con oídos.
+S4 ✅ El canto es el sonido real del clip CC BY de Foudouk; música, subida, golpe del batok y sintonía son sonidos creados y no se presentan como del lugar.
+S5 ✅ Música SFX_fading-shoreline, la que Paco oyó en el borrador 12: «Me gusta, exporta» (ok-paco.json S5).
+S6 ✅ Música en promesa → dientes y en sequías → pregunta; sin música en el pico (juezas), donde manda el canto real.
+S3 ✅ Sintonía de Pueblos en la config (cfg.sintonia SFX_sintonia-pueblos, −8 dB); el informe del motor no marca fallo.
+S7 · S8 · S9 · S11 · S12 ✅ Los hace el motor: ambiente 0,17 s antes de cada corte (⚠ «ningún cambio de lugar entre bloques»), respiro antes de sequías, 0,6 s de silencio total antes de la cifra (39,89-40,45 s, silencedetect), cortes en L, subida de 38,44 a 39,88 s.
+S10 ❌ Sin excepción de Paco para este vídeo: la música es la misma (SFX_fading-shoreline) que la de los cormoranes (mié 2 dic) y el short de Mustang (jue 3 dic, 10:00), según el acta de cormoranes; el wodaabe sale el jue 3 dic a las 16:00. El motor no lo pudo comprobar (sin cfg.fecha). No hay otra música aprobada en la biblioteca. ⏳ Lo decide Paco.
+
+③ REVISIÓN DEL MONTAJE
+F13 ✅ Los dos revisores, subagentes nuevos, pasaron sobre el borrador 12 (el mismo montaje que se exportó); P19 se revisó además sobre la exportación final. Sus ❌ que quedan son M24 (imposible con el material) y los que piden una decisión o el estreno.
+P5 ❌ Excepción de Paco: el único ❌ del informe del motor es F13 por M24, porque el motor lee como tarea pendiente el «sin material» del revisor; Paco: «apuntalo como excexion» (ok-paco.json P5).
+F12 ✅ Esta acta + la parte del motor.
+F7 ✅ Monta el motor de siempre; hoja de planos en ULTIMA.
+F8 ✅ Paco corrigió el borrador 12 (sequías con fotos reales; música más alta) y se remontó: «Me gusta, exporta».
+F11 ✅ Un solo pico (juezas), sin otro pegado (motor).
+M28 ✅ Primer fotograma de cada corte mirado: ninguno a medio gesto.
+M18 ✅ Último plano antes de la tarjeta: el hombre del sombrero de frente, ojos abiertos y sonrisa.
+M37 ✅ Cada bloque mezcla clip, fotos, cifra y mapa.
+M10 · M25 ✅ Nada entre 1.260 y 1.920 px en todo el vídeo; subtítulos ES de 2 líneas como máximo; EN como pista aparte.
+M45 ✅ Cada subtítulo dura lo necesario para leerlo a 3,5 palabras/s (motor).
+M43 · M14 ✅ Casi 1 s sin voz con el canto real antes de la tarjeta; tarjeta de 3,6 s entera hasta el final (motor).
+M16 ✅ Sin clip de la app (config: descartes M16).
+M13 · P19 ✅ Franja «GUÁRDALO Y COMPÁRTELO» a los 20,5-22 s en los dos mp4, sin «sígueme» (revisor de guion, fotogramas de la exportación final).
+M12 · M17 · M19 · M22 · M23 · M27 · M30 · M38 · M41 · N14 (9) ✅ Los comprueba o los hace el motor (acta del motor): ninguna foto pasa de 3,4 s, ningún tramo de 45 s sin novedad, la cifra aguanta un 30 % más, golpe del batok al fotograma, frío en sequías y cifra, fondo oscurecido en juezas.
+M2 · M3 · M4 · M6 · M7 · M8 · M9 · M11 · S2 ✅ Del informe del motor, sin ❌. ⚠ M2: W04 (0,9 s), W03 (0,8 s), W46 (1,0 s) y W25 (1,1 s) por debajo de lo recomendado, y escalas repetidas en ojos, cifra y cierre. ⚠ M3: el clip del Gerewol sale 10 veces (es el único vídeo libre de la fiesta; cada vez un trozo distinto), W04 y W03 dos veces.
+M29 ⚠ Escalas repetidas seguidas en ojos (PP-PP), cifra (GP-GP) y cierre (PP-PP), del mismo aviso M2 del motor.
+M31 ⚠ 6 cortes a mitad de frase, para que ninguna foto pase de 3,5 s (N14-9): «para que», «enseñan», «mataron», «Niamey», «Boesen», «maquillarse».
+M34 ⚠ El plano 2 del bloque ojos (gerewol.mp4, 640×480) no tiene resolución para acercarse.
+M42 ⚠ Siete pares de paneos seguidos en la misma dirección (W04-W05, W05-W03, S01-S03, S03-W46, W46-W25, W25-W03, W03-W44).
+M49 ✅ Recorte por la cara en los 10 planos de vídeo (motor). M50 · M51 ✅ Sin vídeo suelto estirado ni saltos dentro de un trozo: el informe no avisa.
+Cabezas (22 nov) ✅ Portada, gancho, pregunta, cierre y silencio con la cara entera; en W06 los de los lados son la fila, cortados por el borde.
+N25 ⏳ Entonación: la valida Paco de oído (vio y oyó el borrador 12 y dijo «Me gusta, exporta»).
+
+④ PUBLICACIÓN (textos-youtube.txt)
+P14 ✅ 1080×1920, 14,1 Mb/s en los dos mp4 de ULTIMA (YouTube y TikTok), «CALIDAD MÁXIMA (para publicar)» en VERSION.txt.
+Y7 ✅ Nombre: wodaabe-concurso-de-belleza-para-hombres-gerewol-niger.mp4.
+P6 · P16 · Y5 ✅ Paquete completo; la descripción abre con la promesa y la palabra clave («Los wodaabe, pastores nómadas de Níger, celebran un concurso de belleza para hombres…»).
+P9 ✅ Datos con fecha (noviembre de 2026) y aviso de confirmarlos; viajar a Níger: no recomendable, con la recomendación de consultar a Exteriores.
+Y6 ✅ Short: sin capítulos. P17 ✅ #Gerewol → #Wodaabe → #Níger (TikTok, + #Cultura). Y8 ✅ Etiquetas: variantes y errores (guerewol, woodabe, wodabe…).
+Y21 ✅ «In-Gall», «Níger», «Niamey» y «Foudouk» escritos igual en todo el paquete; no hay otros vídeos de Níger.
+P18 ✅ Comentario fijado con pregunta concreta y la llamada a la app nombra el tema («los pueblos que se están borrando del mapa»). N18 ✅ Sin prueba social.
+P19 ✅ Franja a los 20 s, pregunta final con voz «¿Tú cuántas noches aguantarías bailando?» y comentario fijado con la pregunta arriba y «📌 Guárdalo…» antes de los créditos. ⏳ Contestar los comentarios en las primeras 24 h, con respuestas que apruebe Paco, tras el estreno.
+Y10 ✅ Paquete EN (título, descripción) y .srt EN publicados en Studio, según 🎬 Vídeo; el .srt EN sin solapes (revisor de guion).
+P1 ✅ YouTube: contenido alterado NO (vídeo y fotos reales, sin imagen generada); TikTok: isAigc SÍ (voz de Salma). «IA» no aparece en ningún texto público.
+P8 ✅ Vídeo nuevo: no se toca nada ya publicado.
+P13 ✅ Jue 3 dic 2026: YouTube 16:00 (segundo vídeo del día; a las 10:00 Mustang) y TikTok 18:00. Paco: «Sí, jueves 3» (ok-paco.json P13).
+Y1 ✅ Studio, según lo anotado por 🎬 Vídeo al programar (no visto en pantalla por este revisor): título, descripción completa, 10 etiquetas, miniatura w-D.jpg, lista «Pueblos borrados del mapa», vídeo relacionado «Whang-Od: 3 cosas antes de ir a tatuarte» (Estrategia), no creado para niños, categoría Viajes y eventos, idioma Español (España). Capítulos y pantalla final no aplican a un short.
+Y17 ✅ Cinco carátulas (w-A a w-E) y Paco eligió la D; «Probar y comparar» no existe para Shorts.
+P10 ❌ Redes bien repartidas (YouTube en Studio rnykTBFnLic; TikTok solo por Metricool 446684400; nada en Instagram), pero no hay tarea programada para fijar el comentario (en cormoranes se denegó el permiso). ⏳ Fijar el comentario el 3 dic desde las 16:00, cuando sea público. No consta cuántas publicaciones quedaban del mes en Metricool.
+P12 · P15 · Y9 ✅ En origin/main (81249de53, 🌍 Web): entrada blog/viajes/wodaabe-concurso-de-belleza-para-hombres-gerewol-niger.html con «Wodaabe» y «Gerewol» en el <title> y la meta descripción, JSON-LD VideoObject (miniatura, contentUrl con su mp4, PT1M0S, 2026-12-03) y Web Story stories/wodaabe-concurso-de-belleza-para-hombres-gerewol-niger/ enlazada en los dos sentidos.
+Y15 ⚠ La portada de la Web Story (portada.jpg) no se ha comparado con w-D en esta revisión.
+P3 ❌ El blog lleva aún su propio mp4 y no el reproductor de YouTube (lo pone Web el día que sea público). ⏳ Mismo vídeo en blog, Shorts y TikTok y pestaña Shorts frente a la fila de la serie: se comprueba en el estreno del 3 dic.
+P11 ❌ Ver en Studio y en TikTok que todo salió tal cual y que está público solo se puede tras el estreno. ⏳ 3 dic.
+P7 ⏳ La línea en docs/publicaciones-registro.md la está anotando 🎬 Vídeo (a la hora de esta acta aún no estaba).

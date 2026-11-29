@@ -1,0 +1,218 @@
+{
+  "L1": {
+    "estado": "✅",
+    "como": "Serie Pueblos y el título empieza por el pueblo («Wodaabe: …»). La voz (.srt ES del borrador 12: mismo texto que los borradores 8 y 10) cuenta qué buscan y por qué (ojos, dientes, alto), sin «mira qué raros», y nada se recrea con IA (vídeo de 2005 y fotos reales de Commons; las sequías, ahora con fotos reales: Skylab 1973 y cebúes de 2024). Las sequías y la marcha a Niamey cuentan lo que se borra; la fuente (Loftsdóttir, Cultural Survival, 2010) ya no está en pantalla pero sigue en la descripción (textos-youtube.txt). Cómo visitarlos con respeto: Níger no es destino recomendable y el aviso va una vez en la descripción («Viajar a Níger»)."
+  },
+  "L2": {
+    "estado": "❌",
+    "motivo": "No hay paquete del país Níger (guías, página, artículo de blog, vídeo de apertura) programado a la vez. Níger hoy no es un destino recomendable por la inseguridad en el Sahel (guion, apartado Respeto; descripción) y se decidió hacer un short suelto de la serie Pueblos al aprobar el guion (ok-paco.json, F3). No depende del guion ni de los textos: abrir o no el país lo deciden Estrategia y Paco."
+  },
+  "L3": {
+    "estado": "✅",
+    "como": "Es la historia de un pueblo y su fiesta dentro de la serie Pueblos del canal de historia y viajes; la tarjeta final dice «MÁS PUEBLOS BORRADOS» (config, card; hoja de planos, plano 23) y la descripción enlaza la lista «Pueblos borrados del mapa»."
+  },
+  "F2": {
+    "estado": "✅",
+    "como": "Narra solo Salma. Leído el .srt ES entero del borrador 12: no hay primera persona, ni nada vivido o contado por Paco; todo sale de las fuentes del guion."
+  },
+  "F4": {
+    "estado": "✅",
+    "como": "La voz no cambia (texto del .srt ES idéntico al del borrador 10) y sus cifras y nombres siguen con fuente en el guion de dirección y la descripción: wodaabe, Gerewol, septiembre, 7 días y 7 noches (Loncke 2009), ojos/dientes/alto, juezas, «a veces casado», sequías y Niamey/té (Loftsdóttir 2010), Boesen y cien mil (dato de 2001), Camp Nou, 2021 e In-Gall (Al Jazeera/AFP). Cambios pedidos en la revisión del borrador 10, comprobados: (1) rótulo de S01 «NÍGER · 1973 · AÑOS DEL VIAJE A LA LUNA» (wodaabe-short.cjs l. 55 y fotograma a 33,6 s) cuadra con la ficha NASA S73-35082 (ago 1973, sureste de Níger, «ravaged by drought»), anotada así en fotos/ATRIBUCIONES.txt; (2) rótulo de S03 «GANADO SIN LLUVIAS · SENEGAL · 2024» (config y fotograma f36.jpg) cuadra con su fuente (Monicacomma, Djilor, jul 2024, cebúes esperando las lluvias); (3) textos-youtube.txt: «NASA, Skylab 3 (Níger, 1973, dominio público) · Monicacomma (Djilor, Senegal, 2024, CC BY-SA 4.0)» en los créditos ES y «NASA Skylab 3 (public domain), Monicacomma (CC BY-SA 4.0)» en el paquete EN; (4) guion de dirección l. 51 describe las dos fotos con sus rótulos y fuentes, y l. 52 marca las placas antiguas como «(Ya no van)»."
+  },
+  "N4": {
+    "estado": "✅",
+    "como": "Leído el .srt ES entero: Salma no huele, no prueba, no camina ni toca nada; no hay hallazgos ni errores fingidos."
+  },
+  "N6": {
+    "estado": "✅",
+    "como": "Sin relleno ni moraleja: el cierre es un dato con fuente («En 2021, en In-Gall, volvieron a maquillarse para la fiesta», Al Jazeera/AFP) y después la pregunta P19 y la tarjeta."
+  },
+  "N12": {
+    "estado": "✅",
+    "como": "Primera frase = gancho, sin saludo. Sin «yo» y sin hablar de sí misma ni de Paco. Frases cortas (la más larga va partida en tres subtítulos). Lo sensorial («esos ojos») se ve en el clip. Capas: la fiesta, la historia (sequías, Niamey) y hoy (cien mil, 2021); no hay capa vivida porque Paco no ha ido (correcto por F2). La fuente va dentro del relato («Según la antropóloga Elisabeth Boesen»)."
+  },
+  "N13": {
+    "estado": "✅",
+    "como": "No es un vídeo de viaje práctico sino de Pueblos; aun así usa una pregunta en pantalla con su respuesta corta y su dato («¿Por qué ponen esos ojos?», s. 17,6 → «Ellas buscan ojos y dientes muy blancos…» → «Por eso los abren al máximo…»)."
+  },
+  "N33": {
+    "estado": "✅",
+    "como": "El título promete «el CONCURSO de belleza para hombres»: se dice en el s. 0,2-4,8 del .srt ES. La carátula w-D («ELLOS SE MAQUILLAN · ELLAS ELIGEN», mirada a 160 px) se dice en el s. 5,0-8,2. No hay «primero X y luego lo que has venido a ver»: la fiesta ocupa hasta el s. 32."
+  },
+  "N14": {
+    "estado": "✅",
+    "como": "Tono: buscadas en el .srt y los textos «trampa», «peligro», «ruina»: no salen; las sequías van en una frase seca. Cada bloque abre con el cambio en sus primeras palabras (la pregunta de los ojos, «Las juezas…», «Las sequías…»). Contraste mala/buena noticia: sequías → «En 2021… volvieron a maquillarse». El aviso de Níger va una sola vez y fuera de la voz (descripción). Cierre con pregunta y tarjeta «MÁS PUEBLOS BORRADOS · Mira el vídeo relacionado», sin «eso es todo» ni negro."
+  },
+  "F1": {
+    "estado": "✅",
+    "como": "Revisor nuevo (29 nov 2026, borrador 12): leída entera la ficha revisor-guion.md, las reglas N32, N23, M46 y F13 en video-checklist.md y la revisión anterior (borrador 10); comprobado por sí mismo E:/tmp-motor/wod/borrador12 (srt ES y EN y sus copias de ULTIMA, iguales byte a byte; mp4 de ULTIMA igual al del borrador; tiempos.json; log e informe; fotogramas a 33,6 s, 35,6 s, 36 s y 37,2 s), wodaabe-short.cjs, textos-youtube.txt, fotos/ATRIBUCIONES.txt y el guion de dirección. Texto del .srt ES igual que en el borrador 10 (la voz no cambia); solo cambian los tiempos (sin solapes) y el formato de hora (00:). Cambios de este borrador: rótulos de S01 y S03, créditos ES/EN, ATRIBUCIONES y guion."
+  },
+  "G1": {
+    "estado": "✅",
+    "como": "ok-paco.json: Paco aprobó los 20 primeros segundos («Sí, adelante», 29 nov). Desde entonces, dentro de esos 20 s solo cambian «Ellas eligen» sin «Y» (igual que la carátula aprobada) y el orden «ojos y dientes muy blancos, y un hombre alto» (N19): mismo sentido, sin dato nuevo. Paco los verá en el borrador antes de exportar (P6). La franja «Guárdalo y compártelo» está en el s. 20 (config, seguir)."
+  },
+  "G3": {
+    "estado": "✅",
+    "como": "Comparada la primera frase con la de los configs de Pueblos del motor (aché, águila, ainu, cormoranes, dimi, dukha, haenyeo, ifugao, kalash, konyak…): ninguna empieza por «Los X celebran…»; la más cercana, ifugao («Los ifugao cultivaron estas montañas…»), tiene otra construcción."
+  },
+  "N2": {
+    "estado": "✅",
+    "como": "Desde el fotograma 0 hay una cara pintada en primer plano (hoja de planos, plano 1; tiempos.json g0 = clip de 2005) y el giro «… para hombres» llega antes del s. 4,8."
+  },
+  "N9": {
+    "estado": "✅",
+    "como": "Orden en tiempos.json: gancho (g0, g1) → contexto (promesa, mapa) → la fiesta (ojos, dientes, juezas) → dato clave (sequías, cien mil y Camp Nou) → cierre con dato (2021) → pregunta → silencio → tarjeta."
+  },
+  "N15": {
+    "estado": "✅",
+    "como": "Justo después del gancho (s. 8,5-14,8 del .srt ES) va la promesa concreta «Cada septiembre, al acabar las lluvias, bailan siete días y siete noches para que los elijan», con la cifra 7 DÍAS Y 7 NOCHES en pantalla (config, bloque promesa). Nota para el documento: la lista «Texto que va al montaje» del guion de dirección sigue sin esa línea [promesa]; está en la config y en el .srt, y conviene añadirla al guion para que coincida."
+  },
+  "N16": {
+    "estado": "✅",
+    "como": "Lo que queda abierto desde el s. 1: un concurso de belleza para hombres en el que ellas eligen… ¿y qué gana el elegido? Se paga con «A veces, el elegido acaba casado» (s. 30-32,5) y el cierre vuelve al gancho («volvieron a maquillarse para la fiesta»). Todo con fuente, sin alarmismo, y se cierra."
+  },
+  "N27": {
+    "estado": "✅",
+    "como": "No es avance de un largo (no hay largo de los wodaabe). Cierra con la pregunta P19 «¿Tú cuántas noches aguantarías bailando?» (.srt 23)."
+  },
+  "M1": {
+    "estado": "✅",
+    "como": "tiempos.json: gancho (g0, g1) → promesa → mapa → desarrollo (ojos PP, dientes PM/GP) → pico (juezas, marcado pico) → contraste (sequías) → cifra (datoFuerte) → cierre → pregunta → silencio → tarjeta. En un short de 60 s la ficha rápida va en la cifra."
+  },
+  "M20": {
+    "estado": "✅",
+    "como": "No aplica: es un short (59,8 s según el acta, N10)."
+  },
+  "M32": {
+    "estado": "✅",
+    "como": "Valorado: no hay un gesto de oficio que ralentizar; el baile con los ojos en blanco se entiende mejor a velocidad real y con su canto (config: amb real del Gerewol)."
+  },
+  "M33": {
+    "estado": "✅",
+    "como": "Valorado: cortes duros dentro del baile. Los saltos de tiempo y lugar (2005 → 1997 → 1973 → 2024 → 1997 → 2014) los marcan los rótulos «FOUDOUK · NÍGER · 2005», «NÍGER · 1997», «NÍGER · 1973 · AÑOS DEL VIAJE A LA LUNA», «GANADO SIN LLUVIAS · SENEGAL · 2024» y «NIAMEY · 1997» (config l. 34, 45, 55 y fotogramas del borrador 12); en 60 s, los fundidos quitarían ritmo."
+  },
+  "M39": {
+    "estado": "✅",
+    "como": "No aplica: short sin vueltas a un lugar o persona de hace minutos."
+  },
+  "M46": {
+    "estado": "✅",
+    "como": "Rótulos del borrador 12 (config y fotogramas a 33,6 s y 36 s): ninguno repite la voz palabra por palabra. «NÍGER · 1973 · AÑOS DEL VIAJE A LA LUNA» sale sobre «Las sequías de los setenta y los ochenta» y añade lugar, año y referencia conocida (N32). «GANADO SIN LLUVIAS · SENEGAL · 2024» sale sobre «mataron sus rebaños» y dice dónde y cuándo es la foto, para no hacerla pasar por los wodaabe de los setenta. «7 DÍAS Y 7 NOCHES / EL GEREWOL», «100.000 / DATO DE 2001», «NIAMEY · 1997» como antes."
+  },
+  "N1": {
+    "estado": "✅",
+    "como": "Frases cortas, para el oído; la más larga (la promesa, 16 palabras) va partida en tres subtítulos (.srt ES 5-7 del borrador 12). Leído el .srt seguido: se entiende a la primera."
+  },
+  "N3": {
+    "estado": "✅",
+    "como": "Un dato potente por intervención (7 días y 7 noches en la promesa; cien mil en la cifra), colgado de la historia de la fiesta. La cifra lleva datoFuerte con 0,6 s de silencio total antes (acta, S9) y plano que aguanta (M19)."
+  },
+  "N11": {
+    "estado": "✅",
+    "como": "Short con pocas fechas en la voz: «los setenta y los ochenta» y «En 2021», que cierra. Las demás (1997, 2001, 2005, 1968-1974) van solo en rótulos."
+  },
+  "N17": {
+    "estado": "✅",
+    "como": "Una sola pregunta donde el porqué se puede adivinar: «¿Por qué ponen esos ojos?» (s. 17,6). No se repite el recurso en los otros bloques."
+  },
+  "N18": {
+    "estado": "✅",
+    "como": "No hay prueba social en la voz (.srt ES entero); tampoco hace falta en los textos."
+  },
+  "N19": {
+    "estado": "✅",
+    "como": "Lista del ideal: «Ellas buscan ojos y dientes muy blancos, y un hombre alto» (.srt 9-10). Lo más fuerte (ojos y dientes, que enlazan con la pregunta y con «Por eso los abren…») va primero; «alto» cierra."
+  },
+  "N20": {
+    "estado": "✅",
+    "como": "La única cifra grande, cien mil, lleva su comparación cotidiana en la voz y en la misma intervención: «Cabrían todos en el Camp Nou» (.srt 20), en condicional porque 105.000 es el aforo al terminar la reforma (fuentes del guion). La cifra base (Boesen 2007, dato de 2001, vía Wikipedia «Wodaabe») está comprobada y rotulada «DATO DE 2001». La comparación ilustra, no infla (100.000 < 105.000)."
+  },
+  "N21": {
+    "estado": "✅",
+    "como": "No hay tramo práctico en la voz; la pregunta final va en segunda persona («¿Tú cuántas noches…?»)."
+  },
+  "N23": {
+    "estado": "✅",
+    "como": ".srt ES del borrador 12: ninguna frase empieza por «Y», «Pero», «Entonces» ni «Además» («y un hombre alto» e «y enseñan los dientes» continúan la frase; «Por eso los abren…» responde a la pregunta, N24); .srt EN: «The women choose.». Los solapes que quedaban están arreglados: comprobados los fines y comienzos de los 23 subtítulos ES y los 15 EN, en la carpeta del borrador y en ULTIMA (idénticos): cada uno acaba antes de que empiece el siguiente (p. ej. EN 3,730→5,050; 32,480→32,860; 44,590→44,630; ES 6,610→6,650; 29,990→30,030; 36,980→37,020)."
+  },
+  "N24": {
+    "estado": "✅",
+    "como": "Causa antes que efecto: «buscan ojos y dientes blancos» → «por eso los abren»; «las sequías mataron sus rebaños» → «muchos se fueron a Niamey». El porqué de los ojos va como pregunta-gancho, que es la excepción permitida."
+  },
+  "N26": {
+    "estado": "✅",
+    "como": "No hay un caso concreto del mismo dato que la cifra general (cien mil): no aplica."
+  },
+  "N28": {
+    "estado": "✅",
+    "como": "Lo emocional (ojos, juezas, el elegido casado) va hasta el s. 32,5; los datos duros (sequías, Niamey, cien mil) del s. 32,9 al 46,6, en tramos separados, sin alternar frase a frase."
+  },
+  "N29": {
+    "estado": "✅",
+    "como": "No hay testimonios: no aplica."
+  },
+  "N30": {
+    "estado": "✅",
+    "como": "«Según la antropóloga Elisabeth Boesen, son unos cien mil»: el contexto (quién lo dice) va antes y la cifra al final de la frase. Que se refiere a los wodaabe lo dejan claro el «sus rebaños» de antes y la gente de la foto (W44)."
+  },
+  "N31": {
+    "estado": "✅",
+    "como": "Tras el daño («mataron sus rebaños») se dice cómo están después, con fecha y fuente: «son unos cien mil» (rotulado DATO DE 2001) y «En 2021, en In-Gall, volvieron a maquillarse para la fiesta» (Al Jazeera/AFP). El rótulo de los cebúes («GANADO SIN LLUVIAS · SENEGAL · 2024») no afirma nada de los wodaabe hoy."
+  },
+  "N32": {
+    "estado": "✅",
+    "como": "El periodo de la voz («Las sequías de los setenta y los ochenta») lleva en pantalla, sobre la foto del Skylab, la fecha exacta y una referencia conocida: «NÍGER · 1973 · AÑOS DEL VIAJE A LA LUNA» (fotograma a 33,6 s). Es verdad para 1973 (último alunizaje, Apolo 17, dic 1972; anotado en el guion de dirección l. 51). Las fechas exactas 1968-1974 y mediados de los 80 siguen en la descripción con su fuente (Loftsdóttir 2010). «En 2021» es reciente y no necesita ancla."
+  },
+  "S6": {
+    "estado": "✅",
+    "como": "Config (musica.trozos) y log del borrador 12 (misma config de música): la música entra en promesa→dientes (7,6 s, 20,4 s) y en sequías→pregunta (31,9 s, 24 s), a -1 dB bajo la voz (F8 de Paco: «la música no la escucho»); en el pico (juezas, 26,9-31,9 s) no hay música y manda el canto real del Gerewol, que es lo más vivo. La pérdida (sequías→cifra) lleva música y la baja antes del cambio de tono (S8, informe) y el datoFuerte con silencio (S9, acta). Es la misma pista (SFX_fading-shoreline) en los dos tramos; la elige Paco de oído (S5) y el tempo lo confirma él al escuchar."
+  },
+  "Y2": {
+    "estado": "✅",
+    "como": "estudio-titulo.md: buscador predictivo de YouTube y Google en español e inglés («gerewol», «wodaabe tribu», «wodaabe de niger», «tribu donde las mujeres eligen a los hombres», «wodaabe tribe»…)."
+  },
+  "Y11": {
+    "estado": "✅",
+    "como": "ok-paco.json (Y13): Paco aprobó título y carátula w-D («Vale, el concurso», 29 nov) antes del guion v2 (F3) y de la voz (F5)."
+  },
+  "Y15": {
+    "estado": "✅",
+    "como": "Mirada caratula/w-D-160.png: una cara de cerca, «LOS WODAABE» en caja, «ELLOS SE MAQUILLAN» y «ELLAS ELIGEN» en naranja, Barlow Condensed, bandera y NÍGER arriba, sello BORRADO DEL MAPA arriba a la derecha. Es la misma imagen que usará 🌍 Web como portada del blog y de la Web Story (config: portada w-D.png)."
+  },
+  "Y19": {
+    "estado": "✅",
+    "como": "Regla de PROBAR: ninguna de las propuestas de estudio-titulo.md (dos rondas) va encuadrada como pérdida, así que no se incumple el «nunca las tres»."
+  },
+  "Y20": {
+    "estado": "✅",
+    "como": "Lo que promete el título («concurso de belleza… para hombres») es la primera frase del .srt ES (0,2-4,8 s)."
+  },
+  "Y21": {
+    "estado": "✅",
+    "como": "«In-Gall» se escribe igual en la voz y el .srt ES/EN («En 2021, en In-Gall»), en la descripción (dos veces, incluida ya «en la Cure Salée de In-Gall») y en los créditos («In-Gall, 2014»); grep en publicaciones-registro.md: no hay otros vídeos de Níger ni de los wodaabe, así que esta forma queda fijada. Níger, Niamey y Foudouk también van con la misma forma en todo el paquete (en inglés, «Niger» sin tilde, como corresponde)."
+  },
+  "P1": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: YouTube sin marca de contenido alterado (vídeo de 2005 y fotos reales de Commons, sin imagen generada ni animada; la voz de Salma no cuenta); TikTok con etiqueta, siempre. Buscada la palabra «IA» en título, descripción, etiquetas, comentario, paquete EN y TikTok: no aparece."
+  },
+  "P8": {
+    "estado": "✅",
+    "como": "Vídeo nuevo: no se toca nada ya publicado (publicaciones-registro.md no tiene nada de los wodaabe ni de Níger)."
+  },
+  "P16": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: la primera línea de la descripción repite la promesa del gancho con la palabra clave: «Los wodaabe, pastores nómadas de Níger, celebran un concurso de belleza para hombres: ellos se maquillan y ellas eligen.», y la segunda añade los siete días y siete noches. Igual en el paquete EN y en TikTok."
+  },
+  "P17": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: del más específico al más genérico en los tres sitios: YouTube «#Gerewol #Wodaabe #Níger», paquete EN «#Gerewol #Wodaabe #Niger» y TikTok «#Gerewol #Wodaabe #Níger #Cultura». #Gerewol (la fiesta) va primero, luego el pueblo, el país y, en TikTok, el tema general."
+  },
+  "P19": {
+    "estado": "✅",
+    "como": "Revisor nuevo (29 nov 2026), sobre la exportación final salida-short/pueblos-wodaabe-short-v1.mp4 y -tiktok.mp4. (1) Fotogramas sacados con ffmpeg en E:/tmp-motor/wod/rev-p19g4: a 19,5 s no hay franja (sale el avatar de Salma); a 20,5 s y 22 s, en los dos mp4, la franja naranja dice «GUÁRDALO Y COMPÁRTELO» (sin emoji, legible, con su ♥ del motor y «BORRADO DEL MAPA» debajo); no queda «sígueme». Config wodaabe-short.cjs l. 85: seguir {texto:\"Guárdalo y compártelo\", seg:20}. (2) Voz final: .srt ES de los dos mp4, subtítulo 23 (52,45-55,34 s), justo antes de la tarjeta: «¿Tú cuántas noches aguantarías bailando?», pregunta concreta sobre el tema (los 7 días y 7 noches del Gerewol) que se contesta en una línea; no es «¿qué te ha parecido?» (config l. 67, bloque pregunta). (3) Comentario fijado (textos-youtube.txt l. 38-42): arriba la misma pregunta «¿Tú cuántas noches aguantarías bailando? Te leo en comentarios 👇» y, al final antes de la línea de créditos 📷, «📌 Guárdalo para tu viaje y compártelo con quien iría contigo». (4) Contestar los comentarios en las primeras 24 h es tarea posterior a publicar (respuestas preparadas y aprobadas por Paco): no se puede comprobar en el montaje; queda pendiente para después de publicar."
+  },
+  "G4": {
+    "estado": "✅",
+    "como": "No aplica: G4 es para biografías y series de viajeros (presentar a la persona en los primeros segundos). Este short es de la serie Pueblos y no cuenta la vida de una persona ni de un viajero; el gancho equivalente lo cubren N2, N33 y G1 (cara pintada desde el fotograma 0 y «concurso de belleza para hombres» antes del s. 4,8, .srt ES)."
+  }
+}
