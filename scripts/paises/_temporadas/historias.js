@@ -545,7 +545,7 @@ module.exports = [
     ],
   },
   // Short 9:16 · Pueblos (encargo de 🎬 Vídeo, 29 nov 2026; P12/P15) · montaje: salma marketing/pueblos/wodaabe · guion y fuentes: docs/pueblos-wodaabe-short-guion-direccion.md
-  // Textos: pueblos/wodaabe/textos-youtube.txt. Fecha de YouTube: la pone Estrategia (pendiente). Sus ATRIBUCIONES.txt van con «|»: los autores, aquí en atrFotos.
+  // Textos: pueblos/wodaabe/textos-youtube.txt. YouTube rnykTBFnLic, jue 3 dic 2026 a las 16:00 (poner youtube: 'rnykTBFnLic' SOLO cuando sea público), TikTok a las 18:00. Sus ATRIBUCIONES.txt van con «|»: los autores, aquí en atrFotos.
   // Fuera (sin fuente seria): «robo de esposas», edad de las juezas, premio al ganador. Sin niños ni juezas en primer plano (no consta su edad).
   {
     orden: 222,
