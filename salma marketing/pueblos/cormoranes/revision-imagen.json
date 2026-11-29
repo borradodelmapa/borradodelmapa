@@ -103,5 +103,29 @@
   "M25": {
     "estado": "✅",
     "como": "Ningún subtítulo pasa de 2 líneas (SRT y fotogramas); el nuevo «¿Irías a Uji a verlo?» es de una línea y dura 1,9 s. Avisos que siguen: «Un nudo en el cuello» 1,1 s (M45 del motor) y «el único sitio de Japón… capturarlos» se queda ≈ 0,4 s sobre la postal del Nagara (24,1-24,5 s)."
+  },
+  "P3": {
+    "estado": "❌",
+    "motivo": "Hoy solo se puede ver que el blog (main e733c1624) tiene su propio mp4 y aún no el reproductor de YouTube (id i8h5TFYtzhI anotado para el 2 dic); que sea el mismo vídeo en blog, Shorts y TikTok y que la pestaña Shorts del canal cuadre con la fila de la serie se comprueba en el estreno del 2 dic."
+  },
+  "P10": {
+    "estado": "❌",
+    "motivo": "Las redes están bien repartidas (YouTube programado en Studio, i8h5TFYtzhI, 2 dic 16:00; TikTok solo por Metricool, 446395113, 18:00; nada en Instagram), pero la regla pide dejar el comentario como tarea programada y esa tarea no se pudo crear (permiso denegado): queda pendiente de Paco."
+  },
+  "P11": {
+    "estado": "❌",
+    "motivo": "La programación está anotada en docs/publicaciones-registro.md (29 nov, Studio y Metricool), pero mirar en cada red que el texto salió tal cual y que el vídeo está público solo se puede hacer tras el estreno del 2 dic; se comprueba y se anota entonces."
+  },
+  "Y1": {
+    "estado": "✅",
+    "como": "La evidencia de Studio recoge título, descripción completa de textos-youtube.txt, 10 etiquetas, miniatura corm-L-yt.jpg, lista «Pueblos borrados del mapa» y vídeo relacionado (ainu); capítulos no aplican a un short. Comprobado antes de programar."
+  },
+  "Y9": {
+    "estado": "✅",
+    "como": "En blog/viajes/el-pajaro-que-pesca-para-el-hombre-cormoranes-japon.html (origin/main) «pesca con cormoranes» está en el <title> y en la meta descripción, y hay JSON-LD VideoObject con miniatura, contentUrl (mp4 presente) y duración; sin capítulos por ser short. La Web Story enlaza a la entrada y usa la misma carátula y título."
+  },
+  "Y17": {
+    "estado": "✅",
+    "como": "Se prepararon 13 carátulas (corm-A a corm-M) y Paco eligió la L (ok-paco.json, 28 nov); «Probar y comparar» de Studio no existe para Shorts y la medición de la regla es de cada largo, así que la parte A/B no aplica a este short."
   }
 }
