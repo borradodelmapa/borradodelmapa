@@ -272,4 +272,117 @@ module.exports = [
     ],
     cierre: 'Pueblos borrados del mapa: pueblos, oficios y costumbres que se están borrando, y cómo verlos con respeto.',
   },
+  // Short 9:16 · «Viajeros del mundo · 2» (P12/P15; Paco: «Sí, hazla», 29 nov 2026) · montaje: salma marketing/pueblos/bird-vida (ULTIMA, v52)
+  // Textos y fuentes: pueblos/bird-vida/textos-youtube.txt y docs/bird-biografia-guion-v8.md (+ la tabla F4 de bird-biografia-guion-direccion.md). YouTube mar 1 dic 2026 a las 16:00.
+  // Las recreaciones de Runway no se usan como fotos: todo lo de la entrada son grabados y fotos reales de Wikimedia Commons.
+  {
+    orden: 169,
+    slug: 'isabella-bird-mujeres-viajeras-medio-mundo-sola',
+    fecha: '2026-12-01',
+    serie: 'Pueblos borrados del mapa',
+    cap: 'Viajeros del mundo · 2',
+    pais: 'Japón',
+    caratula: 'salma marketing/pueblos/bird-vida/caratula/bird-vida-caratula-desafio.png', // miniatura de YouTube (Y13, «OK» de Paco 28 nov) = portada del blog y de la story (Y15)
+    titulo: 'Isabella Bird: la viajera que recorrió medio mundo sola y levantó cinco hospitales',
+    resumen: 'De niña la daban por inválida. Isabella Bird acabó recorriendo medio mundo sola para contar cómo vivían pueblos lejanos, de los ainu de Japón a los kurdos, y con su dinero levantó cinco hospitales.',
+    video: 'viajeros-2-bird-vida.mp4',
+    realidad: 'Capítulo documental narrado por Salma. Lo que se cuenta sale de sus libros y de la biografía de Anna M. Stoddart (1906); las fotos de esta página son grabados y fotos reales de Wikimedia Commons (autores al final). En el vídeo, las escenas rotuladas «RECREACIÓN» y la cara de la portada están recreadas. No es un viaje de Paco.',
+    creditosDe: 'salma marketing/pueblos/bird-vida',
+    creditosIds: [], // los autores de las fotos van en atrFotos y creditosExtra
+    atrFotos: {
+      'bird-1900.png': { autor: 'fotógrafo sin nombre (Woman\'s Work for Woman, 1900)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Isabella_Bird_Bishop_(Woman%27s_Work_for_Woman,_1900).png' },
+      'reales/fildes-doctor.png': { autor: 'Luke Fildes', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Luke_Fildes_(1891)_The_Doctor.png' },
+      'reales/jackson-longs-sureste.jpg': { autor: 'William Henry Jackson (NARA)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Long%27s_Peak,_from_the_southeast._Larimer_County,_Colorado_-_NARA_-_517495.jpg' },
+      'reales/jackson-longs-estes.jpg': { autor: 'William Henry Jackson (Library of Congress)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Long%27s_Peak,_from_Estes_Park_-_W.H._Jackson_photo._LCCN95514237.jpg' },
+      'reales/lady-p88.png': { autor: 'grabado de «A Lady\'s Life in the Rocky Mountains» (1879)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:A_lady%27s_life_in_the_Rocky_mountains_p88.png' },
+      'reales/torii-bird.jpg': { autor: 'Isabella Bird', lic: 'CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Torii_by_Isabella_Bird.jpg' },
+      'reales/persia-tienda.png': { autor: 'grabado de «Journeys in Persia and Kurdistan» (1891)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Dastgird_Tent.png' },
+      'reales/persia-castillo.png': { autor: 'grabado de «Journeys in Persia and Kurdistan» (1891)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Castle_of_Ardal.png' },
+      'reales/corea-seul-1894.png': { autor: 'Isabella Bird', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:1894_seoul.png' },
+      'yangtze-237-foto.jpg': { autor: 'Isabella Bird («The Yangtze Valley and Beyond»)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:The_Yangtze_Valley_and_Beyond_by_Isabella_Bird_page_237.jpg' },
+      'yangtze-107-foto.jpg': { autor: 'Isabella Bird («The Yangtze Valley and Beyond»)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:The_Yangtze_Valley_and_Beyond_by_Isabella_Bird_page_107.jpg' },
+      'yangtze-116-foto.jpg': { autor: 'Isabella Bird («The Yangtze Valley and Beyond»)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:The_Yangtze_Valley_and_Beyond_by_Isabella_Bird_page_116.jpg' },
+      'longs-hoy.jpg': { autor: 'Thomson200', lic: 'CC0', u: 'https://commons.wikimedia.org/wiki/File:Longs_Peak_viewed_from_RMNP,_July_2016.jpg' },
+    },
+    creditosIntro: 'Grabados y fotos de Wikimedia Commons con licencia libre o de dominio público. Gracias a sus autores:',
+    creditosExtra: [
+      ['Isabella Bird hacia 1900 · fotógrafo sin nombre', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Isabella_Bird_Bishop_(Woman%27s_Work_for_Woman,_1900).png'],
+      ['«The Doctor» (1891) · Luke Fildes', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Luke_Fildes_(1891)_The_Doctor.png'],
+      ['El pico Longs en 1872-1873 · William Henry Jackson (NARA, Library of Congress)', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Long%27s_Peak,_from_the_southeast._Larimer_County,_Colorado_-_NARA_-_517495.jpg'],
+      ['Estes Park y el pico Longs (h. 1876) · Albert Bierstadt', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Albert_Bierstadt,_Estes_Park_and_Longs_Peak,_circa_1876.jpg'],
+      ['El pico Longs hoy · Thomson200', 'CC0', 'https://commons.wikimedia.org/wiki/File:Longs_Peak_viewed_from_RMNP,_July_2016.jpg'],
+      ['El pico Longs al amanecer · OKJaguar', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Longs_Peak_from_the_Dream_Lake_trail_at_sunrise,_Rocky_Mountain_National_Park,_Colorado,_USA.jpg'],
+      ['«Ainu» y «Torii» · Isabella Bird', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Torii_by_Isabella_Bird.jpg'],
+      ['Foto de viaje de Isabella Bird · National Library of Scotland', 'CC BY 4.0', 'https://commons.wikimedia.org/wiki/File:Travel_photograph_by_Isabella_Bird.jpg'],
+      ['Corea, páginas de «Korea and Her Neighbours» · The British Library', 'Sin restricciones', 'https://commons.wikimedia.org/wiki/File:315_of_%27Korea_and_her_Neighbours._A_narrative_of_travel,_with_an_account_of_the_recent_vicissitudes_and_present_position_of_the_country_..._With_maps_and_illustrations%27_(11249152694).jpg'],
+      ['Grabados y fotos de sus libros de las Rocosas, Persia, Corea y China · Isabella Bird', 'Public domain', 'https://commons.wikimedia.org/wiki/File:The_Yangtze_Valley_and_Beyond_by_Isabella_Bird_page_Frontispiece.jpg'],
+    ],
+    fotos: { portada: 'bird-1900.png', galeria: [
+      ['reales/jackson-longs-estes.jpg', 'El pico Longs desde Estes Park, en una foto de 1872.'],
+      ['reales/lady-p88.png', 'Grabado de su libro de las Montañas Rocosas (1879).'],
+      ['yangtze-116-foto.jpg', 'Los rápidos del Yangtsé en invierno, foto de Isabella Bird.'],
+      ['reales/persia-castillo.png', 'El castillo de Ardal, grabado de su libro de Persia (1891).'],
+      ['yangtze-107-foto.jpg', 'Los sirgadores de su barca por el Yangtsé, foto de Isabella Bird.'],
+      ['longs-hoy.jpg', 'El pico Longs hoy, desde el Parque Nacional de las Montañas Rocosas.'],
+    ] },
+    cifras: [['1831', 'Nace en Inglaterra'], ['4.346 m', 'El pico Longs, en 1873'], ['5', 'Hospitales con su dinero']],
+    story: {
+      portadaSola: true, // la carátula ya lleva su texto: va sola delante
+      portada: 'bird-1900.png',
+      slides: [
+        { foto: 'bird-1900.png', h: 'Una misión', t: 'Isabella Bird recorrió medio mundo, sola, para contar cómo vivían pueblos lejanos.', credito: ['fotógrafo sin nombre', 'Public domain'] },
+        { foto: 'reales/fildes-doctor.png', h: 'La inválida', t: 'De niña tenía la espalda mal. A los 22, un médico le recetó un viaje en barco, y volvió mucho más sana.', credito: ['Luke Fildes', 'Public domain'] },
+        { foto: 'reales/jackson-longs-sureste.jpg', h: 'Las Rocosas, 1873', t: 'Subió el pico Longs, de 4.346 metros, con un trampero tuerto. Y se lo contó todo a su hermana.', credito: ['William Henry Jackson', 'Public domain'] },
+        { foto: 'reales/persia-tienda.png', h: 'Persia y Kurdistán', t: 'En 1890 durmió en casas kurdas compartidas con mulas, burros y vacas.', credito: ['Isabella Bird', 'Public domain'] },
+        { foto: 'yangtze-107-foto.jpg', h: 'China, 1896', t: 'Hacía sus propias fotos. Allí, a los 64, le dieron una pedrada en la cabeza. Y siguió.', credito: ['Isabella Bird', 'Public domain'] },
+        { foto: 'reales/corea-seul-1894.png', h: 'Cinco hospitales', t: 'Con su dinero levantó hospitales en Cachemira, la India, Corea y China.', credito: ['Isabella Bird', 'Public domain'], salida: 'Leer la historia completa' },
+      ],
+    },
+    secciones: [
+      { h: 'La inválida', foto: ['reales/fildes-doctor.png', '«The Doctor», cuadro de Luke Fildes (1891).'], p: [
+        '**Isabella Bird** nació en Inglaterra en **1831**. De pequeña tenía la espalda mal, dolores de cabeza y no dormía, y siempre decía lo mismo: que estaba muy cansada.',
+        'A los **22 años** un médico le recetó un viaje por mar. Se fue a Canadá y Estados Unidos y volvió mucho más sana. Años después, un médico de Edimburgo la resumió así: «*the invalid at home and the Samson abroad*», inválida en casa y Sansón de viaje.',
+      ] },
+      { h: 'Cartas que se hicieron libros', foto: ['reales/jackson-longs-sureste.jpg', 'El pico Longs en 1873, en una foto de William Henry Jackson.'], p: [
+        'Viajaba sola y lo contaba todo en cartas a su hermana **Henrietta**. Esas cartas acabaron siendo libros: *A Lady\'s Life in the Rocky Mountains* (1879) y *Unbeaten Tracks in Japan* (1880).',
+        'En **1873** subió el **pico Longs**, en Colorado (4.346 metros), con un trampero al que le faltaba un ojo, «Rocky Mountain Jim». Según el Servicio de Parques Nacionales de EE. UU., fue la cuarta mujer en llegar arriba.',
+      ] },
+      { h: 'Contar cómo vivían', foto: ['reales/torii-bird.jpg', 'Un torii, dibujado por Isabella Bird en Japón.'], p: [
+        'Viajaba con una misión: ver y contar cómo vivían pueblos lejanos.',
+        'En **1878** durmió en las casas de los **ainu** de Hokkaido y lo apuntó todo: su viaje con ellos es el capítulo uno de esta serie.',
+      ], enlaces: [['Isabella Bird y los ainu: le pidieron que el Gobierno no se enterara', '/blog/viajes/los-ainu-confiaron-en-una-viajera-inglesa']] },
+      { h: 'Persia, el Kurdistán y China', foto: ['reales/persia-tienda.png', 'Una tienda en Dastgird, grabado de su libro de Persia (1891).'], p: [
+        'En **1890** cruzó Persia y el Kurdistán. Su biógrafa cuenta que dormía en casas kurdas compartidas con mulas, burros y vacas.',
+        'En China, en **1896**, hacía sus propias fotos, que salieron en *The Yangtze Valley and Beyond* (1899). En Liangshan, una turba le gritó «diablo extranjero» y le dio una pedrada en la cabeza. Tenía **64 años**, y siguió viajando.',
+      ] },
+      { h: 'Cinco hospitales', foto: ['reales/corea-seul-1894.png', 'Seúl en 1894, en una foto de Isabella Bird.'], p: [
+        'En **1881**, a los 49 años, se casó con **John Bishop**, el médico de su hermana. Él murió en **1886**.',
+        'Con su dinero levantó hospitales: el **John Bishop Memorial**, en Cachemira, el **Henrietta Bird**, cerca de Amritsar (India), y tres más en **Seúl**, Paoning-fu y Chow-fu, en China. Ella los llamaba «*memorials of my husband, my parents, and my sister*».',
+        'Para mantenerlos, según su biógrafa, recortaba al máximo sus propios gastos.',
+      ] },
+      { h: 'Con una escalera', foto: ['bird-1900.png', 'Isabella Bird hacia 1900.'], p: [
+        'A los **69 años** recorrió Marruecos, y para subir al caballo llevaba una escalera ligera.',
+        'Murió en Edimburgo en **1904**. Sus libros se siguen leyendo para saber cómo vivían aquellos pueblos.',
+      ] },
+    ],
+    ficha: [
+      '**Pico Longs:** en el Parque Nacional de las Montañas Rocosas (Colorado, EE. UU.), 4.346 metros. Subir a la cima es una ruta larga y de alta montaña: infórmate en la web del parque.',
+      '**Upopoy (Shiraoi, Hokkaido):** el Museo Nacional Ainu, a una hora de Sapporo en tren. Cierra los lunes (web oficial).',
+      '**Sus libros:** están libres y gratis en Internet Archive (enlaces abajo).',
+    ],
+    nota: 'Datos de noviembre de 2026; horarios y accesos cambian, confírmalos en la web oficial antes de ir.',
+    fuentes: [
+      W('Anna M. Stoddart: «The Life of Isabella Bird (Mrs. Bishop)» (1906), Internet Archive', 'https://archive.org/details/lifeofisabellabi00stoduoft'),
+      W('Isabella Bird: «A Lady\'s Life in the Rocky Mountains» (1879), Internet Archive', 'https://archive.org/details/ladyslifeinrocky00birdrich'),
+      W('Isabella Bird: «Unbeaten Tracks in Japan» (1880), Internet Archive', 'https://archive.org/details/unbeatentracksin02184gut'),
+      W('Isabella Bird: «Journeys in Persia and Kurdistan» (1891), Internet Archive', 'https://archive.org/details/journeysinpersia01birdiala'),
+      W('Isabella Bird: «Korea and Her Neighbours» (1898), Internet Archive', 'https://archive.org/details/koreaherneighbou0000bird'),
+      W('Isabella Bird: «The Yangtze Valley and Beyond» (1899), Internet Archive', 'https://archive.org/details/yangtzevalleybe00bird'),
+      W('Servicio de Parques Nacionales de EE. UU.: la subida de Bird al pico Longs', 'https://www.nps.gov/romo/bird_climb_longs_peak.htm'),
+      W('Wikipedia: Isabella Bird', 'https://en.wikipedia.org/wiki/Isabella_Bird'),
+      W('Wikipedia: Longs Peak', 'https://en.wikipedia.org/wiki/Longs_Peak'),
+      W('Upopoy: información oficial (abril de 2026)', 'https://ainu-upopoy.go.jp/en/wp-content/uploads/sites/2/2026/04/0a861bc42e82b35e4bc85ab3090b23c2.pdf'),
+    ],
+    cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
+  },
 ];
