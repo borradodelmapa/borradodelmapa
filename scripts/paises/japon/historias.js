@@ -164,7 +164,7 @@ module.exports = [
     cierre: 'Diario de grandes viajeros: viajeros que contaron lo que vieron, y lo que pasó después.',
   },
   // Short 9:16 · T40 (encargo de Estrategia, 29 nov 2026) · montaje: salma marketing/pueblos/cormoranes (ULTIMA-short) · guion y fuentes: docs/pueblos-cormoranes-short-guion-direccion.md
-  // Textos: pueblos/cormoranes/textos-youtube.txt. YouTube mié 2 dic 2026 a las 16:00, TikTok a las 18:00. Las fotos de C01-C35 llevan su autor aquí (su ATRIBUCIONES.txt va con «|»).
+  // Textos: pueblos/cormoranes/textos-youtube.txt. YouTube i8h5TFYtzhI, mié 2 dic 2026 a las 16:00 (poner youtube: 'i8h5TFYtzhI' SOLO cuando sea público), TikTok a las 18:00. Las fotos de C01-C35 llevan su autor aquí (su ATRIBUCIONES.txt va con «|»).
   {
     orden: 168,
     slug: 'el-pajaro-que-pesca-para-el-hombre-cormoranes-japon',
