@@ -30,7 +30,7 @@ const cfg = {
   musica, sintonia: { src: 'SFX_sintonia-pueblos', db: -8, dbVoz: -14, mapas: true },
   cardSecs: 3.5, kb: 0.8, seguir: { activo: true, texto: 'GUÁRDALO Y COMPÁRTELO', en: 'serie' },
   cardP1: 3.5, card: TT ? { l1: 'VIAJEROS DEL MUNDO', l2: 'SÍGUEME PARA MÁS', l3: '', l4: '', l5: '' } : { l1: 'VIAJEROS DEL MUNDO', l2: 'SUSCRÍBETE AL CANAL', l3: '', l4: '', l5: '' },
-  fecha: '2026-12-10',
+  fecha: '2026-12-10', fechaTikTok: '2026-12-10',
   descartes: {
     S10: 'excepción de Paco: «Sí, jueves 10 con la misma música» (30 nov 2026); Fading Shoreline también en Tailandia 2 y Schwarzenbach esa semana',
     N10: 'serie «Viajeros del mundo» en formato de ~2:20, como los capítulos 1-3 (excepción confirmada por Paco: «Sí, exporta», 30 nov 2026, v15 de 2:40)',
