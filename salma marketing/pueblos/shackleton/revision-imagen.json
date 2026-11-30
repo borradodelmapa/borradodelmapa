@@ -1,0 +1,130 @@
+{
+  "_meta": {
+    "video": "salida/viajeros-5-shackleton-v15.mp4 = ULTIMA/que-harias-si-el-hielo-aplasta-tu-barco-shackleton.mp4 (idénticos byte a byte; 159,6 s, 1080x1920; borrador del 30/11/2026 15:31)",
+    "revisor": "revisor-imagen (subagente nuevo, ojos frescos), 30 nov 2026, pasada sobre la v15",
+    "hojas": "scratchpad rev15: hoja-01..04.jpg (1 fps, 40 s cada una), inicio.jpg (0-3 s a 10 fps), final.jpg (150 s-fin a 4 fps), cien.jpg (136-140 s a 4 fps), q98.jpg (cita a 540 px), car160.png; silencedetect del audio desde 150 s; planos según viajeros-5-shackleton-v15-tiempos.json (mismo plan y mismos subtítulos que la v14)",
+    "resumen": "26 ✅ · 0 ❌ (son las 26 claves que enumera la ficha, aunque su cabecera diga 27) + cruces Y3 y P2 ✅. El único ❌ de la v14 (M28, bandas negras en n11-amanecer-rosa-rec) está arreglado en la v15."
+  },
+  "F9": {
+    "estado": "✅",
+    "como": "Todas las fotos son de la expedición del Endurance (Hurley/«South», SLNSW, RMG, LoC/Underwood, Gunn) y el dibujo de «South» (1919, probablemente Marston); Georgia del Sur y «hoy» van con mapa propio. Ninguna es de otro sitio."
+  },
+  "F10": {
+    "estado": "✅",
+    "como": "No hay ningún clip ajeno: el movimiento lo dan los mapas propios (nimrod, cruce, bote, georgia, hoy)."
+  },
+  "P4": {
+    "estado": "✅",
+    "como": "Solo adultos de la expedición, nada humillante ni restos humanos; solo se nombra a figuras públicas (Shackleton, Hurley, Worsley no rotulado)."
+  },
+  "S1": {
+    "estado": "✅",
+    "como": "Voz + ambiente por bloque + música con bajadas: el informe del motor da S7 (ambiente antes de cada corte y de cada lugar), S8 (bajadas en pregunta, nimrod, hundido, yelcho) y S9 (silencios de ~0,55 s medidos en 62,7, 90,4 y 126,7 s)."
+  },
+  "S4": {
+    "estado": "✅",
+    "como": "En pantalla solo «FOTO REAL», «FOTO DE FRANK HURLEY», «DIBUJO PUBLICADO EN «SOUTH»»: nada presenta el sonido como real."
+  },
+  "M15": {
+    "estado": "✅",
+    "como": "inicio.jpg: 0-0,2 s la portada con la cara de Shackleton; desde 0,2 s la 10, Shackleton y Worsley asomados al barco tumbado (dos figuras humanas visibles), rótulo FOTO REAL · ANTÁRTIDA, 1915 desde 0,5 s."
+  },
+  "Y4": {
+    "estado": "✅",
+    "como": "La portada ocupa los primeros 0,2 s y va también como imagen adjunta del mp4 (stream png attached pic)."
+  },
+  "Y14": {
+    "estado": "✅",
+    "como": "Shackleton real (Hurley, 1916) a más de media imagen, alto contraste; más de 3-4 palabras por el diseño de la serie, aprobado por Paco (ok-paco Y13/Y18)."
+  },
+  "Y18": {
+    "estado": "✅",
+    "como": "Un protagonista mirando a cámara, fondo oscuro, BOTE en naranja, sello arriba, texto abajo. Aprobada por Paco («OK ME GUSTA»)."
+  },
+  "Y23": {
+    "estado": "✅",
+    "como": "A 160 px se lee: «Viajeros del mundo · Shackleton · 1916 · 1.300 km en un BOTE por el océano Antártico». Quien no sabe nada entiende que un explorador cruzó el océano Antártico en un bote en 1916: es la historia del vídeo."
+  },
+  "N7": {
+    "estado": "✅",
+    "como": "Cada segundo encaja con el subtítulo: barco tumbado/aplastado/partido en el gancho; barco atrapado en «Nadie en el mundo sabe»; retrato en «Se llamaba»; despedida del Caird con «FOTO REAL · LA SALIDA DEL BOTE, 1916» en «cruzó mil trescientos kilómetros… en un bote»; mapa Nimrod; Gunn en la cita del burro; velas en 1914; mapa del cruce; perros en «trineos y perros»; barco atrapado en «el hielo cerró el barco»; 281 DÍAS sobre hombres en el hielo; Hurley con su cámara; foto nocturna en «Hasta de noche»; −26 °C sobre la cubierta helada; «The End»/restos en «se hundió» y «se va, chicos»; campamento y desembarco en la isla Elefante; botadura del Caird; mapa 1.300 KM; dibujo de la ola en toda la cita con el retrato en «en veintiséis años de mar»; mapa de Georgia; grupo de la isla en «Faltaban los veintidós»; el Yelcho; hombres saludando y «All safe»; grupo en «De los veintiocho»; retrato en «murió en 1922»; Endurance de noche con 3.008 M; mapa HOY; Caird en el mar en la pregunta final."
+  },
+  "M18": {
+    "estado": "✅",
+    "como": "final.jpg (v15): el último plano (152,5-156,1 s) es el James Caird en el mar (n71) con «¿Tú te habrías subido a ese bote?»: el bote de la historia y el de la carátula."
+  },
+  "M21": {
+    "estado": "✅",
+    "como": "Retrato 23 mirando a cámara en «Se llamaba Ernest Shackleton» (14-16,6 s) y n61 mirando a cámara en «murió en 1922» (131,6-136 s)."
+  },
+  "M24": {
+    "estado": "✅",
+    "como": "El plano de asombro, la 01 (Endurance de noche), dura ~5,3 s (139,4-144,8 s): 3.008 M hasta ~141,5 s y después limpio con «de profundidad» antes del mapa HOY."
+  },
+  "M26": {
+    "estado": "✅",
+    "como": "No es un vídeo de oficio; Hurley con su cinematógrafo (57-58 s) y bajo la proa (58-61 s) enseña la acción real de fotografiar."
+  },
+  "M28": {
+    "estado": "✅",
+    "como": "Todos los cortes entran resueltos. El de la v14 queda arreglado: en cien.jpg, n11-amanecer-rosa-rec (136,3-139,4 s, «Cien años después de su entierro, en 2022») llena los 1080x1920 en todos los fotogramas, sin franjas negras arriba ni abajo, y sigue limpio hasta el corte a la 01 (139,4 s)."
+  },
+  "M35": {
+    "estado": "✅",
+    "como": "Retrato 23 antes de «Ernest Shackleton» (14 s); Gunn (22) desde «A su mujer le escribió» (33 s), antes de la cita; Hurley (25) al decir «Frank Hurley» (57,3 s); retrato 23 en «en veintiséis años de mar» (95 s); n61 con «Shackleton murió en 1922» (131,6 s)."
+  },
+  "M36": {
+    "estado": "✅",
+    "como": "Tras «¿estáis todos bien?», los hombres de la isla Elefante saludando (122-124 s) y «All safe, all well» (124-126 s); tras «De los veintiocho», el grupo (127-128 s)."
+  },
+  "M37": {
+    "estado": "✅",
+    "como": "Los bloques de datos mezclan foto, mapa, dibujo y cifra: nimrod (mapa + retrato + cita), plan (foto + mapa + perros), atrapado (foto + 281 DÍAS), bote (foto + mapa 1.300 KM), ola (dibujo + retrato + cita), georgia (mapa 36 HORAS), pecio (retrato + foto + 3.008 M) y hoy (mapa)."
+  },
+  "M40": {
+    "estado": "✅",
+    "como": "Cada lugar nuevo empieza con un plano general o un mapa: Polo Sur (mapa Nimrod), mar de Weddell (mapa del cruce y plano general del hielo), campamento sobre el hielo, isla Elefante, mapa de Georgia, el Yelcho en el horizonte y el mapa de hoy (Ushuaia, Malvinas, Grytviken)."
+  },
+  "M43": {
+    "estado": "✅",
+    "como": "silencedetect en la v15: silencio de 155,13 a 156,08 s (0,95 s) sobre el James Caird antes del fundido a la tarjeta, que se ve entera (156,1-159,6 s)."
+  },
+  "M44": {
+    "estado": "✅",
+    "como": "No hay entrevistas ni testimonios grabados."
+  },
+  "M47": {
+    "estado": "✅",
+    "como": "No hay ninguna toma de Shackleton sonriendo; se usan las de mirada directa (M21)."
+  },
+  "M48": {
+    "estado": "✅",
+    "como": "El barco tumbado y partido del gancho (0-9,8 s) se enseña sin explicar y se resuelve en el bloque hundido (62,6-73 s)."
+  },
+  "M10": {
+    "estado": "✅",
+    "como": "q36.5/q98.6: las citas en inglés («A LIVE DONKEY…», «I HAD NOT ENCOUNTERED A WAVE SO GIGANTIC») y su fuente quedan dentro de los 100 px de margen; los subtítulos van a ~1.100-1.200 px y la tarjeta a ~750-900 px: ningún texto baja de 1.260 px. Solo la portada de 0,2 s lleva texto abajo (diseño fijo de carátula)."
+  },
+  "M25": {
+    "estado": "✅",
+    "como": "Todos los subtítulos tienen 1-2 líneas y van cortados por sentido («Doscientos ochenta / y un días atrapados.», «nunca vi una ola / tan gigantesca»)."
+  },
+  "cruce_Y3": {
+    "estado": "✅",
+    "como": "Carátula «SHACKLETON · 1916 / 1.300 KM EN UN BOTE / POR EL OCÉANO ANTÁRTICO» y título «¿Qué harías si el HIELO aplasta tu barco? Shackleton 🇬🇧»: solo comparten el nombre."
+  },
+  "cruce_P2": {
+    "estado": "✅",
+    "como": "La línea 📷 de textos-youtube.txt nombra a Hurley (SLNSW, RMG, LoC, «South»), Underwood & Underwood, Alex Gunn y «probablemente George Marston»: cubre todos los autores de ATRIBUCIONES.txt y de las n-fotos usadas de ATRIBUCIONES-mas.txt. Rumping ya no sale en el vídeo ni en la línea."
+  },
+  "otros_avisos": [
+    "textos-youtube.txt ya dice «borrador v15»: al exportar la final, cambiar «borrador» por la versión definitiva.",
+    "Las citas en inglés de 36 s y 98 s arrancan pegadas al borde inferior del avatar de Salma (se tocan, no se tapan).",
+    "2,9-5 s: n13-hielo-desde-proa es un plano casi blanco en pleno gancho («hace más de cien años»); lo mismo 49,5-50,9 s (recorte de la 24 bajo «MAR DE WEDDELL · 1915») y 13-14 s (n36 en «¿Qué harías tú?»). No contradicen, pero dicen poco.",
+    "79,9-82 s: «Tierra, por fin» y «Shackleton eligió a cinco hombres» van sobre n45 (arrastrando el Caird por el hielo, dic 1915): es de antes de la isla; no contradice, pero el «Tierra» cae sobre hielo.",
+    "114 s: «Tres barcos fracasaron» va sobre n73 (los botes del Endurance en la playa de Elefante): no son los barcos de rescate de los que habla la voz. 1,3 s.",
+    "129-131 s: «no murió ninguno / 28 DE 28 VOLVIERON TODOS» sobre n37 «The Returning Sun» (el Endurance entero en el hielo, 1915): se lee bien como símbolo, pero enseña el barco que ya se hundió.",
+    "Fotos repetidas (M3 del informe): retrato 23 en 14-17 s y 95-97 s; 01 (Endurance de noche) en 22-24 s y 139-145 s; 06 en 63-64 s y la muy parecida 08 en 68 s.",
+    "El informe del motor marca F13 (❌ sin arreglar de revisores: F4, M46, N20) — son del revisor de guion, no de imagen."
+  ]
+}

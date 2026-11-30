@@ -1,0 +1,151 @@
+// VIAJEROS DEL MUNDO · 5 · Ernest Shackleton — 30 nov 2026, 🎬 Vídeo 2.
+// Guion de dirección v1 (docs/shackleton-guion-direccion.md): Paco «OK ME GUSTA, SIGUE CON EL GUION» (30 nov). Datos: pueblos/shackleton/expediente.md.
+// Título «¿Qué harías si el HIELO aplasta tu barco? Shackleton 🇬🇧» y carátula 2 (retrato de Hurley, «BOTE»): Paco «Carátula 2 + C».
+// Imagen: fotos REALES de Frank Hurley (dominio público) y mapas; sin Runway (0 €).
+const { build } = require('./motor.cjs');
+const { SALMA_DOC } = require('./voces.cjs');
+const B = 'C:/Users/User/Desktop/salma/salma marketing/pueblos/shackleton';
+const N = n => `FILE:${B}/fotos/mas/${n}.jpg`;
+const M = n => `FILE:${B}/mapas/mapa-${n}.mp4`, F = n => `FILE:${B}/fotos/${n}.jpg`, REAL = { real: true };
+const VIENTO = (db, ss = 0) => ({ src: 'SFX_viento-libre', ss, db });
+const MAR = (db, ss = 0) => ({ src: 'SFX_baler-galeon-mar', ss, db });
+const NOCHE = (db, ss = 0) => ({ src: 'SFX_noche-calma', ss, db });
+const OLAS = (db, ss = 0) => ({ src: 'SFX_baler-olas-playa', ss, db });
+const PASOS = (db, ss = 0) => ({ src: 'SFX_baler-pasos-barro', ss, db });
+const TT = process.env.TIKTOK === '1';
+const SALMA_C = { ...SALMA_DOC, vs: { stability: 0.0, similarity_boost: 1.0 } }; // voz C de la serie (Paco, 26 nov)
+const S = b => ({ who: 'salma', scene: true, sceneEnd: true, ...b });
+// MÚSICA (S5, Paco 30 nov 2026: «NO ESCUCHO LA PUTA MÚSICA»): «Fading Shoreline», la aprobada por Paco de oído (Tatuajes, Tailandia); por tramos y bajo la voz.
+// SINTONÍA en todos los mapas (S3: «NO SUENA LA MELODÍA EN LOS MAPAS»): la de la casa, sintonia-pueblos, baja bajo la voz.
+const VOZ = (de, a, ss, db = -6) => ({ de: { b: de }, a: { b: a, fin: 1, off: 0.4 }, ss, db, fi: 1.5, fo: 1.5, voz: 1 });
+const musica = { src: 'SFX_fading-shoreline', ratio: 2, trozos: [VOZ('hielo', 'serie', 16), VOZ('atrapado', 'elefante', 48), VOZ('ola', 'todos', 96), VOZ('ninguno', 'pregunta-final', 130)] };
+const cfg = {
+  titulo: 'VIAJEROS DEL MUNDO · 5',
+  id: 'viajeros-5-shackleton-v15' + (TT ? '-tiktok' : ''),
+  nombre: ['Ernest Shackleton'],
+  out: B + '/salida', fotosSerie: B + '/fotos', ultima: B + (TT ? '/ULTIMA-tiktok' : '/ULTIMA'), ultimaNombre: 'que-harias-si-el-hielo-aplasta-tu-barco-shackleton',
+  look: 'portra', counter: 'RECREACIÓN',
+  portada: { png: B + '/caratula/shackleton-caratula-bote.png' },
+  voices: { salma: SALMA_C }, voiceDb: { salma: -25 },
+  musica, sintonia: { src: 'SFX_sintonia-pueblos', db: -8, dbVoz: -14, mapas: true },
+  cardSecs: 3.5, kb: 0.8, seguir: { activo: true, texto: 'GUÁRDALO Y COMPÁRTELO', en: 'serie' },
+  cardP1: 3.5, card: TT ? { l1: 'VIAJEROS DEL MUNDO', l2: 'SÍGUEME PARA MÁS', l3: '', l4: '', l5: '' } : { l1: 'VIAJEROS DEL MUNDO', l2: 'SUSCRÍBETE AL CANAL', l3: '', l4: '', l5: '' },
+  fecha: '2026-12-10',
+  descartes: {
+    S10: 'excepción de Paco: «Sí, jueves 10 con la misma música» (30 nov 2026); Fading Shoreline también en Tailandia 2 y Schwarzenbach esa semana',
+    N10: 'serie «Viajeros del mundo» en formato de ~2:20, como los capítulos 1-3 (excepción confirmada por Paco: «Sí, exporta», 30 nov 2026, v15 de 2:40)',
+    M14: 'short (N10 con excepción): tarjeta de short de 3,5 s',
+    M16: 'shorts sin clip de la app (18 nov)',
+    M7: 'los mapas animados van como planos de los bloques (formato de los capítulos 1-3)',
+    G2: 'biografía como película (registro 25 nov): se abre en mitad del peligro y en la pregunta del título; el nombre llega en el bloque 3 (s. 13), como en el guion aprobado por Paco',
+  },
+  blocks: [
+    // ── GANCHO (G1): lo que promete el título, en los primeros segundos (N33/Y20) ──
+    S({ id: 'hielo', corteL: false, pico: true, pause: 0.2, amb: VIENTO(-24),
+      text: 'Antártida, 1915, hace más de cien años. El hielo aprieta un barco con veintiocho hombres dentro… y lo parte.',
+      subPartes: [['Antártida, 1915,', 'hace más de cien años.'], ['El hielo aprieta', 'un barco'], ['con veintiocho', 'hombres dentro…'], ['y lo parte.']],
+      en: ['Antarctica, 1915, more than a hundred years ago.', 'The ice squeezes a ship with twenty-eight men aboard…', 'and breaks it.'],
+      shots: [{ ...REAL, a: F('10_shackleton_worsley_mirando_hielo'), sc: 'GP', rotulo: 'FOTO REAL · ANTÁRTIDA, 1915' }, { ...REAL, a: N('n13-hielo-desde-proa'), sc: 'GP', from: 'hace' }, { ...REAL, a: F('04_endurance_aplastado_vertical'), sc: 'GP', from: 'El hielo' }, { ...REAL, a: F('05_endurance_escorado_babor_RMG'), sc: 'GP', from: 'con veintiocho' }, { ...REAL, a: F('07_south_within_seconds_heeled'), sc: 'GP', from: 'dentro…' }] }),
+    S({ id: 'pregunta', cambioTono: true, pause: 0.3, amb: VIENTO(-28, 8),
+      text: 'Nadie en el mundo sabe dónde estáis. ¿Qué harías tú?',
+      en: ['Nobody in the world knows where you are.', 'What would you do?'],
+      shots: [{ ...REAL, a: F('03_endurance_atrapado_hielo'), sc: 'GP' }, { ...REAL, a: N('n36-hielo-a-la-deriva'), sc: 'GP', from: '¿Qué' }] }),
+    S({ id: 'nombre', corteL: false, pause: 0.3, amb: VIENTO(-30, 14),
+      text: 'Se llamaba Ernest Shackleton. Para salvarlos, cruzó mil trescientos kilómetros de océano… en un bote.',
+      voz: 'Se llamaba Ernest Sháckleton. Para salvarlos, cruzó mil trescientos kilómetros de océano… en un bote.',
+      subPartes: [['Se llamaba', 'Ernest Shackleton.'], ['Para salvarlos, cruzó', 'mil trescientos kilómetros'], ['de océano…', 'en un bote.']],
+      en: ['His name was Ernest Shackleton.', 'To save them, he crossed thirteen hundred kilometres of ocean…', 'in a boat.'],
+      shots: [{ ...REAL, a: F('23_retrato_shackleton_hurley_1916'), sc: 'PM', rotulo: 'ERNEST SHACKLETON · 1916' }, { ...REAL, a: N('n72-despedida-caird'), sc: 'GP', from: 'Para', rotulo: 'FOTO REAL · LA SALIDA DEL BOTE, 1916' }] }),
+    S({ id: 'serie', sinCounter: true, pause: 0.3, amb: VIENTO(-32, 20),
+      text: 'Viajeros del mundo. Capítulo cinco.',
+      en: ['Travellers of the world.', 'Chapter five.'],
+      shots: [{ ...REAL, a: F('01_endurance_noche_SLNSW'), sc: 'GP' }, { ...REAL, a: N('n28-hurley-shackleton-hielo'), sc: 'GP', from: 'Capítulo' }] }),
+    // ── HISTORIA ──
+    S({ id: 'nimrod', corteL: false, cambioTono: true, emocion: 'calida', pause: 0.3, amb: VIENTO(-32, 26),
+      text: 'Seis años antes se quedó a unos ciento ochenta kilómetros del Polo Sur y se dio la vuelta para no morir. A su mujer le escribió: «más vale burro vivo que león muerto».',
+      subPartes: [['Seis años antes se quedó'], ['a unos ciento ochenta', 'kilómetros del Polo Sur'], ['y se dio la vuelta', 'para no morir.'], ['A su mujer le escribió:'], ['«más vale burro vivo', 'que león muerto».']],
+      en: ['Six years earlier he got within about a hundred and eighty kilometres of the South Pole and turned back so as not to die.', 'He wrote to his wife: “a live donkey is better than a dead lion.”'],
+      cifra: { word: 'burro', text: '«A LIVE DONKEY IS BETTER THAN A DEAD LION»', sub: '— SHACKLETON, 1909', dur: 1.6, size: 46, retraso: 0.2, y: 200 },
+      shots: [{ ...REAL, a: M('nimrod'), sc: 'GP' }, { ...REAL, a: F('22_retrato_shackleton_gunn'), sc: 'PM', from: 'A su mujer' }, { ...REAL, a: F('22_retrato_shackleton_gunn'), sc: 'PP', from: '«más' }] }),
+    S({ id: 'plan', corteL: false, pause: 0.3, amb: VIENTO(-32, 34),
+      text: 'En 1914, el año de la Primera Guerra Mundial, volvió con un plan aún más loco: cruzar la Antártida entera, con trineos y perros.',
+      subPartes: [['En 1914, el año de la', 'Primera Guerra Mundial,'], ['volvió con un plan', 'aún más loco:'], ['cruzar la Antártida', 'entera,'], ['con trineos y perros.']],
+      en: ['In 1914, the year the First World War began, he came back with an even crazier plan: to cross the whole of Antarctica, with sledges and dogs.'],
+      shots: [{ ...REAL, a: N('n17-velas-desplegadas'), sc: 'GP' }, { ...REAL, a: N('n17-velas-desplegadas'), sc: 'PP', from: 'de la Primera' }, { ...REAL, a: M('cruce'), sc: 'GP', from: 'volvió' }, { ...REAL, a: F('11_perros_trineo_RMG'), sc: 'GP', from: 'con trineos' }] }),
+    S({ id: 'atrapado', datoFuerte: true, pause: 0.25, amb: VIENTO(-28, 40),
+      text: 'En el mar de Weddell, el hielo cerró el barco como un puño. Doscientos ochenta y un días atrapados.',
+      subPartes: [['En el mar de Weddell,'], ['el hielo cerró el barco', 'como un puño.'], ['Doscientos ochenta', 'y un días atrapados.']],
+      en: ['In the Weddell Sea, the ice closed around the ship like a fist.', 'Two hundred and eighty-one days trapped.'],
+      cifra: { word: 'Doscientos', text: '281 DÍAS', sub: 'MÁS DE 9 MESES', dur: 1.8, size: 140, retraso: 0.2, y: 300 },
+      shots: [{ ...REAL, a: F('24_worsley_cresta_presion_RMG'), sc: 'GP', rotulo: 'MAR DE WEDDELL · 1915' }, { ...REAL, a: N('n07-endurance-antartida'), sc: 'GP', from: 'el hielo' }, { ...REAL, a: N('n66-wild-shackleton-presion'), sc: 'GP', from: 'ochenta' }] }),
+    S({ id: 'hurley', pause: 0.3, amb: NOCHE(-32),
+      text: 'Frank Hurley, el fotógrafo, lo retrató todo. Hasta de noche.',
+      en: ['Frank Hurley, the photographer, captured it all.', 'Even at night.'],
+      shots: [{ ...REAL, a: F('25_hurley_con_cinematografo'), sc: 'PM' }, { ...REAL, a: N('n12-hurley-bajo-proa'), sc: 'GP', from: 'el fotógrafo' }, { ...REAL, a: F('02_endurance_noche_flash_LOC'), sc: 'GP', from: 'Hasta', rotulo: 'FOTO DE FRANK HURLEY · 1915' }] }),
+    S({ id: 'hundido', corteL: false, datoFuerte: true, cambioTono: true, pause: 0.4, amb: VIENTO(-26, 46),
+      text: 'En octubre lo abandonaron, a veintiséis grados bajo cero. En noviembre se hundió. Shackleton dijo: «se va, chicos».',
+      voz: 'En octubre lo abandonaron, a veintiséis grados bajo cero. En noviembre se hundió. Sháckleton dijo: «se va, chicos».',
+      subPartes: [['En octubre lo abandonaron,'], ['a veintiséis grados', 'bajo cero.'], ['En noviembre se hundió.'], ['Shackleton dijo:', '«se va, chicos».']],
+      en: ['In October they abandoned her, at twenty-six degrees below zero.', 'In November she sank.', 'Shackleton said: “She’s going, boys!”'],
+      cifra: { word: 'veintiséis', text: '−26 °C', sub: 'MÁS FRÍO QUE UN CONGELADOR', dur: 1.6, size: 150, retraso: 0.2, y: 300 },
+      shots: [{ ...REAL, a: F('06_endurance_hundimiento_final'), sc: 'GP' }, { ...REAL, a: N('n08-cubierta'), sc: 'GP', from: 'a veintiséis' }, { ...REAL, a: F('08_south_the_end'), sc: 'GP', from: 'En noviembre' }, { ...REAL, a: F('09_south_wreckage'), sc: 'GP', from: 'Shackleton' }] }),
+    S({ id: 'elefante', pause: 0.3, amb: OLAS(-30),
+      text: 'Meses acampados sobre el hielo… hasta que llegaron en botes a la isla Elefante. Tierra, por fin.',
+      subPartes: [['Meses acampados', 'sobre el hielo…'], ['hasta que llegaron', 'en botes'], ['a la isla Elefante.'], ['Tierra, por fin.']],
+      en: ['Months camped on the ice…', 'until they reached Elephant Island in boats.', 'Land, at last.'],
+      shots: [{ ...REAL, a: F('13_south_ocean_camp'), sc: 'GP', rotulo: 'CAMPAMENTO SOBRE EL HIELO · 1915' }, { ...REAL, a: N('n47-cocina'), sc: 'GP', from: 'sobre' }, { ...REAL, a: F('15_south_primer_desembarco_elefante'), sc: 'GP', from: 'hasta' }, { ...REAL, a: N('n51-isla-elefante'), sc: 'GP', from: 'Tierra' }] }),
+    S({ id: 'bote', pico: true, pause: 0.3, amb: MAR(-28),
+      text: 'Shackleton eligió a cinco hombres y salió en un bote de siete metros a buscar ayuda: mil trescientos kilómetros por el océano Antártico.',
+      voz: 'Sháckleton eligió a cinco hombres y salió en un bote de siete metros a buscar ayuda: mil trescientos kilómetros por el océano Antártico.',
+      subPartes: [['Shackleton eligió', 'a cinco hombres'], ['y salió en un bote', 'de siete metros'], ['a buscar ayuda:'], ['mil trescientos kilómetros', 'por el océano Antártico.']],
+      en: ['Shackleton picked five men and set out in a seven-metre boat to get help: thirteen hundred kilometres across the Southern Ocean.'],
+      shots: [{ ...REAL, a: N('n45-arrastrando-botes'), sc: 'GP' }, { ...REAL, a: F('14_south_launching_james_caird'), sc: 'GP', from: 'y salió', rotulo: 'EL JAMES CAIRD · 1916' }, { ...REAL, a: M('bote'), sc: 'GP', from: 'mil' }] }),
+    S({ id: 'ola', datoFuerte: true, pause: 0.2, amb: MAR(-24, 8),
+      text: 'Una noche vio una ola tan enorme que escribió: «en veintiséis años de mar, nunca vi una ola tan gigantesca».',
+      subPartes: [['Una noche vio una ola', 'tan enorme'], ['que escribió:'], ['«en veintiséis años', 'de mar,'], ['nunca vi una ola', 'tan gigantesca».']],
+      en: ['One night he saw a wave so huge that he wrote: “in twenty-six years’ experience of the ocean, I had not encountered a wave so gigantic.”'],
+      cifra: { word: 'nunca', text: '«I HAD NOT ENCOUNTERED A WAVE SO GIGANTIC»', sub: '— SHACKLETON, «SOUTH», 1919', dur: 2.4, size: 44, retraso: 0.3, y: 200 },
+      shots: [{ ...REAL, a: N('n70-marston-cerca-de-georgia'), sc: 'GP', rotulo: 'DIBUJO PUBLICADO EN «SOUTH» · 1919' }, { ...REAL, a: N('n70-marston-cerca-de-georgia'), sc: 'PM', from: 'ola' }, { ...REAL, a: F('23_retrato_shackleton_hurley_1916'), sc: 'PM', from: '«en' }, { ...REAL, a: N('n70-marston-cerca-de-georgia'), sc: 'GP', from: 'nunca', pan: [0.62, 0.35, 0.5, 0.42], z: 0.2 }, { ...REAL, a: N('n70-marston-cerca-de-georgia'), sc: 'PM', from: 'gigantesca' }] }),
+    S({ id: 'georgia', pause: 0.3, amb: VIENTO(-30, 50),
+      text: 'Llegaron a Georgia del Sur. Tres de ellos aún tuvieron que cruzar sus montañas a pie: treinta y seis horas sin parar, hasta la ballenera de Stromness.',
+      subPartes: [['Llegaron a', 'Georgia del Sur.'], ['Tres de ellos aún tuvieron'], ['que cruzar sus montañas', 'a pie:'], ['treinta y seis horas', 'sin parar,'], ['hasta la ballenera', 'de Stromness.']],
+      en: ['They reached South Georgia.', 'Three of them still had to cross its mountains on foot: thirty-six hours without stopping, to the whaling station at Stromness.'],
+      shots: [{ ...REAL, a: M('georgia'), sc: 'GP' }] }),
+    S({ id: 'yelcho', cambioTono: true, pause: 0.3, amb: OLAS(-30, 6),
+      text: 'Faltaban los veintidós de la isla Elefante. Tres barcos fracasaron. Al cuarto intento, en el Yelcho, un barco chileno, llegó.',
+      subPartes: [['Faltaban los veintidós', 'de la isla Elefante.'], ['Tres barcos fracasaron.'], ['Al cuarto intento,', 'en el Yelcho,'], ['un barco chileno, llegó.']],
+      en: ['The twenty-two on Elephant Island were still waiting.', 'Three ships failed.', 'On the fourth attempt, aboard the Yelcho, a Chilean ship, he made it.'],
+      shots: [{ ...REAL, a: F('17_grupo_isla_elefante'), sc: 'GP' }, { ...REAL, a: N('n73-botes-playa-elefante'), sc: 'GP', from: 'Tres' }, { ...REAL, a: F('20_yelcho_rescate_SLNSW'), sc: 'GP', from: 'Al cuarto', rotulo: 'EL YELCHO · 1916' }] }),
+    S({ id: 'todos', humano: true, emocion: 'calida', pause: 0.5, amb: OLAS(-32, 4),
+      text: 'Gritó: «¿estáis todos bien?». Le contestaron: «todos a salvo, todos bien».',
+      subPartes: [['Gritó:', '«¿estáis todos bien?».'], ['Le contestaron:'], ['«todos a salvo,', 'todos bien».']],
+      en: ['He shouted: “Are you all well?”', 'They answered: “All safe, all well.”'],
+      shots: [{ ...REAL, a: F('18_south_rescue_ship_sighted'), sc: 'GP' }, { ...REAL, a: N('n46-soledad'), sc: 'GP', from: '«¿estáis' }, { ...REAL, a: F('19_all_safe_all_well'), sc: 'GP', from: 'Le contestaron' }, { ...REAL, a: N('n50-cabana-elefante'), sc: 'GP', from: '«todos' }] }),
+    S({ id: 'ninguno', datoFuerte: true, pause: 0.6, amb: OLAS(-34, 8),
+      text: 'De los veintiocho del Endurance no murió ninguno.',
+      voz: 'De los veintiocho del Éndurans no murió ninguno.',
+      subPartes: [['De los veintiocho', 'del Endurance'], ['no murió ninguno.']],
+      en: ['Of the twenty-eight men of the Endurance, not one died.'],
+      cifra: { word: 'ninguno', text: '28 DE 28', sub: 'VOLVIERON TODOS', dur: 1.2, size: 150, retraso: 0.1, y: 300 },
+      shots: [{ ...REAL, a: F('16_south_marooned_elephant'), sc: 'GP' }, { ...REAL, a: N('n37-regreso'), sc: 'GP', from: 'no murió' }] }),
+    S({ id: 'pecio', corteL: false, pause: 2.0, amb: NOCHE(-32, 3),
+      text: 'Shackleton murió en 1922, en otra expedición. Cien años después de su entierro, en 2022, encontraron el barco a tres mil metros de profundidad.',
+      voz: 'Sháckleton murió en 1922, en otra expedición. Cien años después de su entierro, en 2022, encontraron el barco a tres mil metros de profundidad.',
+      subPartes: [['Shackleton murió en 1922,', 'en otra expedición.'], ['Cien años después', 'de su entierro, en 2022,'], ['encontraron el barco', 'a tres mil metros'], ['de profundidad.']],
+      en: ['Shackleton died in 1922, on another expedition.', 'A hundred years after his burial, in 2022, the ship was found three thousand metres down.'],
+      cifra: { word: 'encontraron', text: '3.008 M', sub: 'MÁS DE 9 TORRES EIFFEL', dur: 1.8, size: 140, retraso: 0.2, y: 300 },
+      shots: [{ ...REAL, a: N('n61-shackleton-retrato'), sc: 'GP' }, { ...REAL, a: N('n61-shackleton-retrato'), sc: 'PP', from: 'en otra' }, { ...REAL, a: N('n11-amanecer-rosa-rec'), sc: 'GP', from: 'Cien' }, { ...REAL, a: F('01_endurance_noche_SLNSW'), sc: 'GP', from: 'encontraron', asombro: true }] }),
+    S({ id: 'hoy', pause: 0.5, amb: MAR(-32, 14),
+      text: 'Hoy su tumba está en Grytviken, en Georgia del Sur: solo llegas en barco, desde Ushuaia o las Malvinas.',
+      voz: 'Hoy su tumba está en Grítviken, en Georgia del Sur: solo llegas en barco, desde Ushuaia o las Malvinas.',
+      subPartes: [['Hoy su tumba está', 'en Grytviken,'], ['en Georgia del Sur:'], ['solo llegas en barco,'], ['desde Ushuaia', 'o las Malvinas.']],
+      en: ['Today his grave is in Grytviken, on South Georgia: you can only get there by ship, from Ushuaia or the Falklands.'],
+      shots: [{ ...REAL, a: M('hoy'), sc: 'GP' }] }),
+    // P19: pregunta final de comunidad
+    S({ id: 'pregunta-final', pause: 1.2,
+      text: '¿Tú te habrías subido a ese bote?',
+      en: ['Would you have got into that boat?'],
+      shots: [{ ...REAL, a: N('n71-lanzando-caird-2'), sc: 'GP' }] }),
+  ],
+};
+build(cfg).catch(e => { console.error('FALLO:', e.message); process.exit(1); });
