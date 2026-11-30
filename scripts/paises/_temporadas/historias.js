@@ -881,4 +881,125 @@ module.exports = [
     ],
     cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
   },
+  // Short 9:16 · «Viajeros del mundo · 5» (P12/P15; Paco: «Sí, hazla», 30 nov 2026) · montaje: salma marketing/pueblos/shackleton (ULTIMA, v15)
+  // Textos: pueblos/shackleton/textos-youtube.txt · datos y fuentes: pueblos/shackleton/expediente.md. YouTube -rYT931QISs, jue 10 dic 2026 a las 16:00 (poner youtube: '-rYT931QISs' SOLO cuando sea público).
+  // Fuera (❌ en el expediente): el anuncio «Men wanted…» (apócrifo), millas y días exactos del James Caird (se dice «1.300 km» y «16 días, según Shackleton»), días exactos del atrapamiento y de la travesía de Georgia.
+  // «No murió ninguno» vale SOLO para los 28 del Endurance: el grupo del mar de Ross tuvo 3 muertos (se dice). Sin fotos del pecio (© FMHT/National Geographic). 19_all_safe fuera: Commons la fecha el día de la despedida, no el del rescate.
+  {
+    orden: 175,
+    slug: 'shackleton-endurance-1300-km-en-un-bote-por-la-antartida',
+    variosPaises: true,
+    fecha: '2026-12-10',
+    serie: 'Pueblos borrados del mapa',
+    cap: 'Viajeros del mundo · 5',
+    pais: 'Antártida',
+    salmaPais: 'la Antártida',
+    caratula: 'salma marketing/pueblos/shackleton/caratula/shackleton-caratula-bote.jpg', // miniatura de YouTube (Paco: «Carátula 2 + C») = portada del blog y de la story (Y15)
+    titulo: 'Shackleton: el hielo aplastó su barco y cruzó 1.300 km de océano en un bote',
+    resumen: 'En 1915, el hielo de la Antártida atrapó y aplastó el Endurance, el barco de Ernest Shackleton, con 28 hombres dentro. Nadie sabía dónde estaban. Para buscar ayuda cruzó 1.300 km de océano en un bote de siete metros… y no murió ninguno.',
+    video: 'viajeros-5-shackleton.mp4',
+    realidad: 'Capítulo documental narrado por Salma. Lo que se cuenta sale de «South» (1919), el libro del propio Shackleton, y de las fuentes del final. Las fotos son reales, casi todas de Frank Hurley, el fotógrafo de la expedición; la ola es un dibujo de época publicado en «South». No es un viaje de Paco.',
+    creditosDe: 'salma marketing/pueblos/shackleton',
+    creditosIds: [], // los autores van en atrFotos y creditosExtra (su ATRIBUCIONES.txt va en otro formato)
+    creditosIntro: 'Fotos de Wikimedia Commons de dominio público o sin restricciones de derechos conocidas. Gracias a sus autores y a los archivos que las guardan:',
+    atrFotos: {
+      '01_endurance_noche_SLNSW.jpg': { autor: 'Frank Hurley (State Library of New South Wales)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Endurance_night_1915_SLNSW.jpg' },
+      '03_endurance_atrapado_hielo.jpg': { autor: 'Frank Hurley', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Endurance_trapped_in_pack_ice.jpg' },
+      '05_endurance_escorado_babor_RMG.jpg': { autor: 'Frank Hurley (Royal Museums Greenwich)', lic: 'No known copyright restrictions', u: 'https://commons.wikimedia.org/wiki/File:Endurance_heeled_to_port_by_the_ice_(4793353650).jpg' },
+      '06_endurance_hundimiento_final.jpg': { autor: 'Frank Hurley', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg' },
+      '13_south_ocean_camp.jpg': { autor: 'Frank Hurley (libro «South»)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:South_-_the_story_of_Shackleton%27s_last_expedition,_1914-1917_-_Ocean_Camp.jpg' },
+      '14_south_launching_james_caird.jpg': { autor: 'Frank Hurley (libro «South»)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:South_-_the_story_of_Shackleton%27s_last_expedition,_1914-1917_-_Launching_the_James_Caird.jpg' },
+      '16_south_marooned_elephant.jpg': { autor: 'Frank Hurley (libro «South»)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:South_-_the_story_of_Shackleton%27s_last_expedition,_1914-1917_-_Marooned_on_Elephant_Island.jpg' },
+      '20_yelcho_rescate_SLNSW.jpg': { autor: 'Frank Hurley (State Library of New South Wales)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Relieving_of_marooned_men_by_Chilean_tug_Yelcho,_1916_-_photographer_Frank_Hurley_(8725114142).jpg' },
+      '21_south_the_yelcho.jpg': { autor: 'Frank Hurley (libro «South»)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:South_-_the_story_of_Shackleton%27s_last_expedition,_1914-1917_-_The_Yelcho.jpg' },
+      '22_retrato_shackleton_gunn.jpg': { autor: 'Alex Gunn (State Library Victoria)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_c1914-1917.jpg' },
+      '23_retrato_shackleton_hurley_1916.jpg': { autor: 'Frank Hurley (1916)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Ernest_Shackleton,_portrait_photo_by_Frank_Hurley,_1916.jpg' },
+      'mas/n24-shackleton-campamento.jpg': { autor: 'Frank Hurley', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Hurley_shackleton_at_camp.jpg' },
+      'mas/n50-cabana-elefante.jpg': { autor: 'Frank Hurley (libro «South»)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:South_-_the_story_of_Shackleton%27s_last_expedition,_1914-1917_-_The_hut_on_Elephant_island.jpg' },
+      'mas/n70-marston-cerca-de-georgia.jpg': { autor: 'probablemente George Marston, pintor de la expedición (libro «South», 1919)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:InSightOfOurGoal-NearingSouthGeorgia.jpg' },
+      'mas/n72-despedida-caird.jpg': { autor: 'Frank Hurley (State Library of New South Wales)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Elephant_Island_party_waving_goodbye_to_James_Caird_state_library_nsw_a423041h.jpg' },
+    },
+    creditosExtra: [
+      ['Fotos de la expedición (1914-1916) · Frank Hurley, vía State Library of New South Wales, Royal Museums Greenwich y el libro «South» (1919)', 'Public domain', 'https://commons.wikimedia.org/wiki/Category:Photographs_of_Antarctica_by_Frank_Hurley'],
+      ['El James Caird entre olas, cerca de Georgia del Sur · probablemente George Marston (publicado en «South», 1919)', 'Public domain', 'https://commons.wikimedia.org/wiki/File:InSightOfOurGoal-NearingSouthGeorgia.jpg'],
+      ['Retrato de Ernest Shackleton · Alex Gunn (State Library Victoria)', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_c1914-1917.jpg'],
+      ['En el vídeo, foto nocturna del Endurance · Underwood & Underwood (Library of Congress)', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Shackleton%27s_expedition_to_the_Antarctic_winter_flashlight_scene_in_the_Weddell_Sea,_showing_Endurance_stuck_fast._LCCN2013646120.jpg'],
+    ],
+    fotos: { portada: '23_retrato_shackleton_hurley_1916.jpg', galeria: [
+      ['03_endurance_atrapado_hielo.jpg', 'El Endurance atrapado en el hielo del mar de Weddell, en 1915.'],
+      ['05_endurance_escorado_babor_RMG.jpg', 'La presión del hielo tumba el barco, en octubre de 1915.'],
+      ['mas/n24-shackleton-campamento.jpg', 'Shackleton (a la derecha) en el campamento sobre el hielo.'],
+      ['13_south_ocean_camp.jpg', 'Ocean Camp, el campamento sobre el hielo tras abandonar el barco.'],
+      ['mas/n72-despedida-caird.jpg', 'Los de isla Elefante despiden al James Caird, el 24 de abril de 1916.'],
+      ['mas/n50-cabana-elefante.jpg', 'El refugio de isla Elefante: dos botes boca abajo.'],
+      ['21_south_the_yelcho.jpg', 'El Yelcho, el barco chileno que los rescató.'],
+      ['22_retrato_shackleton_gunn.jpg', 'Ernest Shackleton, retratado por Alex Gunn.'],
+    ] },
+    cifras: [['28', 'Hombres en el Endurance. No murió ninguno'], ['1.300 km', 'En un bote de 6,9 metros'], ['3.008 m', 'Profundidad a la que apareció el barco en 2022']],
+    story: {
+      portadaSola: true, // la carátula ya lleva su texto: va sola delante
+      portada: '23_retrato_shackleton_hurley_1916.jpg',
+      slides: [
+        { foto: '01_endurance_noche_SLNSW.jpg', h: 'Mar de Weddell, 1915', t: 'El hielo atrapó el Endurance con 28 hombres dentro. No llevaba radio para pedir ayuda: nadie sabía dónde estaban.', credito: ['Frank Hurley', 'Public domain'] },
+        { foto: '23_retrato_shackleton_hurley_1916.jpg', h: 'Ernest Shackleton', t: 'Explorador nacido en Irlanda. En 1909 se quedó a unos 180 km del Polo Sur y se dio la vuelta para no morir.', credito: ['Frank Hurley', 'Public domain'] },
+        { foto: '06_endurance_hundimiento_final.jpg', h: 'Octubre de 1915', t: 'Tras 281 días atrapado, el hielo aplastó el barco. Lo abandonaron a −26 °C, y un mes después se hundió.', credito: ['Frank Hurley', 'Public domain'] },
+        { foto: '14_south_launching_james_caird.jpg', h: 'Isla Elefante, 1916', t: 'Shackleton y cinco hombres salieron en un bote de 6,9 metros a buscar ayuda: 1.300 km de océano hasta Georgia del Sur.', credito: ['Frank Hurley', 'Public domain'] },
+        { foto: 'mas/n70-marston-cerca-de-georgia.jpg', h: 'La ola', t: '«En veintiséis años de mar nunca me había encontrado una ola tan gigantesca», escribió Shackleton.', credito: ['probablemente George Marston', 'Public domain'] },
+        { foto: '20_yelcho_rescate_SLNSW.jpg', h: '30 de agosto de 1916', t: 'Un barco chileno, el Yelcho, rescató a los 22 de isla Elefante. De los 28 del Endurance no murió ninguno.', credito: ['Frank Hurley', 'Public domain'], salida: 'Leer la historia completa' },
+      ],
+    },
+    secciones: [
+      { h: '«¡Por Dios, agarraos!»', foto: ['mas/n70-marston-cerca-de-georgia.jpg', 'El James Caird entre olas, cerca de Georgia del Sur. Dibujo de época publicado en «South» (1919).'], p: [
+        '**Mayo de 1916, océano Antártico.** Medianoche. Ernest Shackleton va al timón de un bote de siete metros y cree ver que el cielo se abre. No es el cielo: es la cresta blanca de una ola enorme. Grita «¡Por Dios, agarraos! ¡Nos ha cogido!». El bote se llena de agua y achican durante horas.',
+        'Lo cuenta él mismo en *South* (1919): «En veintiséis años de mar, en todos sus humores, nunca me había encontrado una ola tan gigantesca». Iban seis hombres en ese bote, el **James Caird**, y detrás dejaban a otros 22 esperando en una isla helada.',
+      ] },
+      { h: 'Más vale burro vivo que león muerto', foto: ['23_retrato_shackleton_hurley_1916.jpg', 'Ernest Shackleton, fotografiado por Frank Hurley en 1916.'], p: [
+        'Shackleton nació en **1874 en el condado de Kildare (Irlanda)**. En **1909**, en la expedición Nimrod, llegó a unos **180 km del Polo Sur** y se dio la vuelta: si seguía, no volvían vivos. A su mujer le escribió que más vale un burro vivo que un león muerto.',
+        'En 1914 se propuso algo más difícil todavía: **cruzar la Antártida de costa a costa**, del mar de Weddell al mar de Ross pasando por el Polo, con trineos tirados por perros. Se presentaron más de 5.000 voluntarios.',
+      ] },
+      { h: '281 días atrapados en el hielo', foto: ['01_endurance_noche_SLNSW.jpg', 'El Endurance de noche, atrapado en el hielo e iluminado con flash por Frank Hurley (1915).'], p: [
+        'El **Endurance** salió de Plymouth en agosto de 1914, días después de empezar la Primera Guerra Mundial, y en diciembre dejó Georgia del Sur rumbo a la Antártida. En **enero de 1915**, en el mar de Weddell, el hielo lo atrapó.',
+        'El barco no llevaba transmisor de radio, solo un receptor: **nadie en el mundo sabía dónde estaban**. Pasaron el invierno polar a bordo mientras el hielo los arrastraba cientos de kilómetros.',
+      ] },
+      { h: '«Se va, chicos»', foto: ['06_endurance_hundimiento_final.jpg', 'Lo que quedaba del Endurance poco antes de hundirse, en noviembre de 1915.'], p: [
+        'El hielo fue apretando hasta reventarlo. El **27 de octubre de 1915**, tras **281 días** atrapados y a menos de **−26 °C**, abandonaron el barco y montaron tiendas encima del hielo.',
+        'El **21 de noviembre** lo vieron hundirse de proa, con la popa al aire. Shackleton gritó «¡Se va, chicos!», y luego: «Se ha ido». Pasaron meses acampados sobre un témpano a la deriva, hasta que se rompió.',
+      ] },
+      { h: 'Isla Elefante', foto: ['16_south_marooned_elephant.jpg', 'Los náufragos en isla Elefante, en 1916.'], p: [
+        'El 9 de abril de 1916 subieron a los tres botes que habían salvado del barco. El **15 de abril** llegaron a **isla Elefante**: era la primera vez que pisaban tierra firme desde diciembre de 1914.',
+        'Pero allí no iba a buscarlos nadie. Shackleton decidió ir él a pedir ayuda a Georgia del Sur, donde había balleneros: unos **1.300 km** de océano, más que de Madrid a París, en el bote más grande, de **6,9 metros**.',
+      ] },
+      { h: '1.300 km en un bote y 36 horas a pie', foto: ['14_south_launching_james_caird.jpg', 'La botadura del James Caird en isla Elefante, el 24 de abril de 1916.'], p: [
+        'Salieron el **24 de abril de 1916** seis hombres: Shackleton, el capitán Frank Worsley, Tom Crean, Harry McNish, John Vincent y Timothy McCarthy. Según el propio Shackleton, el viaje duró **16 días**.',
+        'Llegaron al lado equivocado de Georgia del Sur. Shackleton, Worsley y Crean cruzaron a pie montañas y glaciares que nadie había cartografiado, **36 horas** sin parar, hasta la ballenera de **Stromness**, adonde llegaron el 20 de mayo.',
+      ] },
+      { h: '«All safe, all well»', foto: ['20_yelcho_rescate_SLNSW.jpg', 'El Yelcho rescata a los hombres de isla Elefante, el 30 de agosto de 1916.'], p: [
+        'Después de **tres intentos fallidos**, el **30 de agosto de 1916** llegó a isla Elefante el **Yelcho**, un barco de la Armada de Chile al mando del piloto **Luis Pardo**. Shackleton preguntó desde el bote si estaban todos bien. Frank Wild contestó desde la orilla: «Todos a salvo, todos bien». De los **28 del Endurance no murió ninguno**. El otro grupo de la expedición, el del mar de Ross, sí tuvo tres muertos.',
+        'Shackleton murió de un ataque al corazón el 5 de enero de 1922, a los 47 años, en Grytviken (Georgia del Sur), en su siguiente expedición. Lo enterraron allí el 5 de marzo de 1922.',
+        '**Exactamente cien años después**, el 5 de marzo de 2022, una expedición encontró el Endurance a **3.008 metros** de profundidad en el mar de Weddell: intacto, con su nombre todavía en la popa. Está protegido por el Tratado Antártico: se puede filmar, pero no tocar.',
+      ] },
+    ],
+    ficha: [
+      '**Georgia del Sur (Grytviken):** solo se llega por mar, en barco de expedición, normalmente desde Ushuaia o las Malvinas en el verano austral (octubre a marzo); no hay vuelos. Allí están la tumba de Shackleton y el South Georgia Museum (Gobierno de Georgia del Sur).',
+      '**Punta Arenas (Chile):** el Museo Nao Victoria tiene una réplica navegable del James Caird. **Puerto Williams (Chile):** la proa del Yelcho, en réplica desde 2016.',
+      '**Athy (Irlanda):** The Shackleton Experience, el museo dedicado a él, reabrió en octubre de 2025 y guarda la cabina del barco donde murió.',
+      '**El libro:** «South» (1919), de Ernest Shackleton, es de dominio público y se puede leer gratis en inglés.',
+    ],
+    nota: 'Datos de noviembre de 2026; los viajes a la Antártida y los horarios cambian, confírmalos antes de ir.',
+    fuentes: [
+      W('Ernest Shackleton: «South» (1919), Standard Ebooks', 'https://standardebooks.org/ebooks/ernest-shackleton/south'),
+      W('Wikipedia: Imperial Trans-Antarctic Expedition', 'https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition'),
+      W('Wikipedia: Ernest Shackleton', 'https://en.wikipedia.org/wiki/Ernest_Shackleton'),
+      W('Wikipedia: Voyage of the James Caird', 'https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird'),
+      W('Wikipedia: Luis Pardo', 'https://en.wikipedia.org/wiki/Luis_Pardo'),
+      W('Wikipedia: Yelcho', 'https://en.wikipedia.org/wiki/Yelcho_(1906_tug)'),
+      W('National Geographic: hallazgo del Endurance (marzo de 2022)', 'https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast'),
+      W('Endurance22: «Endurance is found»', 'https://endurance22.org/endurance-is-found'),
+      W('Gobierno de Georgia del Sur: guía de Grytviken', 'https://gov.gs/wp-content/uploads/2025/11/GRY01-Grytviken.pdf'),
+      W('South Georgia Museum', 'https://sgmuseum.gs/the-museum/explore-the-museum/'),
+      W('Wikipedia: Museo Nao Victoria', 'https://en.wikipedia.org/wiki/Museo_Nao_Victoria'),
+      W('The Irish Times: reapertura del museo de Shackleton en Athy (octubre de 2025)', 'https://www.irishtimes.com/life-style/people/2025/10/12/photo-essay-shackleton-museum-in-athy-reopens-with-some-striking-additions'),
+    ],
+    cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
+  },
 ];
