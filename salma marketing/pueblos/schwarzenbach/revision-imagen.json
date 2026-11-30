@@ -1,0 +1,162 @@
+{
+ "_revisa": {
+  "estado": "ℹ",
+  "como": "REVISOR DE IMAGEN Y SONIDO nuevo (F13), 30 nov 2026, BORRADOR 19 de «Mujeres viajeras: en un FORD de Ginebra a Kabul 🇨🇭» (Viajeros del mundo · 4 · Annemarie Schwarzenbach). Vídeo: E:/tmp-motor/sch/borrador19/viajeros-4-schwarzenbach-v1.mp4 (2:06,20; 1080x1920, 30 fps; md5 b9a63de8…, idéntico al de ULTIMA; VERSION.txt 30/11/2026 14:21:05). Cambio declarado: ducking de la música de ratio 3 a 6. COMPROBADO: en el config, musica.ratio: 6 (motor: sidechaincompress threshold 0.02, attack 30, release 700); log con los mismos 4 trozos (12,6/32,6/61,4/113,9 s, pista 2/40/80/130 s, −1 dB). IMAGEN: framemd5 de todos los fotogramas (y de la portada adjunta) idéntico al borrador 18; portada a75a5b66… igual; srt ES/EN, tiempos.json, hoja de planos y acta iguales (solo cambia la hora); el informe de reglas solo cambia en el ❌ F13. SONIDO (pistas de work_viajeros-4-schwarzenbach-v1, 14:19): voz.wav, amb.wav, musica.wav (antes del ducking), mixgc y mix iguales al 18 byte a byte a 8 kHz; solo cambia mixm (la música agachada) y lo que va detrás. Mismos scripts y mismo filtro de banda (voz_band.raw idéntico al del 18). No se ha escuchado con oídos."
+ },
+ "F9": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Todas las fotos son de Annemarie, de su viaje o de su vida, y cada rótulo dice su sitio real según el título de Commons: ANNEMARIE · 1938 · FOTO: ANITA FORRER; AFGANISTÁN · 1939 (S01); ELLA MAILLART · 1939 (S03); MALANS · SUIZA · 1938 (P4); DÜBENDORF · SUIZA (P3); PASO DEL SIMPLON · SUIZA · JUNIO DE 1939; SOFÍA · JUNIO DE 1939 (S41); NORTE DE AFGANISTÁN · 1939 (S30); TASHKURGAN · 1939 (S22); BAMIYÁN · 1939 · FOTO: ANNEMARIE (S19); KABUL · 1939 (S20); FRONTERA DE LA INDIA · 1939 (S09); SU CARNET DE CONDUCIR AFGANO (P2). P1 (Persépolis 1934), S35 (Band-i-Amir), S27 (Islam Qala), S32 (Lataband), S40 y S10 van sin rótulo, así que no dicen ningún sitio falso."
+ },
+ "F10": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] No hay vídeo ajeno: los clips de Runway salen de fotos libres y llevan RECREACIÓN. Cada rótulo de lugar va solo sobre la imagen de su sitio (a 10 fps ninguno pasa al plano siguiente). Duraciones, en rotulos_duracion."
+ },
+ "rotulos_duracion": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Medido a 10 fps: ANNEMARIE · 1938 · FOTO: ANITA FORRER de 4,0 a 5,8 s (≈1,9 s; el segundo Forrer entra ya con «1939»). P1 sin rótulo. Cifra «1931» sola (sin BERLÍN) de 41,5 a 43,0 s; se funde al pasar al Simplon (42,7-43,0, sin ❌). Cifra ANNEMARIE SCHWARZENBACH 1908 – 1942 de 111,3 a 113,1 s (≈1,4 s plena + fundidos, ≈1,8 s). KABUL · 1939 de 80,7 a más de 83,1 s. El resto, más de 1,5 s en la hoja: AFGANISTÁN (10-11), ELLA (13-15), MALANS (33-35), DÜBENDORF (36-37), SIMPLON (43-45), SOFÍA (52-54), NORTE (62-63), TASHKURGAN (67-68), BAMIYÁN (73-75), FRONTERA (96-98), CARNET (104-105)."
+ },
+ "P4": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Nadie expuesto: del Simplon solo se ve el muro (S39-izq). La tejedora (S38-c) trabajando, con dignidad. La adicción se cuenta sin enseñar a nadie drogándose (la jeringuilla va sobre el retrato recreado, sin jeringuilla en imagen). Bailarines de Sofía (S41), vendedor de pan (S37), jinetes de Islam Qala (S27) y gente de Bamiyán (S19, S33): anónimos y en escenas cotidianas; el carnet (P2) es un documento suyo."
+ },
+ "S1": {
+  "estado": "❌",
+  "motivo": "Mejora poco: la ratio 6 solo agacha 1-1,5 dB más la música bajo la voz (media bajo la voz −25,9/−24,1/−25,4/−25,7/−25,0/−24,6 dB por tramo; en el 18, −24,9/−23,0/−23,9/−24,2/−23,5/−23,2); en las pausas sigue igual (−16 a −20 dB). Voz frente a música agachada, banda completa, por tramo: ella+serie 0,4 dB (18: 0,0) · origen 2,2 (1,2) · salida 1,7 (0,8) · calor 3,8 (2,6) · fotos −0,1 (−0,9) · hoy+final 0,3 (−0,4). S5 pide la voz unos 10 dB por encima; aquí 0-4. Gancho, Sofía, Kabul y telegrama sin música; tarjeta en silencio; ambiente agachado de −32 a −43 dB, por debajo de la música. Arreglo: el de voz_y_musica."
+ },
+ "voz_y_musica": {
+  "estado": "❌",
+  "motivo": "Banda de la palabra (1-3,8 kHz), ventanas de 0,25 s con voz, mediana por tramo: ella+serie 14,0 · origen 13,1 · SALIDA 6,3 · calor 8,1 · FOTOS 6,9 · HOY+FINAL 5,9 (en el 18: 11,6 · 10,7 · 3,5 · 5,9 · 4,3 · 3,7). Total: mediana 8,4 dB y la música encima en el 15 % (18: 6,1 y 19 %; wodaabe: 16,0 y 2 %); a 0,1 s con la voz fuerte, 15,3 dB y 1 % (18: 12,4 y 3 %; wodaabe 19,7 y 0 %). No llega al objetivo (≥10 dB en cada tramo y ninguna palabra tapada). Palabras que la música aún pisa (0,1 s, banda): «doctora en Historia» final (37,5-37,7 s, −1 a −3), «fotógrafa» final (39,5, −2), «el 6 de junio de» (46,6-47,2, de 0 a −18), «el suelo» (64,5, −2), «asiento» final (68,0-68,3, hasta −20; la música sube a −13 justo detrás), «pinchada» (72,3, −15), «Sus más de tres mil fotos» (115,0, −14; 115,7-115,9, −7 a −12), «Biblioteca Nacional Suiza» (118,0-118,6, −4 a −16) y el arranque de «¿Tú te habrías…» (119,7, −1; la música viene de −12 dB). Arreglo: la ratio ya no da más (el compresor apenas agacha); bajar 5-6 dB los cuatro trozos (db −1 → −6/−7), que deja la música en las pausas en ≈ −22 dB, como en los wodaabe, o mantener las pausas y agachar con threshold más bajo (0,02 → 0,005) y release más corto (700 → 300 ms) para que no siga tapando las colas de frase."
+ },
+ "saturacion": {
+  "estado": "❌",
+  "motivo": "Sigue y va a peor: el mp4 llega a +0,4 dBFS de pico de muestra y +0,5 dBTP (18: 0,0 / +0,1), otra vez a los 20,83 s («Viajeros del mundo», música 0 con la voz); 2 muestras en fondo de escala y 5 por encima de −0,45 dBFS. final.wav está en −1,5 dBFS (loudnorm TP −1,5, sin cambiar): el desborde lo mete el AAC. Fuera de ese segundo, todo por debajo de −1,4 dBFS. Sonoridad −14,3 LUFS, LRA 5,1 LU. Arreglo: loudnorm con TP −2,0 (o −2,5) en el final, como ya se pidió en el 18."
+ },
+ "mapa_sonido": {
+  "estado": "✅",
+  "como": "Medido otra vez en el 19, mismos valores que en el 18. Mapa (29,45-32,55 s) en ventanas de 0,1 s: la música agachada baja de −27,1 dB a 29,0 s a −45,5 a 29,3 y es −120 dB (nada) de 29,4 a 32,5 s; vuelve a −51 a 32,6. En el hueco solo suena la sintonía (sintonia_0, de −16,3 a −37 dB, −21,7 de media, igual que en el 17 y el 18) sobre el viento (−24,5). Sintonía limpia. La tarjeta (122,8-126,1 s) en silencio total."
+ },
+ "musica_S5": {
+  "estado": "✅",
+  "como": "Paco oyó el borrador 18 con esta música y la aprobó (ok-paco.json S5: «esta bien programalo para esta semana», 30 nov 2026). En el 19 es la misma pista, los mismos trozos y el mismo nivel antes del ducking (musica.wav igual byte a byte); solo baja 1-1,5 dB bajo la voz y en las pausas queda igual (asombro 25-29 s a −17,0 dB). Mapa solo con sintonía; Sofía, Kabul y telegrama sin música; tarjeta en silencio."
+ },
+ "duracion": {
+  "estado": "✅",
+  "como": "2:06,2 (122,7 s de vídeo + 3,5 s de tarjeta), dentro del formato de ~2 min de la serie; igual que los borradores 17 y 18."
+ },
+ "S4": {
+  "estado": "✅",
+  "como": "Igual que en el 18 (mismas pistas). Viento, noche, música (SFX_fading-shoreline) y sintonía son de la biblioteca de sonidos y no se presentan como grabados allí; no se imita ninguna voz real: narra Salma y la frase de Annemarie va como cita «según Maillart»."
+ },
+ "M15": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Portada en los fotogramas 0-0,1 s (a_inicio.png). Desde 0,2 s: el retrato en color de Annemarie (RECREACIÓN) de frente con «Esta mujer se llama Annemarie Schwarzenbach» ya puesto."
+ },
+ "Y4": {
+  "estado": "✅",
+  "como": "Portada sin cambios (md5 a75a5b66…, la misma en borrador17, borrador16 y borrador15): cara de frente en la mitad de arriba, colores vivos, «MORFINA» en naranja, serie y marca. Texto largo, pero es el que eligió Paco (ok-paco.json, Y13)."
+ },
+ "Y14": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Una persona muy cerca, color intenso; el texto pasa de 3-4 palabras, pero es el de Paco (Y13) y en un vídeo de historia manda Y23."
+ },
+ "Y18": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Una protagonista mirando a cámara, fondo oscuro, «MORFINA» en naranja; serie sobre el pelo y el texto bajo la barbilla: la cara queda libre."
+ },
+ "Y23": {
+  "estado": "✅",
+  "como": "Portada idéntica (md5 a75a5b66…); mirada de nuevo a 160 px (caratula/schwarzenbach-caratula-160.png): se lee «Viajeros del mundo · Annemarie Schwarzenbach · la fotógrafa que huía de la MORFINA y acabó en Kabul»; quien no sabe nada entiende «una fotógrafa adicta que acabó en Kabul», que es la historia del vídeo."
+ },
+ "Y3": {
+  "estado": "✅",
+  "como": "Cruce: título («Mujeres viajeras: en un FORD de Ginebra a Kabul») y carátula («…huía de la MORFINA y acabó en Kabul») solo comparten el lugar, Kabul; la palabra fuerte de cada uno es distinta (FORD / MORFINA)."
+ },
+ "P2": {
+  "estado": "✅",
+  "como": "Cruce ATRIBUCIONES.txt ↔ textos-youtube.txt (el de las 14:11): la descripción ES nombra Biblioteca Nacional Suiza / Archivo Suizo de Literatura, Anita Forrer (2 fotos, CC BY-SA 3.0), ETH-Bibliothek/Swissair LBS_SR01-01270 (CC BY-SA 4.0) y fotógrafos desconocidos (Tashkurgan, Persépolis, carnet); la EN lleva los mismos. Los autores están todos."
+ },
+ "N7": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Segundo a segundo, cada imagen casa con su frase: retrato con su nombre; Forrer con «actriz de cine» y «en 1939»; Ford en la montaña con «media Asia en un Ford»; S01 con «Afganistán»; Forrer oscurecido con la morfina; Ella (S03, S04, S05); Ford en Torkham con «¿Lo consiguió?»; Band-i-Amir y la caravana con la serie; mapa; Malans con Zúrich; Dübendorf con «doctora»; P1 (ella de cuerpo entero, ya sin rótulo de Persia) con «escritora y fotógrafa» y con «1931 · en Berlín probó la morfina» (cifra sin BERLÍN: ya no se contradice con la imagen); Simplon con la salida; Sofía (S41 rotulada, S40 bajo la ampolla); retrato con «había vuelto a caer»; norte, Tashkurgan y la rueda; Bamiyán y el Buda; Kabul; retrato con la jeringuilla; S01 con «No era verdad»; Dakka con «se separaron»; frontera con el telegrama; Airolo con «llegó de Suiza»; carnet con «meses muerta»; Forrer con su muerte y la cifra; caravana de Islam Qala y telar con «tres mil fotos»; Ford de frente con la pregunta final. Flojos sin ❌: S37 (vendedor de pan) con «estalló la guerra»; S04 (Ella junto a un alminar afgano) bajo «desde la India»; «Ese mismo año, en Berlín» sigue una décima sobre el Simplon (43,0-43,3 s) al fundir."
+ },
+ "M18": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Último plano antes de la tarjeta (119,4-122,7 s): r-ford-torkham, el Ford de frente levantando polvo bajo «¿Tú te habrías subido a ese Ford?», con RECREACIÓN; cierra el gancho. El pico (muerte, Forrer mirando a cámara, 108,6-113,9 s) va antes."
+ },
+ "M21": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] En los picos (quien: Forrer oscurecido a 12,0-12,6 s; telegrama: Forrer de 108,6 a 113,9 s) Annemarie mira a cámara; en la jeringuilla (85-91 s) el retrato también."
+ },
+ "M24": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] El plano de asombro (S32, caravana de camellos en Lataband, 22,0-29,4 s) queda sin voz (voz.wav a −91 dB de 25,2 a 29 s) ni texto desde que sale la franja (≈25 s) hasta el mapa (29,4 s): ≈4 s sostenido, con música (la capa principal, fading-shoreline a −17,0 dB, igual que en el 18) y viento (−32,3)."
+ },
+ "M26": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] No es un vídeo de oficio; el único gesto de manos (telar, S38-c, ≈115,8-117 s) va en plano cercano."
+ },
+ "M28": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Primer fotograma de cada corte mirado en la hoja a 1 fps y en los tramos a 10 fps: fotos fijas o clips ya resueltos (r-ford-torkham entra a 18,8 s con el coche quieto; los cambios de bloque funden a negro 0,2 s); ninguno a medio gesto ni con otra persona. Detalle sin ❌: en el fotograma de 3,4 s el Forrer real ya está y la etiqueta RECREACIÓN del retrato aún se ve una décima."
+ },
+ "encuadre_limpio": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Ninguna foto enseña borde ni marco de escaneo en la hoja a 1 fps ni en los tramos ampliados; lo oscuro de abajo en S40 (reflejo en el agua) y en S12 (el vagón) es de la foto."
+ },
+ "cabezas_cortadas": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Caras principales enteras en la hoja: retrato, Forrer, S01, S03, S04, S05, P4 de perfil, P3, P1 (de cuerpo entero), S41, S22, S19 (solo turbantes rozando arriba), S33, S20, S37, P2, S27, S38-c. En las fotos de grupo solo se cortan figuras del fondo por el borde."
+ },
+ "M35": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] La cara de Annemarie entra a los 0,2 s con su nombre en la misma frase; Ella Maillart se ve cuando se la nombra (S03 con su rótulo, 13,1-15,9 s)."
+ },
+ "M36": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] No hay plano de reacción real en el material (fotos de los años 30); la regla dice no buscarlo ni provocarlo."
+ },
+ "M37": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Mezcla: clips de Runway con movimiento (retrato, Ford en la montaña, Torkham, Dakka), fotos fijas, documento (carnet), mapa animado Ginebra → Kabul, cifras (1931; GINEBRA → KABUL 1939; 1908 – 1942; +3.000 FOTOS), retratos y paisajes."
+ },
+ "M40": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] El mapa sitúa el viaje (29,4-32,6 s, Ginebra → Kabul, «1939 EN UN FORD»); la salida abre con el Simplon rotulado y la cifra GINEBRA → KABUL; Sofía con su rótulo; el norte con NORTE DE AFGANISTÁN y TASHKURGAN; Bamiyán con su rótulo y el Buda; Kabul con KABUL · 1939; la India con el cartel de la frontera rotulado."
+ },
+ "M43": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] La voz acaba en ≈121,8 s (subtítulo se apaga en 121,82; voz.wav a −91 dB desde 122,0); el Ford sigue levantando polvo y la tarjeta entra en ≈122,7 s: ≈0,9 s de imagen sin voz."
+ },
+ "M44": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] No hay entrevistas ni testimonios."
+ },
+ "M47": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] No hay en el material una toma de Annemarie sonriendo (P1, P3, P4, S01, Forrer son serios o neutros). Nada que elegir."
+ },
+ "M48": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Bucle visual: «¿Lo consiguió?» sobre el Ford en la frontera (18,8-19,3 s) queda abierto, se cierra con «No era verdad» y el telegrama, y el mismo Ford vuelve en la pregunta final."
+ },
+ "M10": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Nada entra en la franja de botones de abajo (subtítulos como mucho a ≈1.200 px, rótulos a ≈960, cifras a 300 y 780, sígueme arriba, tarjeta a ≈750-900). El telegrama va ahora en dos subtítulos («En 1943, cuenta Maillart, / le mandó un telegrama» y «desde la India.»): a tamaño real (m_par.png) ninguno llega a los bordes ni a la columna de botones de la derecha."
+ },
+ "M25": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Ningún subtítulo pasa de 2 líneas en pantalla (hoja a 1 fps, 126 fotogramas); cortes por unidades de sentido (subPartes)."
+ },
+ "repeticiones_M3": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] S16 ya no está: en «serie» va S35 (Band-i-Amir, dos encuadres seguidos de la misma foto), que no sale en ningún otro sitio ni se parece a otra; S15 (Dakka) queda solo en la rueda. S27 (jinetes en Islam Qala) y S32 (caravana en Lataband) son fotos y sitios distintos. Sin ❌: S13 es la foto de la que sale r-ford-montana (una con movimiento y RECREACIÓN, la otra real); S12 y S10 son dos fotos distintas del Ford en el tren de Airolo; S01 y S04 salen dos veces con otro encuadre; el retrato de Forrer y su versión en color suman ≈21 s, pero en el gancho y en los picos."
+ },
+ "marca_RECREACION": {
+  "estado": "✅",
+  "como": "[Imagen idéntica al borrador 18 (y al 17, 16 y 15): framemd5 de todos los fotogramas y de la portada adjunta igual (borrador19/rev-imagen/fm19.txt = fm18.txt); srt ES/EN y tiempos.json iguales; hoja a 1 fps del borrador 18 vale] Marcado todo lo recreado (comprobado en los tramos a 10 fps): retrato en color (0,2-3,4 · 58,5-61,0 · 85,3-91,0 s), r-ford-montana (≈7,9-9,6 s), r-ford-torkham (18,8-19,3 y 119,4-122,7 s), r-dakka (93,8-95,7 s) y portada. Las fotos reales van sin marca (salvo la décima de 3,4 s anotada en M28)."
+ },
+ "S10": {
+  "estado": "⚠",
+  "como": "Aviso para el motor y Paco: el vídeo ya tiene fecha (mié 9 dic, ok-paco P13), pero el config aún no lleva cfg.fecha y el informe no puede comprobar S10. SFX_fading-shoreline es la pista de casi todos los configs (la biblioteca no tiene otra; Paco ya hizo excepciones de S10 con los mlabri y los cormoranes); la semana del 7 al 13 dic salen, entre otros, «Norte en moto» (lun 7) y el águila (mié 9). Si repite pista, que lo decida Paco como excepción."
+ }
+}

@@ -1,0 +1,230 @@
+{
+  "L1": {
+    "estado": "✅",
+    "como": "Revisor nuevo, borrador 19 (30 nov 2026), guion v3. .srt ES leído entero (43 subtítulos, sin solapes): se cuenta un viaje real con las dos viajeras reales, sin «mira qué raros». Nadie queda expuesto (ampolla, calor, ruedas, jeringuilla y telegrama atribuidos a Maillart). Retrato en color con cartel RECREACIÓN (fotograma 0,3 s, rev-guion/hoja.jpg). Afganistán no se vende como destino: aviso una vez en la descripción."
+  },
+  "L2": {
+    "estado": "✅",
+    "como": "Biografía de serie, no contenido de país: trabajar por países no aplica (igual que en los capítulos 2 y 3)."
+  },
+  "L3": {
+    "estado": "✅",
+    "como": "Historia de un viaje real (Ginebra–Kabul, 1939) y de lo que queda hoy (fotos libres en la Biblioteca Nacional Suiza): canal de historia y viajes. «Viajeros del mundo. Capítulo cuatro» en la voz (20,4-23,5 s) y tarjeta «VIAJEROS DEL MUNDO · SUSCRÍBETE AL CANAL» (schwarzenbach.cjs, card)."
+  },
+  "F2": {
+    "estado": "✅",
+    "como": "Narra solo Salma, sin primera persona ni nada vivido por Paco (.srt ES borrador 19, idéntico al 18). Lo que solo cuenta Maillart va atribuido: Sofía («cuenta Maillart», 52 s), calor («cuenta Maillart», 61,6 s), jeringuilla («Según Maillart», 85,8 s) y telegrama («En 1943, cuenta Maillart, le mandó un telegrama», 95,7 s)."
+  },
+  "F4": {
+    "estado": "✅",
+    "como": "Voz y .srt sin cambios respecto al borrador 18 (cmp), cuyas cifras y nombres propios están cruzados con expediente.md y el guion (1931, 6 de junio de 1939, Sofía, Kabul, Bamiyán 2001, telegrama de 1943 «cuenta Maillart», 34 años, más de 3.000 fotos). Textos nuevos o tocados cruzados: «Viajar a Afganistán (noviembre de 2026): hoy no es un destino recomendable…» = expediente l. 237 (Exteriores: no viajar bajo ninguna circunstancia, enlace oficial ✅); «Memoria del Mundo de la UNESCO desde 2025» = expediente l. 17 y 61 (UNESCO, CENL ✅); muerte el 15 nov 1942 en Sils = expediente l. 55 ✅."
+  },
+  "N4": {
+    "estado": "✅",
+    "como": ".srt ES entero: Salma no huele, no prueba, no camina; no hay hallazgos ni errores fingidos. «Parece una actriz de cine, ¿verdad?» es un guiño sobre la foto, no experiencia suya."
+  },
+  "N6": {
+    "estado": "✅",
+    "como": "Sin relleno ni moraleja: el cierre es un dato con fuente («Sus más de tres mil fotos son hoy libres, en la Biblioteca Nacional Suiza») y la pregunta final."
+  },
+  "N12": {
+    "estado": "✅",
+    "como": "Primera frase de presentación sobre su cara («Esta mujer se llama Annemarie Schwarzenbach»): choca con N12(1), pero G4 (biografías de viajeros, más concreta y posterior) manda presentarla así; descarte G2 anotado en schwarzenbach.cjs y gancho aprobado por Paco (ok-paco G1/F3). Frases cortas, sin «yo» ni «Paco»; tres capas: aventura (calor, ruedas), historia (morfina, guerra, telegrama) y hoy (fotos libres, Buda volado)."
+  },
+  "N13": {
+    "estado": "✅",
+    "como": "No es vídeo práctico ni el título promete preguntas prácticas: no aplica (manda N33)."
+  },
+  "N33": {
+    "estado": "✅",
+    "como": "Título «Mujeres viajeras: en un FORD de Ginebra a Kabul»: Annemarie y el Ford «de Suiza a Afganistán» a los 5,4-11,7 s, la otra suiza (Ella Maillart) a los 13,7 s; mapa «1939 EN UN FORD · GINEBRA» a los 29,4-32,6 s (fotograma 30,8 s, hoja.jpg). Carátula «LA FOTÓGRAFA QUE HUÍA DE LA MORFINA Y ACABÓ EN KABUL»: morfina a los 11,7 s, fotógrafa a los 38 s, Kabul en el mapa y en voz a 1:21. El viaje se cuenta dentro del primer minuto (salida 43,8 s, Sofía 52 s)."
+  },
+  "N14": {
+    "estado": "✅",
+    "como": "Buscadas en el .srt ES «trampa», «peligro de verdad», «ruina»: 0. Calor y ruedas contados secos, sin bandidos. Gancho por curiosidad («Parece una actriz de cine, ¿verdad?»), no por miedo. Sin música en Sofía, Kabul y el telegrama (schwarzenbach.cjs, musica.trozos: ella→serie, origen→salida, calor→fotos, hoy→pregunta; mismos cuatro tramos que en el 18). Aviso de Afganistán una sola vez, en la descripción, sin dramatizar («hoy no es un destino recomendable; confírmalo…»)."
+  },
+  "F1": {
+    "estado": "✅",
+    "como": "Revisor nuevo (30 nov 2026, borrador 19): leídas mi ficha revisor-guion.md, la revisión del borrador 18, schwarzenbach.cjs (musica: src SFX_fading-shoreline, ratio 6, mismos trozos ella→serie ss 2, origen→salida ss 40, calor→fotos ss 80, hoy→pregunta ss 130 a -1 dB), log, informe de reglas, acta, tiempos.json, .srt ES/EN, textos-youtube.txt (14:11), ok-paco.json (13:58), expediente.md y docs/schwarzenbach-guion-direccion.md. Comprobado en E:/tmp-motor/sch/borrador19: mp4 de 2:06,20, 1080×1920, 30 fps (ffmpeg); md5 del mp4 igual al de ULTIMA (b9a63de8…); VERSION.txt «montado el 30/11/2026, 14:21:05». .srt ES y EN y tiempos.json idénticos a los del borrador 18 (cmp). Log: solo cambia la línea LISTO; acta e informe solo cambian la hora y el texto del ❌ F13 (S1 voz_y_musica saturacion, de la revisión de imagen). El ratio 6 está en schwarzenbach.cjs (l. 25). Textos: Afganistán con «(noviembre de 2026)» y «confírmalo». Medidas en borrador19/rev-guion."
+  },
+  "G1": {
+    "estado": "✅",
+    "como": "ok-paco.json G1: gancho G4 de la v3 aprobado por Paco con «SI, GRABALO Y MONTA» (30 nov). Acaba en «¿Lo consiguió?» (19,9 s) y la franja «GUÁRDALO Y COMPÁRTELO» entra a los 20 s (fotograma 20,5 s, hoja.jpg)."
+  },
+  "G3": {
+    "estado": "✅",
+    "como": "Comparada con los capítulos 2 y 3 (Bird, David-Néel): «Esta mujer se llama… Parece…, ¿verdad? Pues…» es la plantilla G4 de la serie; el contenido (actriz de cine, morfina, Ford hasta Afganistán) no repite ninguna apertura anterior."
+  },
+  "N2": {
+    "estado": "✅",
+    "como": "Imagen concreta desde el fotograma 0 (Annemarie en color con su Rolleiflex, cartel RECREACIÓN; fotograma 0,3 s) y pregunta a los 3,5-5,3 s. Si sirve como primera imagen lo juzga el revisor de imagen."
+  },
+  "N9": {
+    "estado": "✅",
+    "como": "Orden en tiempos.json del borrador 19 (idéntico al 18): gancho (quien, ella) → serie → mapa → origen → salida → Sofía → calor → fotos → Kabul (pico) → telegrama (pico, giro final) → hoy → pregunta → tarjeta. La duración va en N10."
+  },
+  "N10": {
+    "estado": "❌",
+    "motivo": "Dura 2:06,20 (ffmpeg, borrador 19, igual que el 18) y N10 pide 60 s; el candado sigue marcando «N10 short de 126.2 s». Paco vio el borrador 18 de 2:06 y dijo «esta bien programalo para esta semana» (ok-paco S5 y P13, 30 nov), que es en la práctica su OK al vídeo con esa duración, pero ok-paco.json no tiene la clave N10 con sus palabras. Arreglo (del chat, no del guion): anotar N10 en ok-paco.json con esa frase de Paco; desde el guion no hay nada que recortar."
+  },
+  "N15": {
+    "estado": "✅",
+    "como": "Tras el gancho, la promesa concreta: «Con ella iba otra suiza, Ella Maillart, que se la llevó para intentar salvarla. ¿Lo consiguió?» (.srt ES 6-8, 13,7-19,9 s). El vídeo lo contesta."
+  },
+  "N16": {
+    "estado": "✅",
+    "como": "Bucle abierto: «enganchada a la morfina» (11,7 s) + «para intentar salvarla. ¿Lo consiguió?» (18,8 s). Se paga en Sofía (recaída), Kabul («No era verdad», 1:31) y se cierra en el telegrama: «Annemarie llevaba meses muerta… murió al caerse de una bicicleta» (1:43-1:51)."
+  },
+  "N27": {
+    "estado": "✅",
+    "como": "No es avance de un largo. Cierra con «¿Tú te habrías subido a ese Ford?» (.srt ES 43, 1:59,6) sobre r-ford-torkham, el Ford del gancho y del título."
+  },
+  "M1": {
+    "estado": "✅",
+    "como": "Formato de la serie: gancho G4 → serie → mapa → origen → desarrollo (Sofía, calor y ruedas, fotos) → pico (Kabul) → giro final (telegrama) → hoy → pregunta → tarjeta."
+  },
+  "M20": {
+    "estado": "✅",
+    "como": "Tramos bajos antes de los picos: pausa de 6 s en «Capítulo cuatro» y mapa; subida y 0,6 s de silencio antes de los datoFuerte de Sofía y Kabul (informe S12); la música (fading-shoreline, mismos tramos y fundidos que en el 18; ducking ratio 6) baja antes del cambio de tono en origen, fotos, telegrama y hoy (informe S8). Sin música en Sofía, Kabul y el telegrama: en el mp4 del 19 esas ventanas quedan 2,5-4 dB por debajo de los tramos con música."
+  },
+  "M32": {
+    "estado": "✅",
+    "como": "Valorado: fotos fijas y recreaciones cortas; no hay gesto de oficio que ralentizar."
+  },
+  "M33": {
+    "estado": "✅",
+    "como": "Los saltos de lugar y tiempo los marcan el mapa y los rótulos de lugar y año (MALANS · SUIZA · 1938, DÜBENDORF · SUIZA, PASO DEL SIMPLON · JUNIO DE 1939, SOFÍA, NORTE DE AFGANISTÁN, TASHKURGAN, BAMIYÁN, KABUL, FRONTERA DE LA INDIA · 1939) y la cifra «1931» en el flashback (fotograma 42,0 s). P1 (Persépolis) ya va sin rótulo (fotogramas 38,9 y 41,0 s), así que no hay un «1934» que choque con «1931». Cortes duros dentro de cada escena; no hace falta fundido. Que «FRONTERA DE LA INDIA · 1939» vaya bajo «En 1943…» (fotogramas 96,5 y 98,5 s) es la fecha de la foto; si confunde lo juzga el revisor de imagen (N7)."
+  },
+  "M39": {
+    "estado": "✅",
+    "como": "M39 es para largos. Aun así, Ella vuelve en Sofía, el calor, Kabul y el telegrama siempre con su apellido, presentada con rótulo «ELLA MAILLART · 1939» a los 13,7 s; al morir Annemarie, cifra «ANNEMARIE SCHWARZENBACH · 1908 – 1942» con «Tenía 34 años»."
+  },
+  "M46": {
+    "estado": "✅",
+    "como": "No hay rótulos de énfasis: son de lugar y fecha de cada foto. Las cifras añaden lo que la voz no dice: «1931» pone el año que la voz da como «ese mismo año» (sin repetir «Berlín», que ya dice la voz); «+3.000 FOTOS · LA MAYORÍA DE ESTE VÍDEO SON SUYAS» añade la comparación (fotograma 116,5 s); «1939 EN UN FORD» en el mapa."
+  },
+  "N1": {
+    "estado": "✅",
+    "como": ".srt ES del borrador 19 (idéntico al 18) leído en voz alta entero: frases cortas, ritmo oral; el telegrama se lee en dos golpes («En 1943, cuenta Maillart, le mandó un telegrama» / «desde la India.»). Voz y .srt idénticos a los del 18 (cmp; solo cambia el ducking). Nombres con pronunciación en el campo voz (Anemarí Shvártsenbaj, Mayar)."
+  },
+  "N3": {
+    "estado": "✅",
+    "como": "Un dato fuerte por bloque, colgado de la historia: la morfina (gancho), la ampolla (Sofía), el suelo que quema y las dos ruedas (calor), el Buda volado (fotos), la jeringuilla (Kabul), la bicicleta (telegrama), las 3.000 fotos (hoy). datoFuerte en Sofía y Kabul con silencio antes (informe M19/S9)."
+  },
+  "N11": {
+    "estado": "✅",
+    "como": "Fechas en la voz: 1939 (gancho), 6 de junio de 1939, 2001, 1943, 34 años; cada una ata un hecho. 1931, 1938 y 1908-1942 solo en cifras y rótulos."
+  },
+  "N17": {
+    "estado": "✅",
+    "como": "No hay dato adivinable con pregunta a mitad; las preguntas son la del gancho y la final. No aplica."
+  },
+  "N18": {
+    "estado": "✅",
+    "como": "Sin prueba social en la voz (.srt ES entero)."
+  },
+  "N19": {
+    "estado": "✅",
+    "como": "No hay lista: «Annemarie lo fotografió todo:» va seguido de un solo ejemplo, el más fuerte (el Buda de Bamiyán, volado en 2001). No aplica."
+  },
+  "N20": {
+    "estado": "✅",
+    "como": "La única cifra grande, «Sus más de tres mil fotos» (1:54), lleva su comparación en pantalla: «+3.000 FOTOS · LA MAYORÍA DE ESTE VÍDEO SON SUYAS» (fotograma 116,5 s). Recontado en tiempos.json (borrador 19 idéntico al 18 y al 17): de 50 planos, 31 son fotos de Annemarie (S* y recortes, sin S01; S35 entra en lugar de S16) y 4 recreaciones de fotos suyas (r-ford-montana, r-ford-torkham ×2, r-dakka): 35 de 50, «la mayoría» es verdad."
+  },
+  "N21": {
+    "estado": "✅",
+    "como": "No hay tramo práctico; la pregunta final va de tú («¿Tú te habrías subido…?»)."
+  },
+  "N23": {
+    "estado": "✅",
+    "como": "Buscadas en el .srt ES frases que empiezan por «Y», «Pero», «Entonces», «Además»: ninguna. «y la de repuesto…» (24) y «y murió al caerse…» (39) siguen la frase anterior tras puntos suspensivos; «desde la India.» (35) es la misma frase partida. «Pues en 1939…» (3) es el «Pues» de la plantilla G4."
+  },
+  "N24": {
+    "estado": "✅",
+    "como": "Causa antes que efecto: «el suelo del coche quemaba tanto que tuvo que subir los pies al asiento»; «Reventó una rueda… y la de repuesto también estaba pinchada»; «Sobrevivió a la morfina y a Afganistán… y murió al caerse de una bicicleta»."
+  },
+  "N26": {
+    "estado": "✅",
+    "como": "No hay un caso concreto y una cifra general del mismo dato: no aplica."
+  },
+  "N28": {
+    "estado": "✅",
+    "como": "Es un relato: la emoción va en Sofía, Kabul y el telegrama, y el dato duro (3.000 fotos) al final. No se alternan frase a frase."
+  },
+  "N29": {
+    "estado": "✅",
+    "como": "No hay testimonios grabados. La única cita del libro lleva delante quién la cuenta: «Según Maillart, Annemarie le dio la jeringuilla: «Este viaje me ha liberado de la droga»»."
+  },
+  "N30": {
+    "estado": "✅",
+    "como": "El contexto va antes del dato: «Pues en 1939 cruzó media Asia en un Ford… enganchada a la morfina»; «doctora en Historia a los 23 años» antes de «Ese mismo año, en Berlín»; «tres meses antes de la Segunda Guerra Mundial»; «Tenía 34 años» al final del bloque."
+  },
+  "N31": {
+    "estado": "✅",
+    "como": "Tras la muerte se dice qué queda hoy (fotos libres en la Biblioteca Nacional Suiza; Memoria del Mundo de la UNESCO en la descripción); el Buda se cierra con su estado («que los talibanes volaron en 2001»); calor y ruedas no dañan a nadie; Afganistán hoy, en la descripción con fecha: «Viajar a Afganistán (noviembre de 2026): hoy no es un destino recomendable; confírmalo en las recomendaciones de viaje del Ministerio de Asuntos Exteriores antes de plantearlo» (expediente l. 237)."
+  },
+  "N32": {
+    "estado": "✅",
+    "como": "Años anclados: 1939 con «tres meses antes de la Segunda Guerra Mundial» y «Días después estalló la guerra»; 2001 con «los talibanes»; 1943 dentro de la guerra ya contada. El flashback lleva su año: cifra «1931» al decir «en Berlín» (fotograma 42,0 s), anclado por la voz a «doctora en Historia a los 23 años» y, en el relato, a ocho años antes del viaje. Ya no hay rótulo «PERSÉPOLIS · 1934» sobre P1 (fotogramas 38,9 y 41,0 s), así que no salen dos años distintos seguidos."
+  },
+  "S6": {
+    "estado": "✅",
+    "como": "Misma pista y mismos trozos que en el borrador 18 (schwarzenbach.cjs l. 25), medidos allí con tempo.cjs: pulso lento ~64-66 golpes/min en los cuatro tramos, sube de cuerpo hacia el calor. Ninguno de los tramos con música es pico ni datoFuerte; Sofía, Kabul y el telegrama van sin música (N14-4). En el mp4 del 19 esos tramos quedan a -19,0/-19,2/-18,6 dB frente a -15,5/-16,7/-16,5/-16,1 de los tramos con música: el contraste sigue. El ratio 6 solo agacha más la música bajo la voz."
+  },
+  "S5": {
+    "estado": "✅",
+    "como": "ok-paco.json S5: Paco oyó el borrador 18 («¿Cómo oyes la música en el borrador 18?») y contestó «esta bien programalo para esta semana» (30 nov). El 19 mantiene pista (fading-shoreline), trozos y nivel; solo el ducking pasa de ratio 3 a 6 para el S1 del revisor de imagen. Medido en el mp4 18 → 19 (ffmpeg volumedetect, media): pausa de solo música 24,3-28,8 s -14,2 → -14,1 (igual: ahí no hay voz que agache); tramos con voz y música 12,6-29,4 s -15,4 → -15,5; 32,6-51,5 -16,4 → -16,7; 61,4-80,3 -16,2 → -16,5; 113,9-122,3 -15,8 → -16,1; sin música (Sofía, Kabul, telegrama) ±0,2. La música baja bajo la voz y la pausa sigue igual: es el arreglo de S1, no otra música. Como Paco se quejó de que «NO SE OYE LA MUSICA», conviene que lo oiga en este borrador antes de exportar; si dice que ahora no se oye, se anota."
+  },
+  "Y2": {
+    "estado": "✅",
+    "como": "estudio-titulo.md: predictivo de YouTube y Google en español e inglés («mujeres viajeras», «annemarie schwarzenbach», «ella maillart», «women travelers»)."
+  },
+  "Y11": {
+    "estado": "✅",
+    "como": "ok-paco.json Y13: Paco eligió título («la 1») y carátula («LA 1») el 29 nov, antes del guion (F3) y de la voz (F5)."
+  },
+  "Y15": {
+    "estado": "✅",
+    "como": "La miniatura de textos-youtube.txt (caratula/schwarzenbach-caratula-color1.jpg) es la carátula aprobada; la portada del motor está en borrador15/ULTIMA (PORTADA.png). Que sea la misma en el blog y la Web Story se comprueba al publicar (🌍 Web)."
+  },
+  "Y19": {
+    "estado": "✅",
+    "como": "Ni el título elegido ni las propuestas de estudio-titulo.md van encuadrados como pérdida."
+  },
+  "Y20": {
+    "estado": "✅",
+    "como": "El título promete mujeres viajeras en un Ford de Ginebra a Kabul. Dentro del gancho: Annemarie, el Ford y «de Suiza a Afganistán» (5,4-11,7 s) y la otra suiza (13,7 s). Mapa «1939 EN UN FORD · GINEBRA» → Kabul a los 29,4-32,6 s."
+  },
+  "Y21": {
+    "estado": "✅",
+    "como": "Lugares escritos igual en voz, .srt, rótulos y textos-youtube.txt: Ginebra, Kabul, Sofía, Afganistán, Bamiyán, Zúrich, Berlín, Malans, Dübendorf, Tashkurgan, Persépolis, India (Geneva/Kabul/Sofia/Bamiyan en EN). Sin vídeos anteriores de ellas ni de Kabul en publicaciones-registro.md. Título EN «Women Travellers: by FORD from Geneva to Kabul 🇨🇭», como los capítulos 2 y 3."
+  },
+  "P1": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: «Contenido alterado o sintético: SÍ (retrato de Annemarie pasado a color y fotos reales con movimiento: marcadas RECREACIÓN en pantalla)» y etiqueta de IA en TikTok SÍ, como manda P1 (Runway sobre fotos reales y retrato en color). La descripción explica qué es RECREACIÓN sin decir «IA». «LO QUE CUENTA EL VÍDEO» coincide con la voz v3 (morfina desde 1931, calor y ruedas, telegrama de 1943, atribuidos a «The Cruel Way»). Cabecera con «~2:06», igual que el mp4 del borrador 19 (2:06,20). La línea de Afganistán ya lleva fecha y «confírmalo» (P9: el patrón del motor «mes 20xx» + «confírm» se cumple en la descripción)."
+  },
+  "P2": {
+    "estado": "✅",
+    "como": "Créditos de textos-youtube.txt cruzados con fotos/ATRIBUCIONES.txt y los 50 planos (tiempos.json, igual que en el borrador 15): Annemarie (dominio público, Biblioteca Nacional Suiza) para las S* y sus recortes; Anita Forrer ×2 (CC BY-SA 3.0); P3 Dübendorf con la atribución ETH-Bibliothek/Swissair LBS_SR01-01270 (CC BY-SA 4.0); S01, P1 y P2 como «fotógrafos desconocidos (dominio público)», ahora nombradas en ES (l. 30) y también en EN (l. 50: «Annemarie in Tashkurgan (1939) and Persepolis (1934) and her Afghan driving licence: unknown photographers (public domain)»). El comentario fijado remite a la descripción."
+  },
+  "P8": {
+    "estado": "✅",
+    "como": "Vídeo nuevo: no toca nada publicado (publicaciones-registro.md sin este capítulo)."
+  },
+  "P16": {
+    "estado": "✅",
+    "como": "Primeras líneas: «En 1939, dos mujeres viajeras suizas cruzaron en un Ford de Ginebra a Kabul. Una, la fotógrafa Annemarie Schwarzenbach, llevaba años enganchada a la morfina; la otra, la escritora Ella Maillart, se la llevó para intentar sacarla»: la misma promesa del gancho, con las palabras del título. EN: «In 1939 two Swiss women travellers drove a Ford from Geneva to Kabul…». Revisado en textos-youtube.txt de las 14:11 (sin cambios en esas líneas). Detalle sin ❌: la línea «Además: desde 2025…» de «LO QUE CUENTA EL VÍDEO» va sin el «·» de las demás."
+  },
+  "P17": {
+    "estado": "✅",
+    "como": "YouTube ES: #AnnemarieSchwarzenbach #MujeresViajeras #ViajerosDelMundo, del más específico al más general; EN #AnnemarieSchwarzenbach #WomenTravellers #TravellersOfTheWorld; TikTok #AnnemarieSchwarzenbach #EllaMaillart #MujeresViajeras #Historia."
+  },
+  "P19": {
+    "estado": "✅",
+    "como": "Franja «GUÁRDALO Y COMPÁRTELO» a los 20 s (fotograma 20,5 s). Pregunta concreta antes de la tarjeta, «¿Tú te habrías subido a ese Ford?» (1:59,6), que es también la primera línea del comentario fijado, con «📌 Guárdalo para tu viaje y compártelo con quien iría contigo»."
+  },
+  "G4": {
+    "estado": "✅",
+    "como": "Las cuatro piezas de G4 en 20 s (.srt ES 1-8): (1) presentación sobre su imagen, «Esta mujer se llama Annemarie Schwarzenbach», sobre su retrato en color con cartel RECREACIÓN y a los 3,5 s la foto real «ANNEMARIE · 1938 · FOTO: ANITA FORRER»; (2) contraste «Parece una actriz de cine, ¿verdad? Pues…»; (3) lo increíble: 1939, media Asia en un Ford, de Suiza a Afganistán, enganchada a la morfina, con otra suiza que quería salvarla; (4) la pregunta que contesta el vídeo, «¿Lo consiguió?». Gancho aprobado por Paco (ok-paco G1)."
+  }
+}
