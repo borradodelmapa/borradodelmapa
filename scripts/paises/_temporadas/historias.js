@@ -649,14 +649,14 @@ module.exports = [
     cierre: 'Pueblos borrados del mapa: pueblos, oficios y costumbres que se están borrando, y cómo verlos con respeto.',
   },
   // Short 9:16 · «Viajeros del mundo · 3» (P12/P15; Paco: «Sí, hazla», 30 nov 2026) · montaje: salma marketing/pueblos/david-neel (ULTIMA, v11)
-  // Textos: pueblos/david-neel/textos-youtube.txt · datos y fuentes: pueblos/david-neel/expediente.md (✅) y docs/david-neel-guion-direccion.md. Fecha de YouTube: sin decidir (la pone Paco).
+  // Textos: pueblos/david-neel/textos-youtube.txt · datos y fuentes: pueblos/david-neel/expediente.md (✅) y docs/david-neel-guion-direccion.md. YouTube dMY3P1Z7gmA, jue 3 dic 2026 a las 16:00 (poner youtube: 'dMY3P1Z7gmA' SOLO cuando sea público; puede cambiar si Vídeo 2 lo resube con música).
   // Fuera (❌ en el expediente): día exacto de entrada en Lhasa, cuántos meses duró la marcha, año del primer viaje a la India, edad al casarse, «Madame Tibet».
   // Las recreaciones de Runway no se usan como fotos. Sin fotos de la casa de Digne (Paco, en el montaje: «NO ME INTERESA»).
   {
     orden: 170,
     slug: 'alexandra-david-neel-mujeres-viajeras-lhasa-sopa-de-botas',
     variosPaises: true,
-    fecha: '2026-12-04',
+    fecha: '2026-12-03',
     serie: 'Pueblos borrados del mapa',
     cap: 'Viajeros del mundo · 3',
     pais: 'Tíbet',
