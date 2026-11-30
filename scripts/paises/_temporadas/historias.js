@@ -763,4 +763,122 @@ module.exports = [
     ],
     cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
   },
+  // Short 9:16 · «Viajeros del mundo · 4» (P12/P15; Paco: «Sí, hazla», 30 nov 2026) · montaje: salma marketing/pueblos/schwarzenbach (ULTIMA, v1)
+  // Textos: pueblos/schwarzenbach/textos-youtube.txt · datos y fuentes: pueblos/schwarzenbach/expediente.md. YouTube kIHrouTne4U, mié 9 dic 2026 a las 16:00 (poner youtube: 'kIHrouTne4U' SOLO cuando sea público).
+  // Fuera (❌ en el expediente): día exacto de la separación en Kabul, día de la caída en bici, quién conducía, «Model 91A». Sin bandidos ni tiroteos (Maillart: no los hubo).
+  // Sin fotos con niños desconocidos (S04, S19, S39 fuera). La carátula lleva el retrato de Anita Forrer pasado a color (RECREACIÓN, se dice en «realidad»).
+  {
+    orden: 174,
+    slug: 'mujeres-viajeras-en-un-ford-de-ginebra-a-kabul',
+    variosPaises: true,
+    fecha: '2026-12-09',
+    serie: 'Pueblos borrados del mapa',
+    cap: 'Viajeros del mundo · 4',
+    pais: 'Afganistán',
+    caratula: 'salma marketing/pueblos/schwarzenbach/caratula/schwarzenbach-caratula-color1.jpg', // miniatura de YouTube (Y13, «LA 1», 29 nov) = portada del blog y de la story (Y15)
+    titulo: 'Annemarie Schwarzenbach: en un Ford de Ginebra a Kabul, huyendo de la morfina',
+    resumen: 'En 1939, dos mujeres suizas cruzaron media Asia en un Ford, de Ginebra a Kabul. Una, la fotógrafa Annemarie Schwarzenbach, llevaba años enganchada a la morfina; la otra, la escritora Ella Maillart, se la llevó para intentar sacarla.',
+    video: 'viajeros-4-schwarzenbach.mp4',
+    realidad: 'Capítulo documental narrado por Salma. Lo que se cuenta sale del libro de Ella Maillart «The Cruel Way» (1947), donde a Annemarie la llama «Christina», y de las fuentes del final. Las fotos son de Wikimedia Commons (autores al final), casi todas de la propia Annemarie. En el vídeo, las escenas rotuladas «RECREACIÓN» y el color del retrato de la portada están recreados a partir de fotos reales. No es un viaje de Paco.',
+    creditosDe: 'salma marketing/pueblos/schwarzenbach',
+    creditosIds: [], // los autores van en atrFotos y creditosExtra (su ATRIBUCIONES.txt va en otro formato)
+    creditosIntro: 'Fotos de Wikimedia Commons de dominio público o con licencia libre. Gracias a sus autores:',
+    atrFotos: {
+      'P4.jpg': { autor: 'Anita Forrer (1938)', lic: 'CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:SchwarzenbachForrer1938.jpg' },
+      'S30.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Afghanistan,_Turkestan-Hindukusch-_Landschaft_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-21-047.jpg' },
+      'S03.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Iran,_Meshed_(Mashhad)-_Britisches_Konsulat_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-19-116.jpg' },
+      'S40.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Bulgarien-_Auto_(Lokalisierung_unsicher)_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-19-003.jpg' },
+      'S33.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Afghanistan,_Bamiyan,_Bamyan_(Bamian)-_Menschen_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-20-174.jpg' },
+      'S20.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Afghanistan,_Kabul-_Menschen_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-21-123.jpg' },
+      'S10.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Schweiz,_Airolo-_Ford_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-23-174.jpg' },
+      'S01.jpg': { autor: 'fotógrafo desconocido (1939)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:SchwarzenbachTurkestan1939.jpg' },
+      'P3.jpg': { autor: 'ETH-Bibliothek Zürich, Bildarchiv/Stiftung Luftbild Schweiz / Fotograf: Swissair / LBS_SR01-01270', lic: 'CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Annemarie_Schwarzenbach_LBS_SR01-01270.tif' },
+      'P2.jpg': { autor: 'fotógrafo desconocido', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:SchwarzenbachDrivingLicence.jpg' },
+      'P1.jpg': { autor: 'fotógrafo desconocido (1934)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:SchwarzenbachPersepolis1934.jpg' },
+      'S13.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Afghanistan,_Shibar_Pass_(Shebar_Pass,_Kowtal-e_Shebar)-_Landschaft_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-20-204.jpg' },
+      'S09.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Ford_Model_91A_at_Torkham_-_Annemarie_Schwarzenbach.jpg' },
+      'S27.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Afghanistan,_Islam_Kaleh_(Eslam_Qal%27eh)-_Menschen_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-19-144.jpg' },
+      'S38.jpg': { autor: 'Annemarie Schwarzenbach (Biblioteca Nacional Suiza)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:CH-NB_-_Afghanistan,_Shibar_Pass_(Shebar_Pass,_Kowtal-e_Shebar)-_Menschen_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-20-203.jpg' },
+    },
+    creditosExtra: [
+      ['Fotos del viaje de 1939-1940 · Annemarie Schwarzenbach, Biblioteca Nacional Suiza / Archivo Suizo de Literatura', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Ford_Model_91A_at_Torkham_-_Annemarie_Schwarzenbach.jpg'],
+      ['Annemarie Schwarzenbach en 1938 (retrato de la portada, pasado a color, y de perfil) · Anita Forrer', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:AnnemarieSchwarzenbach.jpg'],
+      ['Annemarie en Dübendorf · ETH-Bibliothek Zürich, Bildarchiv/Stiftung Luftbild Schweiz / Fotograf: Swissair / LBS_SR01-01270', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Annemarie_Schwarzenbach_LBS_SR01-01270.tif'],
+      ['Annemarie en Tashkurgan (1939) y en Persépolis (1934), y su carnet de conducir afgano · fotógrafos desconocidos', 'Public domain', 'https://commons.wikimedia.org/wiki/File:SchwarzenbachTurkestan1939.jpg'],
+    ],
+    fotos: { portada: 'P4.jpg', galeria: [
+      ['S01.jpg', 'Annemarie en Tashkurgan, en el norte de Afganistán, en otoño de 1939.'],
+      ['P2.jpg', 'Su carnet de conducir afgano.'],
+      ['S13.jpg', 'El Ford en el paso de Shibar, en el Hindu Kush (agosto de 1939).'],
+      ['S27.jpg', 'Jinetes en camello en Islam Qala, la frontera de Irán con Afganistán.'],
+      ['S38.jpg', 'Mujeres tejiendo en un telar, en el paso de Shibar.'],
+      ['S09.jpg', 'El Ford en Torkham, en la frontera de la India británica, a finales de 1939.'],
+      ['P3.jpg', 'Annemarie en el aeródromo de Dübendorf, junto a Zúrich.'],
+      ['P1.jpg', 'Annemarie en Persépolis (Irán) en 1934, en un viaje anterior.'],
+    ] },
+    cifras: [['1939', 'De Ginebra a Kabul en un Ford'], ['+3.000', 'Fotos suyas en la Biblioteca Nacional Suiza'], ['34', 'Años tenía al morir']],
+    story: {
+      portadaSola: true, // la carátula ya lleva su texto: va sola delante
+      portada: 'P4.jpg',
+      slides: [
+        { foto: 'S30.jpg', h: 'Norte de Afganistán, 1939', t: 'El suelo del coche quemaba tanto que había que subir los pies al asiento. Y la rueda de repuesto también estaba pinchada.', credito: ['Annemarie Schwarzenbach', 'Public domain'] },
+        { foto: 'P4.jpg', h: 'Annemarie Schwarzenbach', t: 'Suiza, de una familia rica de Zúrich. Doctora en Historia a los 23, escritora y fotógrafa. Y enganchada a la morfina.', credito: ['Anita Forrer', 'CC BY-SA 3.0'] },
+        { foto: 'S03.jpg', h: 'Ella Maillart', t: 'La otra suiza del viaje. Se la llevó para intentar sacarla de la droga. En la foto, cargando el Ford en Irán.', credito: ['Annemarie Schwarzenbach', 'Public domain'] },
+        { foto: 'S40.jpg', h: 'Sofía, al cuarto día', t: 'Maillart encontró en el suelo del baño una ampolla vacía. Annemarie había vuelto a caer.', credito: ['Annemarie Schwarzenbach', 'Public domain'] },
+        { foto: 'S20.jpg', h: 'Kabul, 1939', t: 'Llegaron a finales de agosto. Días después estalló la guerra en Europa, y allí se separaron.', credito: ['Annemarie Schwarzenbach', 'Public domain'] },
+        { foto: 'S10.jpg', h: 'Murió a los 34', t: 'Sobrevivió a la morfina y a Afganistán, y murió al caerse de una bicicleta en Suiza.', credito: ['Annemarie Schwarzenbach', 'Public domain'], salida: 'Leer la historia completa' },
+      ],
+    },
+    secciones: [
+      { h: 'Una rueda pinchada en el desierto', foto: ['S30.jpg', 'Coches en una llanura del norte de Afganistán, fotografiados por Annemarie.'], p: [
+        '**Agosto de 1939, norte de Afganistán.** Hace tanto calor que el suelo del coche quema los zapatos y hay que subir los pies al asiento. Revienta una rueda, y la de repuesto también está pinchada.',
+        'Lo cuenta **Ella Maillart** en *The Cruel Way* (1947). Iba en un Ford con otra suiza, **Annemarie Schwarzenbach**, de Ginebra a Kabul. La propia Maillart avisa de que su libro decepcionará a quien busque aventuras: el peligro de verdad de este viaje no estaba en la carretera, sino en la **morfina**.',
+      ] },
+      { h: 'Hija de una familia rica de Zúrich', foto: ['P4.jpg', 'Annemarie Schwarzenbach en 1938, fotografiada por su amiga Anita Forrer.'], p: [
+        'Annemarie nació en **Zúrich en 1908**, en una familia rica de la seda. En **1931**, con 23 años, ya era doctora en Historia y había publicado su primera novela.',
+        'Ese mismo año, en Berlín, probó la morfina. Escritora y fotógrafa, viajó varias veces a Persia, y allí la adicción fue a peor. Entre 1938 y 1939 pasó por clínicas para intentar dejarla.',
+      ] },
+      { h: 'Un Ford nuevo', foto: ['S03.jpg', 'Ella Maillart cargando el Ford en el consulado británico de Mashhad (Irán), en 1939.'], p: [
+        'En el invierno de 1938 a 1939, en su casa de la Engadina, Annemarie comentó que su padre le había prometido **un Ford nuevo**. Maillart, ginebrina, viajera y deportista, oyó «Ford» y pensó en Afganistán.',
+        'Maillart quería estudiar los pueblos de montaña afganos. En su libro lo resume así: su doble objetivo era «Kabul, y ayudarla a ella». Annemarie dijo que el viaje era para luchar contra su adicción. El coche era un **Ford V8 De Luxe de 1939**.',
+      ] },
+      { h: 'Una ampolla en Sofía', foto: ['S40.jpg', 'Un coche aparcado bajo un árbol en Bulgaria, en 1939; probablemente el Ford.'], p: [
+        'Salieron de Ginebra el **6 de junio de 1939**, tres meses antes de que empezara la Segunda Guerra Mundial. Cruzaron el Simplon, Italia y Yugoslavia hacia Sofía, Estambul, el mar Negro y Teherán.',
+        'Al cuarto día, en Sofía, Maillart encontró en el suelo del baño **una ampolla vacía**. Annemarie le prometió que, si volvía a pasar, le dejaría el coche y se volvería a casa.',
+      ] },
+      { h: 'Hasta Bamiyán', foto: ['S33.jpg', 'Hombres al pie del Gran Buda de Bamiyán, en 1939. Los talibanes lo volaron en 2001.'], p: [
+        'En Irán, un brote de **cólera** cerró la carretera del este y tuvieron que vacunarse. A finales de julio cruzaron de noche la frontera de Afganistán, en Islam Qala. El 2 de agosto salieron de Herat por la ruta del norte, la larga, camino de Kabul.',
+        'Annemarie lo fotografió todo. Entre esas fotos está el **Gran Buda de Bamiyán**, una estatua de 55 metros que los talibanes volaron en **marzo de 2001**. Hoy solo queda el hueco en la roca.',
+      ] },
+      { h: 'La guerra las pilló en Kabul', foto: ['S20.jpg', 'Dos hombres y una mujer delante del Ford, en Kabul.'], p: [
+        'Llegaron a **Kabul** a finales de agosto. Días después estalló la guerra en Europa, y a los extranjeros les prohibieron salir de la ciudad hacia el interior.',
+        'Según Maillart, Annemarie le dio la jeringuilla y le dijo: «Este viaje me ha liberado de la droga». No era verdad. En otoño de 1939 se separaron en Kabul: Annemarie se fue al norte con unos arqueólogos. Se vieron una última vez en la India, en el Año Nuevo de 1940.',
+      ] },
+      { h: 'Un telegrama desde la India', foto: ['S10.jpg', 'El Ford, de vuelta a Suiza sobre un vagón de tren en Airolo, en enero de 1940.'], p: [
+        'El Ford volvió a Suiza en tren en enero de 1940. Annemarie siguió viajando, a Nueva York y al Congo. En septiembre de 1942 se cayó de una bicicleta en la Engadina, y murió en Sils el **15 de noviembre de 1942**. Tenía **34 años**.',
+        'Maillart pasó la guerra en el sur de la India. En la primavera de 1943, inquieta porque no sabía nada de ella, le mandó un telegrama. La respuesta llegó de Suiza: llevaba meses muerta. En su libro la llama «Christina», para protegerla.',
+        'Sus **más de 3.000 fotos** están hoy en la Biblioteca Nacional Suiza, libres de derechos. Desde 2025, los legados de Annemarie Schwarzenbach y de Ella Maillart están en el registro **Memoria del Mundo** de la UNESCO.',
+      ] },
+    ],
+    ficha: [
+      '**Afganistán:** el Ministerio de Asuntos Exteriores recomienda no viajar bajo ninguna circunstancia, y España no tiene allí asistencia consular. Confírmalo en sus recomendaciones de viaje antes de plantearlo.',
+      '**Sils (Engadina, Suiza):** el Sils Museum le dedica una exposición desde el verano de 2026 hasta el verano de 2027, con fotos, diarios y cartas (Turismo de Sils; los horarios, en la oficina de turismo).',
+      '**Sus libros:** sus textos de este viaje están en español en «Todos los caminos están abiertos» (Minúscula); el libro de Ella Maillart es «The Cruel Way» (1947).',
+    ],
+    nota: 'Datos de noviembre de 2026; las recomendaciones de viaje y los horarios cambian, confírmalos antes de ir.',
+    fuentes: [
+      W('Ella K. Maillart: «The Cruel Way» (1947), Internet Archive', 'https://archive.org/details/dli.pahar.2876'),
+      W('Wikipedia: Annemarie Schwarzenbach', 'https://en.wikipedia.org/wiki/Annemarie_Schwarzenbach'),
+      W('Wikipedia (alemán): Annemarie Schwarzenbach', 'https://de.wikipedia.org/wiki/Annemarie_Schwarzenbach'),
+      W('Wikipedia (francés): Annemarie Schwarzenbach', 'https://fr.wikipedia.org/wiki/Annemarie_Schwarzenbach'),
+      W('Wikipedia: Ella Maillart', 'https://en.wikipedia.org/wiki/Ella_Maillart'),
+      W('Swissinfo: «Annemarie Schwarzenbach, on desolate roads heading east» (2017)', 'https://www.swissinfo.ch/eng/culture/swisshistorypics_annemarie-schwarzenbach-on-desolate-roads-heading-east/43703188'),
+      W('Ploughshares: reseña de «All the Roads Are Open»', 'https://pshares.org/blog/all-the-roads-are-open-by-annemarie-schwarzenbach/'),
+      W('Comisión suiza para la UNESCO: Memoria del Mundo (abril de 2025)', 'https://www.unesco.ch/wp-content/uploads/2025/04/Press-release_Memory-of-the-World_EN.pdf'),
+      W('Turismo de Sils: Annemarie Schwarzenbach', 'https://www.sils.ch/en/guide/art-culture/friedrich-nietzsche-und-annemarie-schwarzenbach-unesco-memory-of-the-world-in-sils'),
+      W('Wikipedia: Budas de Bamiyán', 'https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan'),
+      W('Ministerio de Asuntos Exteriores: recomendaciones de viaje a Afganistán', 'https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Afganist%C3%A1n'),
+    ],
+    cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
+  },
 ];
