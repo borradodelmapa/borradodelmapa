@@ -422,6 +422,7 @@ module.exports = [
     resumen: 'Las 10 dudas que todo el mundo tiene antes de ir a Tailandia: visado, cuándo ir, si es seguro, cuánto cuesta, la moto, lo que no debes hacer, vacunas, dinero y si elegir el norte o las islas.',
     video: 'viajar-a-tailandia-10-dudas.mp4',
     montaje: 'salma marketing/tailandia-largos/T1', // v12 (15 nov 2026), YouTube yCfScNFFLFA el lun 30 nov: poner youtube: 'yCfScNFFLFA' cuando sea público (T36)
+    youtube: 'yCfScNFFLFA', // público desde el 30 nov 2026 (comprobado con oEmbed)
     realidad: 'Basado en el viaje de Paco por Tailandia, de enero a abril de 2026: las fotos son suyas. Los datos prácticos llevan su fuente al final. La imagen de portada está retocada.',
     destino: ['tailandia', 'Tailandia'],
     fotosDe: {
