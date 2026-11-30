@@ -18,4 +18,5 @@ Versión: 19 nov 2026.
 ## 👂 Para Paco (Claude no oye)
 - **N25** La última frase de cada bloque baja un poco el tono, no queda plana. Se le pregunta a Paco al enseñar el borrador.
 - **S5 · S6** La música le gusta de oído y el tempo encaja con cada tramo.
+- **S13** «Viajeros del mundo»: con música y con sintonía en todos los mapas (ficheros `mapa-*.mp4`); se comprueba de oído en el borrador.
 - **F8** Paco corrige por número de escena y se vuelve a montar. Nunca se dice «arreglado», sino «montado, dime qué ves y oyes».
