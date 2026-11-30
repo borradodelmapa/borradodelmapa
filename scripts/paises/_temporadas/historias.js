@@ -648,4 +648,119 @@ module.exports = [
     ],
     cierre: 'Pueblos borrados del mapa: pueblos, oficios y costumbres que se están borrando, y cómo verlos con respeto.',
   },
+  // Short 9:16 · «Viajeros del mundo · 3» (P12/P15; Paco: «Sí, hazla», 30 nov 2026) · montaje: salma marketing/pueblos/david-neel (ULTIMA, v11)
+  // Textos: pueblos/david-neel/textos-youtube.txt · datos y fuentes: pueblos/david-neel/expediente.md (✅) y docs/david-neel-guion-direccion.md. Fecha de YouTube: sin decidir (la pone Paco).
+  // Fuera (❌ en el expediente): día exacto de entrada en Lhasa, cuántos meses duró la marcha, año del primer viaje a la India, edad al casarse, «Madame Tibet».
+  // Las recreaciones de Runway no se usan como fotos. Sin fotos de la casa de Digne (Paco, en el montaje: «NO ME INTERESA»).
+  {
+    orden: 170,
+    slug: 'alexandra-david-neel-mujeres-viajeras-lhasa-sopa-de-botas',
+    variosPaises: true,
+    fecha: '2026-12-04',
+    serie: 'Pueblos borrados del mapa',
+    cap: 'Viajeros del mundo · 3',
+    pais: 'Tíbet',
+    caratula: 'salma marketing/pueblos/david-neel/caratula/david-neel-caratula-mendiga.png', // miniatura de YouTube (Y13, «La 3, hollín», 29 nov) = portada del blog y de la story (Y15)
+    titulo: 'Alexandra David-Néel: disfrazada de mendiga hasta Lhasa, con sopa de botas',
+    resumen: 'En la Nochebuena de 1923, una francesa de 55 años disfrazada de mendiga cenó una sopa hecha con el cuero de sus botas, en pleno invierno tibetano. Alexandra David-Néel iba a pie hacia Lhasa, la ciudad prohibida, y llegó.',
+    video: 'viajeros-3-david-neel.mp4',
+    realidad: 'Capítulo documental narrado por Salma. Lo que se cuenta sale de su libro «My Journey to Lhasa» (1927) y de las fuentes del final; las fotos son de Wikimedia Commons (autores al final). En el vídeo, las escenas rotuladas «RECREACIÓN» y la cara de la portada están recreadas. No es un viaje de Paco.',
+    creditosDe: 'salma marketing/pueblos/david-neel',
+    creditosIds: [], // los autores van en atrFotos y creditosExtra
+    creditosIntro: 'Fotos de Wikimedia Commons con licencia libre o de dominio público. Gracias a sus autores:',
+    atrFotos: {
+      '02-calcuta-1924-estudio.jpg': { autor: 'estudio de Calcuta, 1924 (anónimo)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Alexandra-David-Neel-photographiee-studio-Calcutta-1924.jpg' },
+      '03-adn-retrato-preus.jpg': { autor: 'Preus museum', lic: 'CC BY 2.0', u: 'https://commons.wikimedia.org/wiki/File:Alexandra_David-Neels.jpg' },
+      '04-lama-yongden-preus.jpg': { autor: 'Preus museum', lic: 'CC BY 2.0', u: 'https://commons.wikimedia.org/wiki/File:Le_Lama_Yongden.jpg' },
+      '14-traje-cantante-museo-mogen11.jpg': { autor: 'Mogen11', lic: 'CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Costume_de_cantatrice.jpg' },
+      '10-sikkim-casa-bruce-1910.jpg': { autor: 'Charles Granville Bruce (1910)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:A-Public-House-Sikhim.jpg' },
+      '11-arjopas-peregrinos-mendigos-preus.jpg': { autor: 'Preus museum', lic: 'CC BY 2.0', u: 'https://commons.wikimedia.org/wiki/File:08_Dette_er_virkelige_Arjopas_-_tiggende_pilegrimer_-_som_det_vrimler_av_i_Tibet..jpg' },
+      '22-kampa-dzong-1904.jpg': { autor: 'John Claude White (1904)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Kampa_Dzong,_Tibet_1904_John_C._White_RESTORED.jpg' },
+      '01-lhasa-1924-potala-adn-yongden.jpg': { autor: 'autor desconocido (1924)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Alexandra_David-Neel_in_Lhassa_1924.jpg' },
+      '05-tribune-des-nations-1936-bnf.jpg': { autor: 'La Tribune des Nations, 1936 (BnF)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Alexandra_David-Neel._%22Alexandra_David-Neel,_exploratrice_et_philosophe%22,_par_Paule_Hutzler,_dans_%22La_Tribune_des_Nations%22,_16_janvier_1936_-_btv1b108708271.jpg' },
+      '09-potala-tsybikov-1900.jpg': { autor: 'Gombojab Tsybikov (h. 1900)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:Potala_Palace_from_the_West-Northwest_side,_Tsybikov-Smithsonian-1905-Plate-5.jpg' },
+      '16-lhasa-peregrinos-camino-1905.jpg': { autor: 'National Geographic Magazine (1905)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:The_National_Geographic_Magazine_Vol_16_1905_-_On_the_Road_which_Circles_Lhasa.jpg' },
+      '18-lhasa-calle-1905.jpg': { autor: 'National Geographic Magazine (1905)', lic: 'Public domain', u: 'https://commons.wikimedia.org/wiki/File:The_National_Geographic_Magazine_Vol_16_1905_-_A_Street_Scene_in_Lhasa.jpg' },
+      '21-potala-color-1906.jpg': { autor: '«Lhasa and its mysteries» (1906)', lic: 'Sin restricciones', u: 'https://commons.wikimedia.org/wiki/File:%22Palace_of_Dalai_Lama_on_Potala_at_Lhasa%22_in_1906_-_Image_from_page_of_%22Lhasa_and_its_mysteries_-_with_a_record_of_the_expedition_of_1903-1904%22_(1906).jpg' },
+      '15-potala-hoy-coolmanjackey-2013.jpg': { autor: 'Coolmanjackey', lic: 'CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB.jpg' },
+    },
+    creditosExtra: [
+      ['Alexandra David-Néel y Yongden en Lhasa, 1924 · autor desconocido', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Alexandra_David-Neel_in_Lhassa_1924.jpg'],
+      ['Retratos de Alexandra David-Néel y del lama Yongden, y peregrinos mendigos · Preus museum', 'CC BY 2.0', 'https://commons.wikimedia.org/wiki/File:Alexandra_David-Neels.jpg'],
+      ['Su traje de cantante · Mogen11', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Costume_de_cantatrice.jpg'],
+      ['El Potala hoy · Coolmanjackey', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB.jpg'],
+      ['Lhasa en 1905 · National Geographic Magazine', 'Public domain', 'https://commons.wikimedia.org/wiki/File:The_National_Geographic_Magazine_Vol_16_1905_-_A_View_of_Lhasa_from_a_Neighboring_Hill.jpg'],
+      ['El Potala en los años 20 · álbum «Ajia Taikan»', 'Public domain', 'https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_03_157_%22%E3%83%9D%E3%82%BF%E3%83%A9%E7%8E%8B%E5%AE%AE%E3%82%92%E6%9C%9B%E3%82%80_%EF%BC%88%E8%A5%BF%E8%97%8F%EF%BC%89%22.jpg'],
+      ['El Potala hacia 1900 · Gombojab Tsybikov (Smithsonian)', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Potala_Palace_from_the_West-Northwest_side,_Tsybikov-Smithsonian-1905-Plate-5.jpg'],
+      ['Kampa Dzong, 1904 · John Claude White', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Kampa_Dzong,_Tibet_1904_John_C._White_RESTORED.jpg'],
+      ['Sikkim, 1910 · Charles Granville Bruce', 'Public domain', 'https://commons.wikimedia.org/wiki/File:A-Public-House-Sikhim.jpg'],
+      ['«La Tribune des Nations», 1936 · Bibliothèque nationale de France', 'Public domain', 'https://commons.wikimedia.org/wiki/File:Alexandra_David-Neel._%22Alexandra_David-Neel,_exploratrice_et_philosophe%22,_par_Paule_Hutzler,_dans_%22La_Tribune_des_Nations%22,_16_janvier_1936_-_btv1b108708271.jpg'],
+    ],
+    fotos: { portada: '02-calcuta-1924-estudio.jpg', galeria: [
+      ['04-lama-yongden-preus.jpg', 'El lama Aphur Yongden, su compañero de viaje y luego su hijo adoptivo.'],
+      ['09-potala-tsybikov-1900.jpg', 'El Potala hacia 1900, en una de las primeras fotos de Lhasa.'],
+      ['16-lhasa-peregrinos-camino-1905.jpg', 'Peregrinos en el camino que rodea Lhasa (1905).'],
+      ['18-lhasa-calle-1905.jpg', 'Una calle de Lhasa en 1905.'],
+      ['21-potala-color-1906.jpg', 'El palacio del Dalái Lama en el Potala, en un libro de 1906.'],
+      ['15-potala-hoy-coolmanjackey-2013.jpg', 'El Potala hoy.'],
+    ] },
+    cifras: [['55', 'Años, camino de Lhasa'], ['1924', 'Entra en Lhasa'], ['14', 'Años fuera de casa (1911-1925)']],
+    story: {
+      portadaSola: true, // la carátula ya lleva su texto: va sola delante
+      portada: '02-calcuta-1924-estudio.jpg',
+      slides: [
+        { foto: '22-kampa-dzong-1904.jpg', h: 'Nochebuena de 1923', t: 'Atrapada por la nieve en el Tíbet y sin comida, cenó una sopa con el cuero de sus botas.', credito: ['John Claude White', 'Public domain'] },
+        { foto: '03-adn-retrato-preus.jpg', h: 'Alexandra David-Néel', t: 'Francesa, 55 años. A los 15 ya se había escapado de casa para intentar cruzar sola a Inglaterra.', credito: ['Preus museum', 'CC BY 2.0'] },
+        { foto: '14-traje-cantante-museo-mogen11.jpg', h: 'Cantante de ópera', t: 'Cantó en Hanói y en Túnez. En 1911 se fue sola a la India: prometió volver en 19 meses y volvió en 1925.', credito: ['Mogen11', 'CC BY-SA 4.0'] },
+        { foto: '11-arjopas-peregrinos-mendigos-preus.jpg', h: 'Disfrazada de mendiga', t: 'Tinta china en el pelo, pelo de yak y la cara empolvada con cacao y carbón. (En la foto, peregrinos mendigos reales.)', credito: ['Preus museum', 'CC BY 2.0'] },
+        { foto: '01-lhasa-1924-potala-adn-yongden.jpg', h: 'Lhasa, 1924', t: 'Fue la primera mujer occidental en entrar en la ciudad prohibida. Se quedó unos dos meses.', credito: ['autor desconocido', 'Public domain'] },
+        { foto: '05-tribune-des-nations-1936-bnf.jpg', h: 'Con casi 100 años', t: 'En mayo de 1968 renovó el pasaporte para volver al Tíbet.', credito: ['La Tribune des Nations (BnF)', 'Public domain'], salida: 'Leer la historia completa' },
+      ],
+    },
+    secciones: [
+      { h: 'Sopa de botas', foto: ['22-kampa-dzong-1904.jpg', 'Un fuerte tibetano en el camino del sur, en 1904 (Kampa Dzong).'], p: [
+        '**Nochebuena de 1923.** En el país de Po, al sureste del Tíbet, la nieve atrapa a dos peregrinos sin refugio y casi sin comida: les quedan «tres o cuatro cucharadas de *tsampa*», la harina de cebada tostada de los tibetanos.',
+        'Esa noche cenan una sopa con trozos del cuero de sus botas. Lo cuenta ella misma en *My Journey to Lhasa* (1927). La peregrina tenía **55 años**, era francesa y se llamaba **Alexandra David-Néel**.',
+      ] },
+      { h: 'Se escapó a los 15', foto: ['03-adn-retrato-preus.jpg', 'Retrato de Alexandra David-Néel (Preus museum).'], p: [
+        'Nació en **1868** en Saint-Mandé, junto a París. A los 15 años se escapó durante unas vacaciones en Ostende y llegó a Flesinga, en Holanda, intentando pasar sola a Inglaterra. Volvió porque se quedó sin dinero.',
+      ] },
+      { h: 'Cantante de ópera', foto: ['14-traje-cantante-museo-mogen11.jpg', 'Su traje de cantante, hoy en su casa-museo.'], p: [
+        'Fue cantante de ópera con el nombre de **Alexandra Myrial**: cantó en la Ópera de **Hanói**, en Atenas y en **Túnez**, donde conoció a **Philippe Néel**. Se casaron allí en **1904**.',
+        'En **1911** se fue sola a la India. Le prometió volver en 19 meses. Volvió en **1925**.',
+      ] },
+      { h: 'Una cueva en el Himalaya', foto: ['10-sikkim-casa-bruce-1910.jpg', 'Una casa de Sikkim en 1910.'], p: [
+        'En **Sikkim**, al norte de la India, vivió en una cueva a más de **4.000 metros**, más alto que cualquier montaña de España, como discípula de un lama ermitaño. Allí conoció a **Aphur Yongden**, un novicio de 15 años que la acompañaría el resto de su vida y al que adoptó en 1929.',
+        'En **1916** entró en el Tíbet sin permiso, y los británicos la expulsaron de Sikkim.',
+      ] },
+      { h: 'Disfrazada de mendiga', foto: ['11-arjopas-peregrinos-mendigos-preus.jpg', 'Peregrinos mendigos del Tíbet hacia 1932. No es ella: así iba vestida.'], p: [
+        'El Tíbet estaba cerrado a los extranjeros. En el otoño de **1923** salió a pie con Yongden desde la frontera del Yunnan, haciéndose pasar por una mendiga peregrina, madre de un lama.',
+        'Se frotó el pelo con **tinta china**, lo alargó con **pelo de yak** y se empolvó la cara con **cacao y carbón machacado**. Caminaron meses, en pleno invierno, muchas veces de noche para que no los vieran.',
+      ] },
+      { h: 'La ciudad prohibida', foto: ['01-lhasa-1924-potala-adn-yongden.jpg', 'Alexandra David-Néel y Yongden ante el Potala, en Lhasa (1924).'], p: [
+        'En **1924** entró en **Lhasa** mezclada con los peregrinos del Año Nuevo. Fue la primera mujer occidental en entrar en la ciudad. Se quedó unos **dos meses** y visitó el Potala.',
+        'Casi la descubren: una vecina se fijó en que se lavaba cada mañana en el río, algo que ningún mendigo haría, y la denunció. Cuando fueron a buscarla, ya se había ido. En Francia la recibieron como a una heroína.',
+      ] },
+      { h: 'Con casi 100 años', foto: ['05-tribune-des-nations-1936-bnf.jpg', 'Alexandra David-Néel en «La Tribune des Nations» (1936).'], p: [
+        'En mayo de **1968**, a punto de cumplir 100 años, renovó el pasaporte para volver al Tíbet.',
+        'Murió en Digne-les-Bains, en Francia, en **1969**. Su casa, Samten Dzong, es hoy un museo.',
+      ] },
+    ],
+    ficha: [
+      '**Lhasa:** los extranjeros necesitan, además del visado chino, el permiso del Tíbet, y viajar con una agencia y un guía autorizados (lo explican las agencias de viaje al Tíbet; no hay un texto oficial publicado).',
+      '**Su casa en Digne-les-Bains (Francia):** la Maison Alexandra David-Néel se visita con guía y reserva por teléfono; cierra los lunes (Turismo de Provenza-Alpes-Costa Azul).',
+      '**Su libro:** «My Journey to Lhasa» (1927) se puede leer gratis en Internet Archive (enlace abajo).',
+    ],
+    nota: 'Datos de noviembre de 2026; los permisos del Tíbet y los horarios cambian, confírmalos antes de ir.',
+    fuentes: [
+      W('Alexandra David-Néel: «My Journey to Lhasa» (1927), Internet Archive', 'https://archive.org/details/dli.pahar.2325'),
+      W('Herodote.net: «28 janvier 1924, Alexandra David-Néel pénètre à Lhassa»', 'https://www.herodote.net/28_janvier_1924-evenement-19240128.php'),
+      W('ITER Newsline: «The old lady and the Himalayas» (2010)', 'https://iter.org/node/25441'),
+      W('Bonjour Paris: Alexandra David-Néel', 'https://bonjourparis.com/history/alexandra-david-neel/'),
+      W('Wikipedia (francés): Alexandra David-Néel', 'https://fr.wikipedia.org/wiki/Alexandra_David-N%C3%A9el'),
+      W('Wikipedia: Alexandra David-Néel', 'https://en.wikipedia.org/wiki/Alexandra_David-N%C3%A9el'),
+      W('Turismo de Provenza-Alpes-Costa Azul: Maison Alexandra David-Néel', 'https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/maison-alexandra-david-neel-digne-les-bains-fr-2856404/'),
+    ],
+    cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
+  },
 ];
