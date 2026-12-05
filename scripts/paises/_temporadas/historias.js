@@ -479,7 +479,7 @@ module.exports = [
     ],
   },
   // Short 9:16 · T27 · montaje: salma marketing/pueblos/ache (v7, ULTIMA) · expediente: docs/ache-expediente.md · guion: docs/pueblos-ache-guion-direccion.md
-  // YouTube _lnY6gA-40o, mar 22 dic 2026 (los shorts llevan su vídeo propio en la entrada). Límites (F4, Estrategia 19 nov): «genocidio» solo como denuncia de Münzel;
+  // YouTube 6-zcyfO2dgg, mar 22 dic 2026 a las 10:00 (la v7 _lnY6gA-40o está borrada; poner youtube: «6-zcyfO2dgg» SOLO cuando sea público; carátula nueva ache-C) (los shorts llevan su vídeo propio en la entrada). Límites (F4, Estrategia 19 nov): «genocidio» solo como denuncia de Münzel;
   // los ypeti NO eran el grupo más pequeño; sin cifra de población actual.
   {
     orden: 221,
