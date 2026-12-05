@@ -489,6 +489,7 @@ module.exports = [
     serie: 'Pueblos borrados del mapa',
     cap: 'Paraguay',
     pais: 'Paraguay',
+    caratula: 'salma marketing/pueblos/ache/caratula/ache-C.jpg', // carátula nueva de YouTube («Te matan, pero DE RISA», Estrategia 5 dic; Paco: «Sí, ponla») = portada del blog y de la story (Y15)
     titulo: 'Tribus de Paraguay: los aché casi se borran del mapa',
     resumen: 'En el bosque de Paraguay, los aché ypeti arreglaban sus conflictos con cosquillas, mientras otros grupos aché lo hacían a garrotazos. En 1959 fueron los primeros en salir del bosque. Tras el contacto, las epidemias se llevaron a más de la mitad de los aché. Hoy suben su lengua a internet.',
     video: 'pueblos-ache.mp4',
@@ -509,6 +510,7 @@ module.exports = [
     ] },
     cifras: [['1959', 'Los ypeti salen del bosque'], ['40 → 30', 'Ypeti, del contacto a 1987'], ['+ de la mitad', 'De todos los aché, tras el contacto']],
     story: {
+      portadaSola: true, // la carátula ya lleva su texto: va sola delante
       portada: 'W3',
       slides: [
         { foto: 'W4', h: 'Paz con cosquillas', t: 'En el bosque de Paraguay, los aché ypeti arreglaban sus conflictos con cosquillas. Los demás aché lo hacían a garrotazos.', credito: ['Víctor Azcona', 'CC BY-SA 4.0'] },
