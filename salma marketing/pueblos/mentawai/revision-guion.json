@@ -1,0 +1,231 @@
+{
+  "_revisor": "Segunda pasada, revisor de guion nuevo (no escribió el guion ni la primera revisión), 5 dic 2026. Leídas enteras revisor-guion.md y las fichas 1, 2 y 4; filas de video-checklist.md de M46, M9, G2, N7 y F10; guion de dirección v2, expediente (con Descartados y Riesgos), textos-youtube.txt y la primera revisión. Fase de guion: sin voz ni montaje; la voz es la sección «Texto que va al montaje» (borrador 2). | Tercera pasada (revisor nuevo, solo verificación, 5 dic 2026): arreglo 1 (F4) hecho en textos-youtube.txt, sin error nuevo → F4 ✅. Los arreglos 2-5 (G1/G2 tiempos, N7 imagen de cerdos y fila 7, F10 rótulo de la fila 9) no se han verificado en esta pasada porque no eran claves ❌ pedidas: siguen en _arreglos. G1, Y11 y L2 siguen ❌.",
+  "L1": {
+    "estado": "✅",
+    "como": "Serie Pueblos; las cuatro propuestas de título empiezan por el pueblo («Mentawai: …»). La voz v2 cuenta qué les prohibieron y qué hicieron, sin «salvajes», «primitivos» ni «tribu perdida»; respeta los Descartados (nada de «el tatuaje más antiguo», «hombres flor», «10 cerdos», cifra de sikerei, «64.000», técnica del titi ni tala/inundación en la voz). Sin IA en imagen. Cómo visitar con respeto: en la descripción (guía mentawai, pagar a la uma, permiso antes de cada foto)."
+  },
+  "L2": {
+    "estado": "❌",
+    "motivo": "No hay paquete del país Indonesia programado a la vez (el guion lo deja en Pendiente). No depende del guion ni de los textos: lo deciden Estrategia y Paco."
+  },
+  "L3": {
+    "estado": "✅",
+    "como": "Historia de un pueblo dentro de la serie: tarjeta «MÁS PUEBLOS BORRADOS» (fila 11), descripción con «Es parte de “Pueblos borrados del mapa”» y la lista del mismo nombre (AJUSTES)."
+  },
+  "F2": {
+    "estado": "✅",
+    "como": "Leídas las 9 frases del borrador 2: sin primera persona ni nada vivido por Paco (no ha estado); todo sale del expediente (NYT 2016, Singh y Henrich 2020)."
+  },
+  "F4": {
+    "estado": "✅",
+    "como": "textos-youtube.txt línea 24 (descripción ES): «…unos 2.000 seguían la religión tradicional, Arat Sabulungan. El mismo periódico calcula unos 60.000 mentawai.» — los 60.000 ya no se atribuyen a Tulius (expediente datos 1 y 4); EN (línea 56) solo da los 2.000 de Tulius, bien; cabecera ya dice «guion v2». La voz no cambió y seguía bien. Sin error nuevo. tercera pasada 5 dic 2026"
+  },
+  "N4": {
+    "estado": "✅",
+    "como": "Leída la voz v2: Salma no huele, prueba, camina ni toca; sin hallazgos ni errores fingidos."
+  },
+  "N6": {
+    "estado": "✅",
+    "como": "Sin relleno ni moraleja: cierra con un dato con fuente («Sus chamanes, los sikerei, siguen curando con plantas y cantos», Singh y Henrich 2020), la pregunta P19 y la tarjeta."
+  },
+  "N12": {
+    "estado": "✅",
+    "como": "Primera frase = gancho con fecha y cifra, sin saludo; sin «yo», sin hablar de sí misma ni de Paco; frases cortas (la más larga, la 4, son dos oraciones de 5 y 14 palabras); lo sensorial solo de los clips; la historia (1954, años 60) y el hoy (2016, sikerei que curan); fuentes dentro del relato; lo práctico en la descripción."
+  },
+  "N13": {
+    "estado": "✅",
+    "como": "No aplica: short de historia de la serie Pueblos, no vídeo de viaje práctico; manda N33."
+  },
+  "N33": {
+    "estado": "✅",
+    "como": "Título recomendado «Mentawai: 3 MESES para abandonar su FE» = frase 1 literal (s. 0-7). La carátula («PROHIBIDO · TATUARSE Y LIMARSE LOS DIENTES») se cuenta en la frase 5 (≈ s. 25-31 a 2,4 palabras/s), dentro del primer minuto. Sin «primero X y luego lo que has venido a ver»."
+  },
+  "N14": {
+    "estado": "✅",
+    "como": "Buscadas «trampa», «peligro», «ruina», «salvaje», «drama» en voz, rótulos y textos: no salen. Ultimátum y castigo en frases secas, sin música de tensión (Música baja / Sin música, ambiente). Cada bloque abre con el cambio en sus primeras palabras. Contraste mala/buena noticia: prohibición y castigo → dos mil fieles y sikerei que siguen curando. Cierre con pregunta y tarjeta, sin «eso es todo» ni negro."
+  },
+  "F1": {
+    "estado": "✅",
+    "como": "Segunda pasada con ojos frescos (ver _revisor). Comprobados uno a uno los 10 arreglos de la primera revisión: 1 hecho (frase 1 «abandonar su fe»; la 1b queda como opción de Paco, avisada); 2 hecho (título ES/EN, carátula «PROHIBIDO» + caja de los dientes, textos-youtube.txt y paquete EN); 3 hecho; 4 hecho; 5 hecho (sin «su isla», rótulo «SU FE ANTIGUA: ARAT SABULUNGAN»); 6 hecho («≈ 2.000 DE UNOS 60.000 · 1 DE CADA 30» y fila de los 60.000 en la tabla de fuentes; el rótulo de Río se conserva pequeño, no estorba); 7 hecho («SUR DE SIBERUT · ESTUDIO DE 2020», «MENTAWAI · FOTO DE 1938»); 8 hecho (#Siberut primero en los tres sitios); 9 hecho a medias (frase 4 igualada en 13,5-20 en las dos tablas y duración corregida, pero los tiempos de la tabla de 20 s no cuadran con su propia velocidad: _arreglos 2); 10 en Pendiente del guion (para el montaje)."
+  },
+  "G1": {
+    "estado": "❌",
+    "motivo": "Diseñados aparte (tabla «Los 20 primeros segundos») con la franja a los 20 s, pero falta el OK de Paco, que es el paso siguiente. Antes de enseñárselos, corregir los tiempos (_arreglos 2): a 2,4 palabras/s la frase 1 (16 palabras dichas) dura ≈ 6,7 s, no 0-5; la frase 4 acaba hacia el s. 24-25, no en el 20."
+  },
+  "G3": {
+    "estado": "✅",
+    "como": "La apertura «En 1954 dieron tres meses a los mentawai…» no repite la de ningún Pueblos anterior (wodaabe, tao, hezhen, iban, aché «En el bosque de Paraguay…», kalash, mlabri, sentineleses, ifugao, cormoranes, dimi «En una sola ceremonia…»): ninguna empieza con un año."
+  },
+  "N2": {
+    "estado": "✅",
+    "como": "Vídeo en movimiento desde el fotograma 0 (danza sikerei kvGaTOP5coQ) con «En 1954 dieron tres meses a los mentawai» dentro de los 5 primeros segundos. El segundo del clip se elige y comprueba en el montaje (revisor de imagen)."
+  },
+  "N9": {
+    "estado": "✅",
+    "como": "Gancho (1-2) → promesa (3) → mapa → contexto/respuesta (4) → dato clave (prohibición 5, Kapik 6, cifra 7) → cierre con dato (8) → pregunta (9) → silencio → tarjeta."
+  },
+  "N15": {
+    "estado": "✅",
+    "como": "Justo después del gancho, «Un animal inclinó la balanza.»: promesa concreta y verdadera («en parte»), que se paga en la frase 4 con los cerdos."
+  },
+  "N16": {
+    "estado": "✅",
+    "como": "Abierto en el s. 1 (¿abandonaron su fe?); la frase 4 da una respuesta parcial (la mayoría, cristianismo) y deja abierta la grande, que se cierra en las frases 7-8 («unos dos mil seguían la fe antigua», «siguen curando»). Verdad, con fuente, sin alarmismo; la frase 7 repite «fe» y cierra el bucle de la frase 1."
+  },
+  "N27": {
+    "estado": "✅",
+    "como": "No es avance de un largo; cierra con la pregunta P19 «¿Tú te habrías tatuado igual?»."
+  },
+  "M1": {
+    "estado": "✅",
+    "como": "Gancho → promesa → mapa (2,5 s) → desarrollo → pico humano (Kapik, pico · humano) → cifra (datoFuerte) → cierre lento y cálido (emocion: calida) → pregunta → silencio 0,75 s → tarjeta."
+  },
+  "M20": {
+    "estado": "✅",
+    "como": "No aplica: short (≤ 60 s)."
+  },
+  "M32": {
+    "estado": "✅",
+    "como": "Preparado: el s. 0 pide el plano más cerrado de un sikerei girando; si se ralentiza, solo al final del giro. Se comprueba en el montaje (el clip aún no se ha visto)."
+  },
+  "M33": {
+    "estado": "✅",
+    "como": "Preparado: rótulos en los saltos de tiempo («MENTAWAI · FOTO DE 1938», las referencias N32, «SUR DE SIBERUT · ESTUDIO DE 2020»); corte duro dentro de cada escena y fundido al pasar del archivo de 1938 al color. Se comprueba en el montaje."
+  },
+  "M39": {
+    "estado": "✅",
+    "como": "No aplica: short sin vueltas narrativas a un lugar o persona (la danza vuelve como plano de la pregunta final)."
+  },
+  "M46": {
+    "estado": "✅",
+    "como": "Ningún rótulo de énfasis repite la voz: «1954 · EL AÑO DEL MUNDIAL DE SUIZA» y «FINALES DE LOS 60 · LOS AÑOS DE LA LLEGADA A LA LUNA» añaden referencia; «SU FE ANTIGUA: ARAT SABULUNGAN» añade el nombre de lo que tenían que dejar; «≈ 2.000 DE UNOS 60.000 · 1 DE CADA 30» añade la proporción; «MENTAWAI · FOTO DE 1938» y «SUR DE SIBERUT · ESTUDIO DE 2020» fechan la imagen y el dato. «1 SEMANA SIN PAGA» es cifra animada (M9), no rótulo de énfasis."
+  },
+  "N1": {
+    "estado": "✅",
+    "como": "Frases de 5 a 17 palabras dichas, con pausas naturales (dos puntos, comas) en las largas (1, 4, 5, 7). Leídas seguidas en voz alta: se entienden a la primera."
+  },
+  "N3": {
+    "estado": "✅",
+    "como": "Un dato potente por intervención, colgado de la historia: tres meses, los cerdos, la prohibición, una semana sin paga, dos mil (datoFuerte con silencio antes)."
+  },
+  "N11": {
+    "estado": "✅",
+    "como": "Short: dos años en la voz (1954, el del gancho, y 2016, el de la cifra); «finales de los 60» y 1938 solo en rótulo."
+  },
+  "N17": {
+    "estado": "✅",
+    "como": "El dato adivinable (qué animal) va como intriga antes de darlo (frase 3 → frase 4); no se hace pregunta directa para no chocar con la P19 final."
+  },
+  "N18": {
+    "estado": "✅",
+    "como": "Sin prueba social en la voz ni en los textos."
+  },
+  "N19": {
+    "estado": "✅",
+    "como": "Listas cortas sin datos flojos que ordenar: «tatuarse y limarse los dientes» (el hilo, el tatuaje, primero), «cristianismo o islam», «con plantas y cantos»."
+  },
+  "N20": {
+    "estado": "✅",
+    "como": "Única cifra grande de la voz, «unos dos mil», con su comparación en pantalla en el mismo plano: «DE UNOS 60.000 · 1 DE CADA 30» (las dos cifras del NYT 2016; 60.000/2.000 = 30, comprobado). Tres meses y una semana se entienden solas."
+  },
+  "N21": {
+    "estado": "✅",
+    "como": "Sin tramo práctico en la voz; la pregunta final y lo práctico de la descripción van en segunda persona («confírmalo», «deja días de margen», «paga a la uma»)."
+  },
+  "N23": {
+    "estado": "✅",
+    "como": "Comienzos de las 11 oraciones del borrador 2: «En 1954», «La policía», «Un animal», «La mayoría», «En parte», «Un comandante», «La señora Kapik», «La castigaron», «Según el antropólogo», «Sus chamanes», «¿Tú». Ninguna por «Y», «Pero», «Entonces» ni «Además»; el «según» de la frase 5 ya va al final."
+  },
+  "N24": {
+    "estado": "✅",
+    "como": "«Se tatuó igual» → «la castigaron»: causa antes. En la frase 4 el efecto va antes que la causa porque el porqué es la intriga de la frase 3 (excepción permitida)."
+  },
+  "N26": {
+    "estado": "✅",
+    "como": "No aplica: Kapik (castigo) y los dos mil (fieles) son datos distintos."
+  },
+  "N28": {
+    "estado": "✅",
+    "como": "Datos de la historia (frases 1-5) → momento humano (Kapik, sin música) → dato de hoy y cierre cálido (7-8). No se alternan frase a frase."
+  },
+  "N29": {
+    "estado": "✅",
+    "como": "No aplica: sin testimonios con voz propia (Kapik se cuenta, no se cita)."
+  },
+  "N30": {
+    "estado": "✅",
+    "como": "El contexto va antes de la cifra: «Según el antropólogo… en 2016 unos dos mil…», «La castigaron: una semana de trabajo sin paga»."
+  },
+  "N31": {
+    "estado": "✅",
+    "como": "Tras la prohibición y el castigo, cómo están después: dos mil fieles en 2016 y sikerei que siguen curando, fechado en pantalla («ESTUDIO DE 2020»)."
+  },
+  "N32": {
+    "estado": "✅",
+    "como": "1954 → «EL AÑO DEL MUNDIAL DE SUIZA» (expediente dato 8); finales de los 60 → «LOS AÑOS DE LA LLEGADA A LA LUNA» (1969); 2016 → «AÑO DE LOS JUEGOS DE RÍO». 1938 y 2020 fechan una foto y un estudio, no son fechas del relato."
+  },
+  "S6": {
+    "estado": "✅",
+    "como": "Columna Sonido: canto y tambor reales en el gancho; música baja bajo ultimátum y prohibición (sin tensión); Kapik sin música (humano); silencio antes de la cifra (datoFuerte, S9); cierre con canto real del clip de curación; cambioTono en la prohibición (S8). Tramo y tempo de oído en el montaje (S5)."
+  },
+  "Y2": {
+    "estado": "✅",
+    "como": "Guion («Qué busca la gente») y expediente §3: autocompletado de Google y YouTube en español e inglés (5 dic 2026); palabra clave «mentawai» / «tribu mentawai». Pasar el estudio a estudio-titulo.md (Y12) sigue en Pendiente; lo mira el script."
+  },
+  "Y11": {
+    "estado": "❌",
+    "motivo": "Título y carátula sin elegir: el guion propone 1, 1b, 2 y 3 (recomendada la 1) y Paco elige. Paso de Paco, no del guionista. La 1 ya es verdad literal; si elige la 1b, sabe que es lectura nuestra (el guion lo avisa)."
+  },
+  "Y15": {
+    "estado": "✅",
+    "como": "Preparado: las carátulas propuestas llevan palabra fuerte en naranja y caja de frase sobre foto real de persona del lugar; el guion avisa de comprobar a 160 px que «PROHIBIDO» no se lea como algo que le pasa hoy a la mujer de la foto 1 (alternativa «EN 1954: …»). Sello, Barlow Condensed, bandera y país se comprueban en la carátula (revisor de imagen, Y18)."
+  },
+  "Y19": {
+    "estado": "✅",
+    "como": "Regla de PROBAR: solo la propuesta 3 («los últimos CHAMANES tatuados») va como pérdida; nunca todas."
+  },
+  "Y20": {
+    "estado": "✅",
+    "como": "El título 1 («3 MESES para abandonar su FE») es la frase 1, dicha en los primeros 7 s; título y voz cambiaron juntos."
+  },
+  "Y21": {
+    "estado": "✅",
+    "como": "Sin vídeos anteriores de este destino en publicaciones-registro.md (lo miró la primera revisión). En guion y textos v2 se escribe igual en todas partes: «Mentawai/mentawai», «Siberut», «Muara Siberut», «sikerei», «Indonesia»; «mentawei» solo como etiqueta de búsqueda."
+  },
+  "P1": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: YouTube sin marca de contenido alterado (material real); TikTok con etiqueta de IA siempre. «IA/AI» solo en la línea interna de AJUSTES, no en título, descripción, etiquetas, comentario, paquete EN ni TikTok."
+  },
+  "P8": {
+    "estado": "✅",
+    "como": "Vídeo nuevo: no toca nada publicado."
+  },
+  "P16": {
+    "estado": "✅",
+    "como": "Primera línea de la descripción = promesa del gancho con la palabra clave: «En 1954 dieron tres meses a los mentawai de Siberut, en Indonesia, para dejar su fe: cristianismo o islam.»; la segunda añade la prohibición (lo de la carátula). Igual en EN y TikTok."
+  },
+  "P17": {
+    "estado": "✅",
+    "como": "Del más específico al más genérico en los tres sitios: YouTube y EN «#Siberut #Mentawai #Indonesia»; TikTok «#Siberut #Mentawai #Indonesia #Cultura»."
+  },
+  "P19": {
+    "estado": "✅",
+    "como": "La voz acaba (antes del silencio y la tarjeta) con «¿Tú te habrías tatuado igual?»; franja de los 20 s «GUÁRDALO Y COMPÁRTELO»; comentario fijado en textos-youtube.txt con la misma pregunta y «📌 Guárdalo para tu viaje y compártelo con quien iría contigo» (manda textos-youtube.txt sobre la versión corta del guion)."
+  },
+  "G4": {
+    "estado": "✅",
+    "como": "No aplica: G4 es de biografías y series de viajeros; el gancho de este short lo cubren N2, N33 y G1."
+  },
+  "_palabras": {
+    "escritas": "106 palabras (616 caracteres) en el «Texto que va al montaje» v2, contando «1954» y «2016» como una palabra (contado con node).",
+    "habladas": "112 (1954 = 6 palabras, 2016 = 3). Por frase: 16 · 11 · 5 · 19 · 15 · 14 · 17 · 10 · 5. «mentawai» es la palabra 10 de la frase 1: suena hacia el s. 4,2 a 2,4 palabras/s (dentro de G2, 3-5 s, pero no en el «s. 1-3» que dice la cabecera).",
+    "duracion_estimada": "112 / 2,4 ≈ 46,7 s de voz + pausas entre frases (≈ 2,5-3 s) + silencio del datoFuerte (≈ 0,6 s) ≈ 50 s; + mapa 2,5 s + silencio final 0,75 s + tarjeta 4 s ≈ 57-58 s (rango 55-59 s). Cabe, justo; coincide con la estimación corregida del guion. Recorte de reserva del guion (frase 4 → «La mayoría eligió el cristianismo: el islam prohíbe criar cerdos, el centro de su vida.») ahorra 4 palabras (≈ 1,7 s) y pierde «en parte»: si se usa, la frase 3 «inclinó la balanza» sigue cubriendo el matiz.",
+    "tiempos_reales_20s": "A 2,4 palabras/s y 0,3 s de pausa: frase 1 0-6,7 · frase 2 7-11,6 · frase 3 11,9-14 · mapa 14,3-16,8 · frase 4 16,8-24,7. La franja de los 20 s cae dentro de la frase 4 (no molesta)."
+  },
+  "_arreglos": [
+    "2 (G1 · G2, solo del documento) En la tabla «Los 20 primeros segundos» y en el guion completo, poner los tiempos reales a la velocidad que el propio guion declara: frase 1 0-7 s, frase 2 7-11,5, frase 3 11,5-14, mapa 14-16,5, frase 4 16,5-24,5 (y correr las filas 6-10 unos 4-5 s: prohibición ≈ 25-31, Kapik ≈ 31-37, Tulius ≈ 37-44, sikerei ≈ 44-48, pregunta ≈ 48-50). En la cabecera, cambiar «(G2: suena en el s. 1-3)» por «(G2: suena hacia el s. 4)». Si en el borrador el motor marca G2 (pasa de 5 s), alternativa de la frase 1 sin cambiar el dato: «1954: a los mentawai les dieron tres meses para abandonar su fe.» («mentawai» en la palabra 9, ≈ s. 3,7).",
+    "3 (N7, columna Imagen) La voz dice «los cerdos» en la frase 4 y la imagen es la foto de la uma; la fila 3 («Un animal inclinó la balanza») pide justo el plano con cerdos, que destaparía la intriga 2 s antes. Cambiar: fila 3 → plano del ritual o de la uma SIN cerdos; fila 5 / tabla de 20 s (13,5-20) → «plano con cerdos del clip ritual x-q9gwaBQJc (segundo a buscar); si no hay, la uma (Alex Lapuerta, 2004)».",
+    "4 (N7 · F4, columna Imagen, fila 7) *Tato mentawai.jpg* es un hombre con mascarilla en 2021: bajo «La señora Kapik se tatuó igual» y el rótulo «FINALES DE LOS 60» contradice la voz (otra persona, otra época, a la vista). Escribir en la fila 7: «*Tato mentawai.jpg* solo en detalle de la aguja, el palo y la piel (recorte sin cara ni mascarilla) → *Sikerei Dukun Mentawai* (piernas tatuadas)».",
+    "5 (F10, para el montaje) Fila 9: el rótulo «SUR DE SIBERUT · ESTUDIO DE 2020» va sobre un clip de Sulaiman Siritoitet cuyo lugar no se ha comprobado; se leerá como el lugar del clip. Si al verlo no es del sur de Siberut, cambiarlo por «ESTUDIO DE HARVARD · 2020» (Singh y Henrich, tabla de fuentes)."
+  ]
+}

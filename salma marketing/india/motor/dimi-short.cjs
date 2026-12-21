@@ -25,7 +25,7 @@ const blocks = [
     en: ['This is the Dimi.'],
     sub: [['Así es el Dimi.']],
     shots: [{ a: F('fotos/O2-hombres-pieles.png'), sc: 'PM', rotulo: 'EL DIMI · 111 PIELES', pan: [0.5, 0.62, 0.5, 0.5], z: 0.75 }] }),
-  { id: 'mapa', video: B + '/mapa-dimi.mp4', fixed: 3.2, amb: VIENTO(-34) },
+  { id: 'mapa', video: B + '/mapa-dimi.mp4', fixed: 2.2, amb: VIENTO(-34) } /* 5 dic: −1 s para la pregunta P19 */,
   S({ id: 'situar', emocion: 'fria', amb: VIENTO(-32, 8),
     text: 'Viven donde el Omo entra en el lago Turkana, entre Etiopía y Kenia.',
     en: ['They live where the Omo River flows into Lake Turkana, between Ethiopia and Kenya.'],
@@ -36,11 +36,11 @@ const blocks = [
     en: ['The father does it before his first daughter turns ten: weeks of ceremony, dressed in skins.'],
     sub: [['El padre lo hace'], ['antes de que su primera hija', 'cumpla diez años:'], ['semanas de ceremonia,', 'vestido con pieles.']],
     shots: [{ a: F('fotos/O1-aerea-dimi-2018-c.png'), sc: 'GP', asombro: true, pan: [0.5, 0.62, 0.5, 0.5], z: 0.12 }, { a: F('fotos/O2-hombres-pieles.png'), sc: 'PD', from: 'vestido', pan: [0.5, 0.6, 0.5, 0.6], z: 0.55 }] }), // M24: el Dimi desde el aire, sostenido, sin rótulo
-  S({ id: 'pieles', emocion: 'fria', pico: true, datoFuerte: true, pause: 0.3, amb: VIENTO(-34, 16),
+  S({ id: 'pieles', emocion: 'fria', pico: true, datoFuerte: true, pause: 0.15, amb: VIENTO(-34, 16),
     text: 'En una, contaron ciento once pieles de leopardo y guepardo. La mayoría se alquilan o se heredan. Alquilarlas cuesta hasta doce veces más que en los noventa. Un daasanach lo dijo a la revista Oryx: tener una piel es como tener una cuenta en el banco.',
     en: ['In one, they counted 111 leopard and cheetah skins.', 'Most are rented or inherited.', 'Renting one costs up to twelve times more than in the nineties.', 'A Daasanach man told the journal Oryx: having a skin is like having a bank account.'],
     sub: [['En una, contaron', 'ciento once pieles'], ['de leopardo y guepardo.'], ['La mayoría se alquilan', 'o se heredan.'], ['Alquilarlas cuesta', 'hasta doce veces más'], ['que en los noventa.'], ['Un daasanach lo dijo', 'a la revista Oryx:'], ['tener una piel'], ['es como tener una cuenta', 'en el banco.']],
-    cifra: [{ word: 'ciento', text: '60 + 51', sub: 'LEOPARDOS + GUEPARDOS · 2021', dur: 1.3, size: 190 }, { word: 'doce', text: '400 → 5.000', sub: 'CHELINES (≈ 47 $)', dur: 1.8, size: 150 }],
+    cifra: [{ word: 'ciento', text: '60 + 51', sub: 'LEOPARDOS + GUEPARDOS · 2021', dur: 1.15, size: 190 }, { word: 'doce', text: '400 → 5.000', sub: 'CHELINES (≈ 47 $)', dur: 1.65, size: 150 }],
     shots: [{ a: F('fotos/oryx-fig3.png'), sc: 'GP', pan: [0.28, 0.5, 0.29, 0.5], z: 0.85 }, { a: F('fotos/oryx-fig3.png'), sc: 'PD', from: 'pieles', pan: [0.0, 0.55, 0.0, 0.5], z: 0.8 }, { a: F('clips/leopardo-mara.mp4'), sc: 'GP', from: 'guepardo', rotulo: 'MAASAI MARA · KENIA · 2025' }, { a: F('clips/poblado-cita.mp4'), sc: 'GP', from: 'Un', rotulo: 'POBLADO DAASANACH · 2025' }] }), // N7: la cita, sin cara
   S({ id: 'ley', emocion: 'fria', advertencia: true, cambioTono: true, amb: VIENTO(-34, 20),
     text: 'En Kenia, matar un guepardo puede costar cadena perpetua; nunca han juzgado a un daasanach.',
@@ -52,6 +52,11 @@ const blocks = [
     en: ['Now, some young people propose switching to synthetic skins.'],
     sub: [['Ahora, algunos jóvenes'], ['proponen pasar', 'a pieles sintéticas.']],
     shots: [{ a: F('clips/poblado-jovenes.mp4'), sc: 'GP', rotulo: 'POBLADO DAASANACH · 2025' }, { a: F('fotos/O2-hombres-pieles.png'), sc: 'GP', from: 'pasar' }] }),
+  S({ id: 'pregunta', emocion: 'calida', pause: 0.15, amb: VIENTO(-30, 26), // P19: Paco, 5 dic: «si a la pregunta»
+    text: '¿Tú qué elegirías: pieles de verdad o sintéticas?',
+    en: ['What would you choose: real skins or synthetic ones?'],
+    sub: [['¿Tú qué elegirías:'], ['pieles de verdad', 'o sintéticas?']],
+    shots: [{ a: 'W47', sc: 'PP' }, { a: 'W28', sc: 'PP', from: 'verdad' }] }), // N14-9: ninguna foto más de 3,5 s
   { id: 'silencio', video: B + '/clips/w28-cierre.mp4', fixed: 0.75, amb: VIENTO(-30, 28) }, // M43
 ];
 fs.writeFileSync(B + '/guion-short.txt', blocks.filter(b => b.who).map(b => b.text).join('\n') + '\n');
@@ -60,12 +65,13 @@ if (process.env.SOLO_TEXTO) process.exit(0);
 build({
   titulo: 'LOS DAASANACH · PUEBLOS BORRADOS DEL MAPA', id: 'pueblos-dimi-short-v1' + (TT ? '-tiktok' : ''),
   nombre: ['daasanach'],
+  fecha: '2027-01-07', fechaTikTok: '2027-01-07', // Paco, 5 dic: «si, esas fechas» (jue 7 ene 10:00)
   out: B + '/salida-short', fotosSerie: B + '/fotos', ultima: B + (TT ? '/ULTIMA-short-tiktok' : '/ULTIMA-short'), ultimaNombre: 'daasanach-dimi-de-nina-a-mujer-de-padre-a-anciano',
   look: 'portra', counter: 'PUEBLOS BORRADOS', portada: { png: B + '/caratula/dimi-A.png' } /* Paco, 24 nov: «w44» */,
   voices: { salma: SALMA_EXPRESIVA }, sintonia: { src: 'SFX_sintonia-pueblos', db: -8 },
   musica: { src: MUSICA, ratio: 3, trozos: [MUS('situar', 'situar', 2), MUS('cierre', 'cierre', 30)] }, // N14-4: sin música en lo humano (dimi); nada en lo más duro
   cardSecs: 4.0, cardP1: 2.2, kb: 1.0, humanoExtra: 0, gap: { same: 0.2, change: 0.4 }, voiceDb: { salma: -25 }, duckRatio: 5,
-  seguir: { activo: true, texto: 'Si te está gustando, sígueme', seg: 20 },
+  seguir: { activo: true, texto: 'Guárdalo y compártelo', seg: 11.8 } /* M24: Paco, 5 dic: «la franja A» (a los 13 s, sobre el satélite; el plano de asombro queda limpio) */,
   card: TT ? { l1: 'MÁS PUEBLOS BORRADOS', l2: 'SÍGUEME PARA MÁS', l3: '', l4: '', l5: '' } : { l1: 'MÁS PUEBLOS BORRADOS', l2: 'SUSCRÍBETE AL CANAL', l3: '▼  Mira el vídeo relacionado', l4: '', l5: '' }, // M14
   descartes: { M16: 'M16 (18 nov): shorts sin clip de la app', M10: 'subtítulos EN aparte (Y10)' },
   blocks,

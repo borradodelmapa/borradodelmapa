@@ -1,0 +1,231 @@
+{
+  "_fase": "Revisión de GUION (v2, 5 dic 2026), antes de la voz y del montaje. No hay .srt ni vídeo: la «voz» es la lista «Texto que va al montaje» del guion de dirección (borrador 2, 9 frases). Leídos enteros: docs/video-fichas/revisor-guion.md, fichas ①, ② y ④, el guion v2, el expediente (con Descartados y Riesgos), textos-youtube.txt y la primera revisión con sus _arreglos; fila N7 de docs/video-checklist.md; grep en docs/publicaciones-registro.md. Mismas 54 claves que la primera revisión.",
+  "_revisor": "Segunda pasada, revisor nuevo (ojos frescos, no escribió el guion ni la primera revisión), 5 dic 2026. Comprobado arreglo a arreglo: 1 (duración) hecho; 2 («Hubo un momento…») hecho en voz, tablas, fuentes e hilo; 3 («son» en vez de «quedan») hecho en la voz pero NO en la descripción; 4 (N24, causa antes) hecho; 5 (rótulos M46) hecho, con dos problemas nuevos de imagen/rótulo (escenas 6 y 7); 6 (frase 5 más corta) hecho; 7 (P16) hecho en descripción ES y EN, NO en TikTok; 8 (Y2) pendiente; 9 (título 3 con fecha) solo anotado en «Cambios», la tabla y los textos siguen sin fecha; 10 («hezhen» en Cómo ir y escenas) hecho, el comentario fijado del guion sigue con «Te leo 👇»; 11 (pronunciación) anotado en el guion. Error nuevo: los tiempos de las tablas no cuadran con la duración estimada. | Tercera pasada (revisor nuevo, solo verificación, 5 dic 2026): hechos el 1 (N14, «viven» en la descripción), el 5 (título 3 con «en 2011» en guion y textos, ES y EN; «Te leo en comentarios 👇» en el guion) y el 6 (P16, TikTok) → N14 y P16 ✅. M46 sigue ❌: escena 6 a medias, escena 7 con el origen de la foto solo «en los créditos», y el acta sin actualizar. Arreglo 4 (tiempos) a medias. Y2 sin consultar Google. G1, Y11, L2 y Y2 siguen ❌.",
+  "L1": {
+    "estado": "✅",
+    "como": "Serie Pueblos; el título empieza por el pueblo («Hezhen: …»). La voz cuenta cómo se hace la ropa y por qué el canto guarda la lengua, sin «mira qué raros»; sin IA en imagen (cabecera del guion); rituales chamánicos y Pentikäinen fuera (apartado Respeto). La primera línea de la descripción ya dice «hacen su ropa tradicional con piel de pescado» (arreglo 7 de la primera revisión hecho): no da a entender ropa diaria. Cómo visitar con respeto, en la descripción («CÓMO IR» y «Con respeto»)."
+  },
+  "L2": {
+    "estado": "❌",
+    "motivo": "No hay paquete del país China (guías, página, blog, vídeo de apertura) programado a la vez; los hezhen salen sueltos (docs/estrategia/plan.md, punto 3). No depende del guion: lo deciden Estrategia y Paco (ok-paco.json o acta)."
+  },
+  "L3": {
+    "estado": "✅",
+    "como": "Historia de un pueblo dentro de la serie: tarjeta «MÁS PUEBLOS BORRADOS» (escena 11), lista «Pueblos borrados del mapa» y borradodelmapa.com/pueblos en la descripción."
+  },
+  "F2": {
+    "estado": "✅",
+    "como": "Leídas las 9 frases del v2: ninguna primera persona ni nada vivido por Paco (no ha estado); todo sale del expediente."
+  },
+  "F4": {
+    "estado": "✅",
+    "como": "Frase a frase contra el expediente: 1 «unos cincuenta peces» por traje (dato 11 Reuters/VOA + dato 12 SCMP, ✅ «unos cincuenta»); 2 secar y ablandar a mano, un mes (dato 11 + CGTN dato 12); 3 sin escritura (dato 6, CGTN) e imakan (dato 7, UNESCO) + «hubo un momento en que casi nadie sabía hacerlo» (datos 8 y 10, UNESCO + People's Daily, ✅; ya sin el «hace quince años» que no cuadraba en 2027); 4 «son 5.373» (dato 1, ✅) y «uno de cada doscientos sesenta mil» (dato 2: 262.754, redondeo hacia abajo aceptable); 5 imakan de generación en generación (dato 7, ✅); 6 2011, «solo cinco narradores… algunas partes», Lista Urgente (dato 8, ✅ UNESCO + UN News); 7 centros sin número (dato 9: 6 o 7, ❌ número → no se dice, correcto) y jóvenes aprendiendo (dato 26 China Daily + dato 9 People's Daily, Hu Yi nacido en los 90: dos medios, sin cifra); 8 dic 2025 sale de la lista de peligro (dato 9, ✅ UNESCO). Descartados respetados: nada de «en peligro» en presente, ninguna cifra de hablantes, nada de sirenas, ni población rusa 2021, ni número de centros. Rótulos: «50 MUJER · 56 HOMBRE» es de una sola entrevista (dato 11 ⚠, You Wenfeng), va solo en pantalla y la descripción cita Reuters/VOA; «EN LOS 80 ERAN UNOS 20» (dato 8, ✅); «5.373 · CENSO 2020» (dato 1). Carátula «50 PECES · PARA UN SOLO TRAJE»: datos 11-12, ✅."
+  },
+  "N4": {
+    "estado": "✅",
+    "como": "Las 9 frases: Salma no huele, prueba, toca ni camina; sin hallazgos ni errores fingidos."
+  },
+  "N6": {
+    "estado": "✅",
+    "como": "Sin relleno ni moraleja: el cierre es un dato con fuente («En diciembre de 2025, la UNESCO lo sacó de la lista de peligro») y luego la pregunta P19 y la tarjeta."
+  },
+  "N12": {
+    "estado": "✅",
+    "como": "Gancho en la primera frase sin saludo; sin «yo» ni hablar de sí misma ni de Paco; frases cortas (la más larga, frase 6, 17 palabras habladas, partida en dos oraciones). Lo sensorial (manos, piel) va sobre los clips V1/V3 que lo enseñan. Capas: oficio, historia (2011) y hoy (centros, 2025); sin capa vivida (F2). Fuente con nombre dentro del relato: «la UNESCO» dos veces."
+  },
+  "N13": {
+    "estado": "✅",
+    "como": "No aplica en orden: short de Pueblos, no de viaje práctico; lo práctico va en la descripción."
+  },
+  "N33": {
+    "estado": "✅",
+    "como": "Título recomendado «el pueblo que se VISTE de PEZ» y carátula «50 PECES · PARA UN SOLO TRAJE»: los dos se cumplen en la frase 1 («Para un traje, los hezhen necesitan unos cincuenta peces», 0-4 s) con manos trabajando la piel desde el fotograma 0. Nada de «primero X y luego lo que has venido a ver»."
+  },
+  "N14": {
+    "estado": "✅",
+    "como": "textos-youtube.txt línea 24: «En China viven 5.373 hezhen (censo de 2020): uno por cada 263.000 habitantes del país, más o menos.» — ya no «quedan»; EN línea 57 neutra. La voz sigue con «son 5.373» y «en peligro» solo en pasado. tercera pasada 5 dic 2026"
+  },
+  "F1": {
+    "estado": "✅",
+    "como": "Segunda pasada con revisor nuevo (5 dic 2026): leídas enteras revisor-guion.md, fichas ① ② ④, guion v2, expediente, textos-youtube.txt y la primera revisión; filas dudosas en la checklist."
+  },
+  "G1": {
+    "estado": "❌",
+    "motivo": "Los 20 primeros segundos están diseñados aparte (tabla «Los 20 primeros segundos (G1)»), pero Paco aún no los ha aprobado (guion: «Estado: borrador para Paco»). Además, sus tiempos no cuadran con la duración estimada (ver _arreglos 4): al ritmo de 2,4 palabras/s la cifra 5.373 cae en 18-25 s y la franja de los 20 s cae encima de ella. Pendiente de Paco (ok-paco.json, F3); enseñarle la tabla con los tiempos corregidos."
+  },
+  "G3": {
+    "estado": "✅",
+    "como": "Primera frase «Para un traje, los hezhen…» comparada con los otros guiones de Pueblos (iban «Entre los iban de Borneo…», mentawai «En 1954…», tao «Los tao de Taiwán…», wodaabe «Los wodaabe celebran…»): distinta."
+  },
+  "N2": {
+    "estado": "✅",
+    "como": "0 s: vídeo en movimiento (manos de Zhao Tonghua con la piel, V1 CC BY) y la cifra del gancho en la primera frase; «hezhen» es la 5.ª palabra (≈ 2 s, G2). El segundo exacto del clip se busca y comprueba en el montaje."
+  },
+  "N9": {
+    "estado": "✅",
+    "como": "Gancho (piel) → contexto (canto, mapa, 5.373) → desarrollo (imakan) → dato clave (2011, cinco narradores) → hoy (centros) → cierre con dato (2025) → pregunta → silencio → tarjeta."
+  },
+  "N15": {
+    "estado": "✅",
+    "como": "Tras el gancho, frase 3: «Su historia no la escriben: la cantan. Hubo un momento en que casi nadie sabía hacerlo.» Promesa concreta (el canto y qué pasó con él), no un «te lo cuento»."
+  },
+  "N16": {
+    "estado": "✅",
+    "como": "Se abre en la frase 3 («casi nadie sabía hacerlo»: ¿se salvó?) y se cierra en la 8 («la UNESCO lo sacó de la lista de peligro»). Verdad (UNESCO), sin alarmismo, y se cierra."
+  },
+  "N27": {
+    "estado": "✅",
+    "como": "No es avance de un largo; cierra con la pregunta P19."
+  },
+  "M1": {
+    "estado": "✅",
+    "como": "Gancho → promesa → mapa (España → China → Amur, 2,5 s) → cifra (datoFuerte) → imakan (humano) → pico 2011 → hoy → cierre 2025 → pregunta → silencio 0,75 s → tarjeta 4 s."
+  },
+  "M20": {
+    "estado": "✅",
+    "como": "No aplica: short."
+  },
+  "M32": {
+    "estado": "✅",
+    "como": "Único candidato a cámara lenta: el gesto de oficio de las frases 1-2 (V1/V3), al final del gesto. Se decide y comprueba en el montaje."
+  },
+  "M33": {
+    "estado": "✅",
+    "como": "Saltos China/Rusia y de tiempo preparados con rótulo; cortes duros dentro de cada escena y fundidos en los saltos de lugar: se comprueba en el montaje."
+  },
+  "M39": {
+    "estado": "✅",
+    "como": "No aplica: short sin vueltas a algo de hace minutos (V1 vuelve en el cierre con la misma artesana)."
+  },
+  "M46": {
+    "estado": "❌",
+    "motivo": "Tercera pasada 5 dic 2026: a medias. Bien: escena 6 ya no lleva «IMAKAN» sobre V10 (rótulo «LENGUA NANÁI · RUSIA · 2022», verdad); escena 7 con dos rótulos («EN LOS 80 ERAN UNOS 20», «2011 · EL AÑO DEL 15-M») y F16 cerrada en una sola cara. Falta: (a) escena 6: toda la frase, incluida «Lo que cantan se llama imakan», va sobre V10 (una persona rusa HABLANDO): se ve hablar mientras la voz dice «lo que cantan»; el arreglo pedía «Lo que cantan se llama imakan» sobre un plano chino (V2 Bacha o F1) con rótulo «IMAKAN» y V10 solo en «historias que pasan de abuelos a nietos»; (b) escena 7: «el origen de la foto (RUSIA · 2013) va en los créditos» — si es en los créditos finales, en pantalla nada dice que esa cara es de Rusia y en 2013, y con «solo cinco narradores» se lee como uno de los cinco hezhen (N7/F10): tiene que ir en pantalla, pequeño, en una esquina; (c) «Pendiente / acta» sigue con lo viejo («su rótulo «RUSIA · NANÁI»… ambas rotuladas como lado ruso»). Ver _arreglos."
+  },
+  "N1": {
+    "estado": "✅",
+    "como": "Frases cortas para el oído (8 a 17 palabras habladas); las frases 3 y 6 van partidas en dos oraciones. Leídas seguidas: se entienden a la primera."
+  },
+  "N3": {
+    "estado": "✅",
+    "como": "Un dato potente por intervención: 50 peces, 5.373 (datoFuerte), cinco narradores (datoFuerte), diciembre de 2025 (datoFuerte); cada uno cuelga del oficio o del canto."
+  },
+  "N11": {
+    "estado": "✅",
+    "como": "Dos fechas en la voz (2011 y diciembre de 2025), las dos cierran etapa; el censo de 2020 y «los 80» solo en pantalla. Ya no está el «hace unos quince años»."
+  },
+  "N17": {
+    "estado": "✅",
+    "como": "El único dato adivinable (50 peces) tiene que cumplir título y carátula en la frase 1 (Y20, G2); la pregunta del vídeo es la P19 final. No se fuerza otra."
+  },
+  "N18": {
+    "estado": "✅",
+    "como": "Sin prueba social en la voz ni en los textos."
+  },
+  "N19": {
+    "estado": "✅",
+    "como": "Sin listas en la voz (la de «verso y prosa» se quitó); «secan… y la ablandan» va en el orden real."
+  },
+  "N20": {
+    "estado": "✅",
+    "como": "La única cifra grande, 5.373, lleva comparación en la misma frase: «uno de cada doscientos sesenta mil chinos» (expediente dato 2: 1.411.778.724 ÷ 5.373 = 262.754, 7.º censo, ONE de China). «Cincuenta peces», «cinco» y «unos 20» no son cifras grandes."
+  },
+  "N21": {
+    "estado": "✅",
+    "como": "Sin tramo práctico en la voz; la pregunta final en segunda persona («¿Tú te pondrías…?»)."
+  },
+  "N23": {
+    "estado": "✅",
+    "como": "Comienzos de frase del v2: «Para», «Secan», «Su» / «Hubo», «En», «Lo», «En» / «La», «Abrieron», «En», «¿Tú»: ninguno es «Y», «Pero», «Entonces» ni «Además». La «y» de «y hay jóvenes» va dentro de la frase."
+  },
+  "N24": {
+    "estado": "✅",
+    "como": "Frase 6 ya va causa → efecto: «En 2011, solo cinco narradores podían cantar algunas partes. La UNESCO lo declaró en peligro.» Frase 3 (no escriben → cantan) y 7 → 8 (centros y jóvenes → sale de la lista) también en orden."
+  },
+  "N26": {
+    "estado": "✅",
+    "como": "El caso concreto de los peces se ve en imagen (manos de Zhao Tonghua) antes de cualquier cifra general; los herederos con nombre (Hu Yi, Wu Baochen) son de una sola fuente oficial china y van en la descripción con «según el Diario del Pueblo»."
+  },
+  "N28": {
+    "estado": "✅",
+    "como": "Dato duro (5.373) en un tramo; lo humano (imakan, voz real, marca humano) en el siguiente; pico y salida después. No se alternan frase a frase."
+  },
+  "N29": {
+    "estado": "✅",
+    "como": "Sin testimonios en la voz: no aplica."
+  },
+  "N30": {
+    "estado": "✅",
+    "como": "«En China son 5.373» y «En 2011, solo cinco narradores…» llevan el contexto antes de la cifra; en la frase 1 la cifra cierra la frase a propósito (microgancho)."
+  },
+  "N31": {
+    "estado": "✅",
+    "como": "Tras el peligro (frase 6) se dice cómo está hoy: frase 7 (centros, jóvenes) y frase 8 (fuera de la lista en dic 2025). Nunca «en peligro» en presente, ni en voz ni en textos."
+  },
+  "N32": {
+    "estado": "✅",
+    "como": "2011 con «2011 · EL AÑO DEL 15-M» (escena 7); diciembre de 2025 con «11 DIC 2025 · HACE UN AÑO» (sale el 19 ene 2027: cuadra). «En los 80» ya es una referencia conocida; el censo de 2020 va solo en pantalla."
+  },
+  "S6": {
+    "estado": "✅",
+    "como": "Tempo por tramos en el guion: ambiente real del taller en el gancho, música baja en la promesa, voz real del clip y marca humano en el imakan, sin música en el pico, música sube en «Hoy» (cambioTono), agua y hielo reales al final. Lo elige Paco de oído y se comprueba en el montaje (ojo S1: el pico va sobre foto sin música; que no quede solo la voz)."
+  },
+  "Y2": {
+    "estado": "❌",
+    "motivo": "Pendiente, 0 €, antes de aprobar el título: falta el autocompletado de YouTube y de Google (es/en) — solo se miró la página de resultados de YouTube (expediente §3). Y12 (estudio-titulo.md) también falta. Ver _arreglos 7."
+  },
+  "Y11": {
+    "estado": "❌",
+    "motivo": "Título y carátula propuestos antes del guion (tres opciones, la 1 recomendada), pero Paco aún no ha elegido ni aprobado (ok-paco.json). El guion está escrito para cumplir la opción 1."
+  },
+  "Y15": {
+    "estado": "✅",
+    "como": "Preparada en el guion: fotograma de V1 (Zhao Tonghua con la piel, CC BY) + «50 PECES» en naranja + caja «PARA UN SOLO TRAJE», a comprobar a 160 px; recortar logo y rótulos de CNS sin quitar la atribución. Se comprueba al hacerla (misma imagen para blog y Web Story)."
+  },
+  "Y19": {
+    "estado": "✅",
+    "como": "Solo una de las tres propuestas va como «lo que se pierde» (la 3). Falta ponerle la fecha en la tabla y en los textos para que no parezca de hoy: _arreglos 5."
+  },
+  "Y20": {
+    "estado": "✅",
+    "como": "El título 1 («se VISTE de PEZ») se cumple en la frase 1 y en la imagen desde el fotograma 0; el 2 también. El 3 no hasta el s. ~27: el guion ya dice que si se elige, el canto pasa al gancho."
+  },
+  "Y21": {
+    "estado": "✅",
+    "como": "grep en docs/publicaciones-registro.md: nada publicado de hezhen, nanái, Amur ni Heilongjiang; forma fijada. «hezhen» en voz, rótulos, título, descripción, EN y TikTok, y ya también en «Cómo ir» y escenas 5 y 8 («aldea hezhen», «parque hezhen»); «nanái/nanáis» una vez para Rusia; Jiejinkou, Bacha, Sipai (Raohe), Tongjiang, río Amur iguales en guion y textos."
+  },
+  "P1": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: YouTube sin marca de contenido alterado (vídeo y fotos reales; la voz no cuenta); TikTok con etiqueta, siempre. «IA» solo en la línea interna de AJUSTES; no en título, descripción, etiquetas, comentario, EN ni TikTok."
+  },
+  "P8": {
+    "estado": "✅",
+    "como": "Vídeo nuevo: no se toca nada publicado."
+  },
+  "P16": {
+    "estado": "✅",
+    "como": "textos-youtube.txt línea 66 (TikTok): «Para un traje de piel de pescado, los hezhen necesitan unos cincuenta peces.» — la palabra clave va en la frase, no solo en el hashtag. tercera pasada 5 dic 2026"
+  },
+  "P17": {
+    "estado": "✅",
+    "como": "Del más específico al más genérico: YouTube «#Hezhen #PielDePescado #China», EN «#Hezhen #FishSkin #China», TikTok «#Hezhen #PielDePescado #China #Cultura»."
+  },
+  "P19": {
+    "estado": "✅",
+    "como": "Última frase antes de la tarjeta: «¿Tú te pondrías un traje de piel de pescado?»; franja «GUÁRDALO Y COMPÁRTELO» a los 20 s, sin emoji; comentario fijado en textos con la pregunta arriba y «📌 Guárdalo para tu viaje…» antes de los créditos. Manda textos («Te leo en comentarios 👇»); el guion sigue con «Te leo 👇» (_arreglos 5)."
+  },
+  "G4": {
+    "estado": "✅",
+    "como": "No aplica: serie Pueblos, no biografía ni serie de viajeros."
+  },
+  "_palabras": {
+    "recuento": "114 palabras HABLADAS en el v2 (números como se leen: «cinco mil trescientos setenta y tres», «dos mil once», «dos mil veinticinco»). Por frase: 9 · 11 · 16 · 16 · 13 · 17 · 8 · 15 · 9. El guion dice «unas 113»: cuadra.",
+    "duracion": "114 ÷ 2,4 = 47,5 s de voz + mapa 2,5 + silencio 0,75 + tarjeta 4 = 54,8 s; con los tres silencios de datoFuerte (~0,6 s cada uno) y el tramo humano más lento, ≈ 57 s. Cabe en 60 s; el «54-56 s» del guion se queda algo corto. Recorte previsto si pasa de 58 s: «, y hay jóvenes aprendiéndolo» (−4 palabras, ≈ −1,7 s)."
+  },
+  "_arreglos": [
+    "2. M46 · N7 — escena 6 (imakan), tabla del guion completo: partir la imagen. «Lo que cantan se llama imakan» → plano chino (V2 Bacha o F1 abrigo) con rótulo «IMAKAN»; «historias que pasan de abuelos a nietos» → clip V10 con rótulo «LENGUA NANÁI · RUSIA · 2022».",
+    "3. M46 · N7 — escena 7: cambiar «el origen de la foto («RUSIA · 2013») va en los créditos» por «crédito pequeño en una esquina, en pantalla durante el plano: «CANTO NANÁI · RUSIA · 2013»».",
+    "3b. «Pendiente / acta», segundo punto: cambiar «la frase 6 va con la lengua hablada en nanái y su rótulo «RUSIA · NANÁI», y la 7 con la foto del grupo vocal nanái (F16, 2013), ambas rotuladas como lado ruso» por «la frase 5 (imakan) va con un plano chino rotulado «IMAKAN» y luego la lengua hablada en nanái («LENGUA NANÁI · RUSIA · 2022»); la 6 (2011) con una sola cara de F16 y crédito pequeño «CANTO NANÁI · RUSIA · 2013»» (numeración de la sección Fuentes).",
+    "4. G1 · duración — a medias: la tabla de los 20 s lleva ya la nota de segundos orientativos y el aviso de tercios distintos para la franja y «5.373 · CENSO 2020», pero las columnas siguen con 0-3 · 3-7 · 7-12 · 12-14,5 · 14,5-20 y el guion completo 20-26, 26-32…; poner los del arreglo de la segunda pasada (0-3,8 · 3,8-8,4 · 8,4-15,1 · mapa 15,1-17,6 · cifra 17,6-24,9 · imakan 24,9-30,3 · 2011 30,3-37,7 · centros 37,7-41 · 2025 41-47,9 · pregunta 47,9-51,6 · silencio 0,75 · tarjeta 4 ≈ 56,4 s) o dejar escrito que son orientativos también en el guion completo.",
+    "7. Y2 · Y12 — pendiente, 0 €, antes de aprobar el título: consultar el autocompletado de YouTube y Google (es/en) con «hezhen», «hezhe», «piel de pescado», «ropa de piel de pescado», «nanai», «fish skin clothing»; anotarlo en «Qué busca la gente» del guion y crear salma marketing/pueblos/hezhen/estudio-titulo.md con el estudio del expediente §3."
+  ]
+}

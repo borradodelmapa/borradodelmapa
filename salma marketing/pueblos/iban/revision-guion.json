@@ -1,0 +1,228 @@
+{
+  "_revisor": "Segunda pasada, revisor de guion nuevo (no escribió el guion ni la primera revisión), 5 dic 2026. Leídos enteros: revisor-guion.md, fichas ①, ② y ④, el guion v2 (docs/pueblos-iban-short-guion-direccion.md), expediente.md (con Descartados y Riesgos), textos-youtube.txt y la primera revisión con sus 10 arreglos. Los 10 arreglos están hechos (el 10, a medias: ver _palabras). Un error nuevo, que viene del arreglo 5(d): el rótulo «KUCHING» va sobre un clip que no es de Kuching. | Tercera pasada (revisor nuevo, solo verificación, 5 dic 2026): arreglo 1 (M46: Kuching, Kalum, Bungai jarau) hecho → M46 ✅; arreglos 3 (rótulos de la escena 5 y aviso de Hose), 4 (descripción, Kapit «entre pueblos» + rebrotes) y 5 (cabecera «v2») hechos, sin errores nuevos. Queda el 2 (tiempos de G1) y una comprobación de montaje (3b). G1, Y11 y L2 siguen ❌.",
+  "L1": {
+    "estado": "✅",
+    "como": "Arreglo 4 hecho: en el gancho la bunga terung se dibuja AL LADO del bailarín («nunca sobre su piel», tabla G1 y escena 1), y en la escena 2 va sobre una silueta esquemática (gráfico). Lo mismo en la carátula («al lado del hombro, no sobre la piel») y en «Respeto». Título con el pueblo primero, sin «mira qué raros», no dice que el pueblo desaparezca, sin IA en imagen, y cómo visitar con respeto en la descripción."
+  },
+  "L2": {
+    "estado": "❌",
+    "motivo": "No hay paquete de país de Malasia (guías, página, blog, apertura) programado a la vez. Es un short suelto de Pueblos T2. No depende del guion: lo deciden Estrategia y Paco."
+  },
+  "L3": {
+    "estado": "✅",
+    "como": "Historia de una costumbre de un pueblo dentro de la serie Pueblos del canal de historia y viajes; tarjeta «MÁS PUEBLOS BORRADOS» y descripción que remite a «Pueblos borrados del mapa»."
+  },
+  "F2": {
+    "estado": "✅",
+    "como": "Las 8 frases del «Texto que va al montaje» (v2): sin primera persona ni nada vivido por Paco. Todo sale del expediente."
+  },
+  "F4": {
+    "estado": "✅",
+    "como": "Frase a frase contra el expediente: 1-2 bunga terung, «flor de berenjena», una en cada hombro, marca de hacerse hombre (dato 18 ✅; no dice «el primero», dato 19 ❌ respetado); «tatuada» (dato 18: es un tatuaje); 3 casi se pierde a finales del s. XX (dato 21 ✅); 4 bejalai, saber, riqueza y prestigio (dato 18 ✅); 5 manos = había cobrado una cabeza, una fuente, con «Según la CNN» (dato 20 ⚠, Explore Parts Unknown es de la CNN); 6 «dejó de ser costumbre a principios del siglo XX» (arreglo 2 hecho: cuadra con los datos 12, 14 y 15 y con los rebrotes de 1945 y 1951-52); 7 desde los 2000 vuelve, Ernesto Kalum, Kuching, a golpes de mano (dato 21 ✅). Tabla de fuentes del guion al día (fila 7 cambiada). Paquete EN cambiado igual («stopped being a custom»). Ver la recomendación n.º 4 de _arreglos para una frase de la descripción."
+  },
+  "N4": {
+    "estado": "✅",
+    "como": "Salma no huele, prueba, camina ni toca; no hay hallazgos ni errores fingidos en las 8 frases."
+  },
+  "N6": {
+    "estado": "✅",
+    "como": "Sin relleno ni moraleja: el cierre es un dato con fuente (frase 7: vuelve desde los 2000, Kalum, a golpes de mano), luego la pregunta P19 y la tarjeta."
+  },
+  "N12": {
+    "estado": "✅",
+    "como": "Gancho en la primera frase sin saludo; sin «yo», sin hablar de sí misma ni nombrar a Paco; frases cortas (la 7 ya partida en dos); nada sensorial inventado; historia y hoy (no hay capa vivida porque Paco no fue, F2); la fuente dentro del relato («Según la CNN»); lo práctico, en la descripción."
+  },
+  "N13": {
+    "estado": "✅",
+    "como": "Short de Pueblos, no de viaje práctico: no aplica el formato por preguntas."
+  },
+  "N33": {
+    "estado": "✅",
+    "como": "Arreglo 1 hecho: la frase 1 dice «esta flor tatuada en el hombro decía: ya eres un hombre» (0-6 s): el «TATUAJE que te hacía hombre» del título se cumple en la primera frase. Nada de «primero X, después lo que has venido a ver»."
+  },
+  "N14": {
+    "estado": "✅",
+    "como": "Arreglo 3 hecho: la escena 6 ya no lleva `advertencia` (solo `emocion: fria`), así que no hay zoom de énfasis sobre la caza de cabezas. Buscados «trampa», «peligro», «ruina», «salvaje», «temidos»: no salen. Cabezas una sola vez, como historia y con su final. Contraste casi perdida → vuelve (N14-7). Cierre con pregunta y tarjeta, sin «eso es todo»."
+  },
+  "F1": {
+    "estado": "✅",
+    "como": "Segundo revisor nuevo (5 dic 2026), no escribió el guion ni la primera revisión. Leídos enteros los documentos de _revisor; filas de la checklist consultadas a través de las fichas y de la primera revisión; comprobado que revisar-video.cjs solo exige que exista el JSON con las claves."
+  },
+  "G1": {
+    "estado": "❌",
+    "motivo": "Los 20 primeros segundos están diseñados aparte y acaban con la franja «GUÁRDALO Y COMPÁRTELO» a los 20 s, pero Paco aún no los ha aprobado (guion en «borrador para Paco», sin ok-paco.json). No lo arregla el guionista. Antes de enseñárselos, corregir los segundos de la tabla (_arreglos n.º 2)."
+  },
+  "G3": {
+    "estado": "✅",
+    "como": "Ningún short de Pueblos abre con «Entre los iban de Borneo…». Sigue el aviso de la primera revisión: el bloque iban del largo «Tatuajes por el mundo» (tatuajes-doc.cjs l. 127) empieza con la misma construcción, pero es de otra serie y está a mitad de un largo. Si Paco prefiere variar: «Los iban de Borneo se tatuaban esta flor en el hombro. Decía: ya eres un hombre.»"
+  },
+  "N2": {
+    "estado": "✅",
+    "como": "Vídeo en movimiento desde el fotograma 0 (ngajat de Batang Ai, snCzCDMVDOk) y la flor que se dibuja al lado; «iban» es la 3.ª palabra (≈ 1 s, marca `nombre`). El segundo exacto del clip se busca en el montaje."
+  },
+  "N9": {
+    "estado": "✅",
+    "como": "Gancho (1-2) → contexto y bucle (3) → mapa → viaje (4) → dato clave (5-6) → cierre con dato (7) → pregunta (8) → silencio 0,75 s → tarjeta 4 s."
+  },
+  "N15": {
+    "estado": "✅",
+    "como": "Tras el gancho, el nombre y «Una en cada hombro» (dato concreto) y «A finales del siglo XX casi se pierde», que el vídeo paga en la frase 7."
+  },
+  "N16": {
+    "estado": "✅",
+    "como": "Bucle abierto en la frase 3 («casi se pierde»: ¿se salvó?) y cerrado en la frase 7 con «Desde los años 2000, vuelve.» (arreglo 6 hecho: el cierre se oye claro). Verdad (dato 21, tres fuentes), sin alarmismo. Desde el s. 1 queda abierto además el «¿por qué te hacía hombre?», que responde la frase 4."
+  },
+  "N27": {
+    "estado": "✅",
+    "como": "No es avance de un largo: no aplica. Cierra con la pregunta P19."
+  },
+  "M1": {
+    "estado": "✅",
+    "como": "Gancho → mapa España → Malasia → Borneo (2,5 s) → desarrollo (bejalai, historia) → pico (escena 8, `pico` + `datoFuerte`) → pregunta → silencio → tarjeta. La ficha rápida va en la descripción (short)."
+  },
+  "M20": {
+    "estado": "✅",
+    "como": "No aplica: short (≈ 53-56 s)."
+  },
+  "M32": {
+    "estado": "✅",
+    "como": "El gesto clave es el golpe de mano del tatuador (escena 8, clip Knowmad por buscar); si sale, cámara lenta solo al final del gesto; si no (plan B, el ruai), no hay gesto. Se comprueba en el montaje."
+  },
+  "M33": {
+    "estado": "✅",
+    "como": "Saltos de lugar y tiempo marcados (Batang Ai → casa comunal → mapa → río Rajang → objeto histórico → foto de 1912 → hoy): fundido en cada salto, corte duro dentro de la escena. Se comprueba en el montaje."
+  },
+  "M39": {
+    "estado": "✅",
+    "como": "No aplica: short sin vueltas a un lugar o persona de hace minutos."
+  },
+  "M46": {
+    "estado": "✅",
+    "como": "Guion v2, tabla del guion completo: escena 8 sin «KUCHING» en rótulo (ahora «rótulo con el lugar y año reales del clip, p. ej. «CASA COMUNAL · SARAWAK · 2025»», coherente con expediente §4a: casa comunal iban de Sarawak, 19 abr 2025) + aviso «si sale un tatuador, que no parezca Ernesto Kalum»; «AÑOS 2000 · LOS DEL EURO» se mantiene. Escena 6: «BUNGAI JARAU · AVISO DE ATAQUE ENTRE CASAS» (expediente §4b n.º 24), fuera «HISTORIA · SIGLO XIX». Escena 5: clip con «RÍO RAJANG · SARAWAK · 2016» y la foto de Bethke con su propio rótulo «BATANG AI · 2010». Ningún rótulo repite la voz. En la voz, «En Kuching» se refiere a Kalum (expediente fuente 8), correcto. tercera pasada 5 dic 2026"
+  },
+  "N1": {
+    "estado": "✅",
+    "como": "Frases de 8 a 17 palabras; la 7 ya va partida en dos («Desde los años 2000, vuelve.» + 14 palabras). La más larga es la 4 (17), partida por los dos puntos. Leer en voz alta antes de la voz."
+  },
+  "N3": {
+    "estado": "✅",
+    "como": "Un dato por intervención, todos colgados de la historia de la flor. La frase 7 lleva `datoFuerte` (silencio antes S9, plano que aguanta M19)."
+  },
+  "N11": {
+    "estado": "✅",
+    "como": "Solo periodos en la voz: «finales del siglo XX», «principios del siglo XX», «los años 2000». Ningún año exacto."
+  },
+  "N17": {
+    "estado": "✅",
+    "como": "Sin datos fáciles de adivinar que pidan pregunta; el gancho ya funciona como pregunta implícita."
+  },
+  "N18": {
+    "estado": "✅",
+    "como": "No hay prueba social en la voz."
+  },
+  "N19": {
+    "estado": "✅",
+    "como": "Única lista: «saber, riqueza y prestigio», en el orden de las fuentes y con peso parecido."
+  },
+  "N20": {
+    "estado": "✅",
+    "como": "Sin cifras grandes en la voz (los 700.000 y los 3.000 de Batang Ai van solo en la descripción, como «casi un tercio» y «unos 3.000»): no aplica."
+  },
+  "N21": {
+    "estado": "✅",
+    "como": "Sin tramo práctico en la voz; la descripción va en segunda persona («descálzate…», «llama al jefe…») y la pregunta final también («¿Tú qué viaje harías…?»)."
+  },
+  "N23": {
+    "estado": "✅",
+    "como": "Mirado en el v2: las frases empiezan por «Entre», «Se llama», «Una», «A finales», «Iba», «Según», «La caza», «Desde», «En Kuching» y «¿Tú». Ninguna por «Y», «Pero», «Entonces» ni «Además». Volver a mirarlo en el .srt cuando exista."
+  },
+  "N24": {
+    "estado": "✅",
+    "como": "El efecto (te hacía hombre) va antes que la causa (bejalai) porque el «por qué» es el gancho: excepción permitida. En la historia: casi se pierde → vuelve."
+  },
+  "N26": {
+    "estado": "✅",
+    "como": "No hay caso concreto con cifra general del mismo dato: no aplica."
+  },
+  "N28": {
+    "estado": "✅",
+    "como": "La flor y el viaje (1-4), lo duro (5-6) y la vuelta (7) van en tramos separados, sin alternar frase a frase."
+  },
+  "N29": {
+    "estado": "✅",
+    "como": "Sin testimonios en la voz: no aplica."
+  },
+  "N30": {
+    "estado": "✅",
+    "como": "Quién lo dice antes del dato («Según la CNN, …») y el contexto temporal antes de la vuelta («Desde los años 2000, vuelve»). Sin cifras exactas."
+  },
+  "N31": {
+    "estado": "✅",
+    "como": "Tras el daño (frase 5, cabezas cobradas), la 6 dice que dejó de ser costumbre y la 7 cómo está hoy el tatuaje. La flor que casi se pierde se cierra con su vuelta."
+  },
+  "N32": {
+    "estado": "✅",
+    "como": "Cada periodo de la voz tiene su anclaje en pantalla: finales del s. XX → «LOS AÑOS DE BARCELONA 92» (escena 3, ahora cabe en 2,5 s); principios del s. XX → «FOTO DE 1912 · EL AÑO DEL TITANIC» (escena 7, ya no parece la fecha del fin); años 2000 → «AÑOS 2000 · LOS DEL EURO» (escena 8). El «SIGLO XIX» de la escena 6 desaparece con el arreglo n.º 1."
+  },
+  "S6": {
+    "estado": "✅",
+    "como": "Sonido por tramos en el guion: gongs o música real en el gancho (solo imagen si es de terceros), música baja en el bucle y la historia (`emocion: fria`), agua y motor real en el río, golpecitos reales o música en el pico (`pico`, `datoFuerte`, `emocion: calida`). `cambioTono` en las escenas 3 y 7 (S8). El tempo lo elige Paco de oído (S5)."
+  },
+  "Y2": {
+    "estado": "✅",
+    "como": "Guion («Qué busca la gente») y expediente §3: autocompletado del 5 dic 2026 en español e inglés («tattoo iban borneo», «iban tattoo» + bunga terung…). Pendiente pasarlo a estudio-titulo.md (Y12, lo mira el script)."
+  },
+  "Y11": {
+    "estado": "❌",
+    "motivo": "Tres propuestas de título y carátula antes de la voz, pero Paco aún no ha elegido (borrador, sin ok-paco.json). El texto está escrito para la 1; si elige la 2 hay que rehacer el gancho (y los 214 m son del Borneo indonesio). Lo decide Paco."
+  },
+  "Y15": {
+    "estado": "✅",
+    "como": "Carátula preparada: «ESTA FLOR» en naranja, caja «IBAN · BORNEO», foto real de John Ragai (2015, CC BY 2.0) con la flor al lado del hombro. Sello, Barlow Condensed y la misma imagen para blog y Web Story se comprueban al hacer la carátula."
+  },
+  "Y19": {
+    "estado": "✅",
+    "como": "Solo la propuesta 3 («la FLOR que casi se pierde») va encuadrada como pérdida."
+  },
+  "Y20": {
+    "estado": "✅",
+    "como": "Arreglo 1 hecho: el título promete un TATUAJE y la frase 1 (0-6 s) dice «esta flor tatuada en el hombro decía: ya eres un hombre». La carátula «ESTA FLOR» se cumple en la misma frase («esta flor»). TikTok cambiado igual."
+  },
+  "Y21": {
+    "estado": "✅",
+    "como": "Mismas formas que el largo de Tatuajes (tatuajes-doc.cjs l. 126-128): «iban de Borneo», «bunga terung», «bejalai», «SARAWAK · BORNEO». Iguales en voz, mapa, título, descripción, hashtags y TikTok."
+  },
+  "P1": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: YouTube sin marca (imágenes reales; la flor es un dibujo que se ve como gráfico); TikTok con etiqueta siempre. «IA» solo en la línea interna de AJUSTES, que no se publica."
+  },
+  "P8": {
+    "estado": "✅",
+    "como": "Vídeo nuevo: no toca nada publicado. Sigue el aviso para Paco (guion, «Pendiente»): el largo de Tatuajes dice «El primer tatuaje… bunga terung» y el expediente (dato 19) lo da como dato en que las fuentes no coinciden. Solo con su OK."
+  },
+  "P16": {
+    "estado": "✅",
+    "como": "Arreglo 7 hecho: la primera línea de la descripción es «Entre los iban de Borneo, el tatuaje de una flor en cada hombro, la bunga terung, decía que un chico ya era un hombre.»: repite la promesa del gancho con la palabra clave («iban de Borneo», «tatuaje»). Igual en EN («flower tattoo»)."
+  },
+  "P17": {
+    "estado": "✅",
+    "como": "Arreglo 8 hecho: YouTube y EN llevan «#BungaTerung #IbanBorneo #Sarawak» (3, del más específico al más genérico). TikTok: «#BungaTerung #IbanBorneo #Sarawak #Tatuajes» (4, mismo orden y el genérico al final; P6 permite 3-5)."
+  },
+  "P19": {
+    "estado": "✅",
+    "como": "Franja «GUÁRDALO Y COMPÁRTELO» a los 20 s, que cae en la frase 4 sobre el río (también con los tiempos corregidos: frase 4 ≈ s. 17-24). La voz acaba con «¿Tú qué viaje harías para ganarte tu flor?». En el comentario fijado, la pregunta va arriba y el 📌 antes de los créditos 📷."
+  },
+  "G4": {
+    "estado": "✅",
+    "como": "No aplica: es para biografías y viajeros; esto es un short de Pueblos sin protagonista."
+  },
+  "_palabras": {
+    "recuento": "107 palabras escritas en las 8 frases del v2 (16 + 11 + 8 + 17 + 15 + 13 + 19 + 8). Dichas, unas 110: «2000» = «dos mil» (+1) y «CNN» = «ce ene ene» (+2); «XX» = «veinte».",
+    "duracion": "110 / 2,4 ≈ 46 s de voz + mapa 2,5 s + silencio 0,75 s + tarjeta 4 s ≈ 53 s. Con las pausas entre bloques (≈ 3-4 s) quedan unos 56-57 s: cabe en 60 s pero con poco margen. No añadir palabras.",
+    "aviso_tiempos": "El arreglo 10 está a medias: la tabla G1 dice «2,4 palabras por segundo» pero los segundos no salen de esa cuenta. Frase 1 (16 palabras) ≈ 6,7 s; frase 2 (11) ≈ 4,6 s; frase 3 (8) ≈ 3,3 s: el mapa empieza hacia el s. 14,5, no el 12,5. Frase 4 (17) ≈ s. 17-24 (la franja de los 20 s sigue cayendo en ella, eso está bien). Después: frase 5 ≈ 24-31, frase 6 ≈ 31-36,5, frase 7 ≈ 36,5-45, pregunta ≈ 45-48,5, silencio y tarjeta hasta ≈ 53."
+  },
+  "_arreglos": [
+    "2 (G1, termina el arreglo 10; SIGUE PENDIENTE). Rehacer los segundos de la tabla «Los 20 primeros segundos» y de la columna Bloque del guion completo con la cuenta de _palabras.aviso_tiempos: 0-6,5 · 6,5-11 · 11-14,5 · mapa 14,5-17 · bejalai 17-24 (franja de los 20 s dentro) · manos 24-31 · fin 31-36,5 · vuelve 36,5-45 · pregunta 45-48,5. Duración total: «≈ 53 s + pausas ≈ 56-57 s». (En la tercera pasada las tablas siguen con 0-6 · 6-10 · 10-12,5 · 15-22… y la duración dice «≈ 52-53 s».)",
+    "3b (montaje, comprobación). El rótulo «BATANG AI · 2010» de *Langboote der Iban* (expediente §4b n.º 17) no tiene el lugar en el expediente (solo «barcas largas iban», 2010); se deduce de la serie de Bethke (n.º 15, Batang Ai NP). Comprobar en la ficha de Commons antes de montar; si no lo dice, rotular solo «BARCAS IBAN · 2010» o sin rótulo. Y comprobar a ojo que la foto de Hose (1912) no enseña cabezas ni trofeos (ya anotado en «Pendiente»)."
+  ]
+}

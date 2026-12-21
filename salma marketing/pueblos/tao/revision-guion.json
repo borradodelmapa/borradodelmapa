@@ -1,0 +1,236 @@
+{
+  "_revisor": "Revisor de guion NUEVO, segunda pasada (ojos frescos: no escribió el guion ni la primera revisión), 5 dic 2026, fase GUION (sin voz ni montaje). Leídos enteros: docs/video-fichas/revisor-guion.md, fichas 1, 2 y 4, docs/pueblos-tao-short-guion-direccion.md (v2), salma marketing/pueblos/tao/expediente.md (incl. §2 Descartados y §7 Riesgos), textos-youtube.txt y la primera revisión (sus 10 _arreglos); filas de video-checklist.md consultadas: N7, N10, M46, P19. No hay .srt: la «voz» es la sección «Texto que va al montaje». Mismas 56 claves que la primera revisión. Arreglos de la primera pasada: 1 hecho (texto nuevo, siempre «barriles», «la isla Orquídea»); 2 hecho («Hasta entonces», fila 5 de Fuentes); 3 hecho («los guardaron», 2016 al rótulo); 4 hecho (una sola versión «+100.000 BARRILES» / «UNAS 8 PISCINAS OLÍMPICAS», fuera «BAJA ACTIVIDAD»); 5 hecho («1996 · AÑO DE LOS JUEGOS DE ATLANTA» + «PROTESTA EN TAIPÉI · 2012»); 6 hecho («PUERTA DEL ALMACÉN · FOTO DE 2017», F23 «LA TRIPULACIÓN · AGOSTO 2026»), pero su segunda línea «DIC. 2026: SIN DESTINO» repite la voz (M46); 7 hecho (título 3 «CRUZARON» en guion y textos); 8 hecho en guion y textos (Siyapen Nganaen; queda comprobar en Commons que F21 es la misma persona, en el acta); 9 hecho (fuera `advertencia`, «Sin zoom de énfasis sobre las pintadas» en Respeto); 10 a medias (la línea de duración omite las pausas y la numeración sigue mezclada). Errores nuevos de los cambios: «Las protestas los frenaron» (el «los» se oye como «muchos», N1) y el rótulo «LAS OBRAS · 1978-1980» sobre una foto de 2014 (N7, N32). | Tercera pasada (revisor nuevo, solo verificación, 5 dic 2026): arreglos 1 (N1), 2 (N7/N32), 3 (M46) y 4 (duración con pausas, «orientativos», numeración del texto de montaje en Hilo y Fuentes, «v2» en textos, «Te leo en comentarios 👇» en guion y textos) hechos, sin errores nuevos → N1, N7, N32, M46 ✅. Queda un detalle de Fuentes (hasta 20 remeros). G1, Y11 y L2 siguen ❌.",
+  "L1": {
+    "estado": "✅",
+    "como": "Serie Pueblos; el título empieza por el pueblo («Tao de Taiwán: …»). La voz cuenta lo que les pusieron sin su conocimiento, la protesta y lo que sigue vivo (la canoa a Filipinas), sin «mira qué raros». Sin IA en imagen (guion l. 3). Cómo visitar con respeto: descripción, «CÓMO IR» y «Con respeto» (normas de la canoa como regla de su cultura, sin juicio)."
+  },
+  "L2": {
+    "estado": "❌",
+    "motivo": "No hay paquete del país Taiwán (guías, página, blog, vídeo de apertura) programado a la vez; la descripción solo enlaza borradodelmapa.com/pueblos. No depende del guion: abrir Taiwán lo deciden Estrategia y Paco. Si se abre, cambiar el enlace de la descripción y del comentario por la guía/página de Taiwán (P18)."
+  },
+  "L3": {
+    "estado": "✅",
+    "como": "Historia de un pueblo dentro de la serie Pueblos del canal de historia y viajes; tarjeta «MÁS PUEBLOS BORRADOS» (fila 12) y lista «Pueblos borrados del mapa» (textos, AJUSTES)."
+  },
+  "F2": {
+    "estado": "✅",
+    "como": "Las 10 frases del «Texto que va al montaje» v2: ninguna primera persona ni nada vivido por Paco (guion l. 3); todo sale del expediente."
+  },
+  "F4": {
+    "estado": "✅",
+    "como": "Frase a frase contra el expediente: 1 sin clavos (§6: Taiwan Today, Taipei Times 2024; matiz Burke «tradicionalmente» en la descripción) · 2 más de cien mil barriles de baja actividad (§17-18: NUSC 97.672 / 100.277; Taipei Times 2019 y 2024) · 3 y 7 perdón de Tsai Ing-wen y «los guardaron sin su conocimiento» (§23: «Sin el conocimiento de la tribu yami, el gobierno almacenó…», Presidencia) · 4 primeros barriles en 1982 (§16: mayo 1982, Wikipedia + Taipei Times 2017) · 5 «Hasta entonces, según el Taipei Times, muchos creían que el almacén era una conservera»: sostenido por §19 (lo creyeron al empezar las obras, se enteraron por la prensa en 1982 → «hasta entonces» correcto), una sola fuente y por eso «según»; respeta §2 (solo «muchos creían», nunca «les mintieron») · 6 «Las protestas …: desde 1996, ni uno más»: sostenido por §20 (en 1996 los vecinos impidieron atracar al barco con 168 barriles y desde entonces no ha llegado ninguno, Taipei Times 2017) + NUSC (recibido hasta feb 1996) + Wikipedia «Orchid Island»: varias fuentes, sin «según» · 8 siguen allí, sin adónde llevarlos (§25: Taipei Times dic 2024 y may 2026, NUSC) · 9 en 2026 cruzaron a Filipinas en canoa hecha a mano (§8: Taipei Times, Focus Taiwan, Reuters; «cruzaron», no «remaron todo el camino»; sin «300 años»). Rótulos: Mundial 82, Atlanta 96, Río 2016 (verdad), «LA TRIPULACIÓN · AGOSTO 2026» (F23, 31 ago 2026). Título 3 ya dice «CRUZARON». Carátula («PERDÓN · LA PRESIDENTA SE LO PIDIÓ»): verdad, §23. Nada de §2 Descartados entra en voz, rótulos ni textos («isla envenenada», arriendo, 27 maderas, UNESCO, peces de hombre/mujer, referéndum)."
+  },
+  "N4": {
+    "estado": "✅",
+    "como": "Las 10 frases: Salma no huele, prueba, camina ni toca; sin hallazgos ni errores fingidos."
+  },
+  "N6": {
+    "estado": "✅",
+    "como": "Sin relleno ni moraleja: el cierre es un dato con fuente (2026, canoa hecha a mano a Filipinas) y después la pregunta P19 y la tarjeta."
+  },
+  "N12": {
+    "estado": "✅",
+    "como": "Primera frase = gancho sin saludo; sin «yo», sin hablar de sí misma ni de Paco; frases cortas (máx. 15 palabras dichas); nada sensorial inventado; capas historia (1982-2016) y país de hoy (siguen allí, canoa 2026); la capa vivida no existe porque Paco no ha ido (F2); fuente dentro del relato («según el Taipei Times»)."
+  },
+  "N13": {
+    "estado": "✅",
+    "como": "No aplica: short de Pueblos, no vídeo de viaje práctico; lo práctico va en la descripción («CÓMO IR»)."
+  },
+  "N33": {
+    "estado": "✅",
+    "como": "Título 1 ★ «canoas SIN CLAVOS y 100.000 barriles» → frases 1 y 2 (0-9,5 s). Carátula «PERDÓN · LA PRESIDENTA SE LO PIDIÓ» → frase 3 (9,5-12 s) y se paga en la 7. Nada de «primero X y luego lo que has venido a ver»."
+  },
+  "N14": {
+    "estado": "✅",
+    "como": "Tono: «de baja actividad» en la misma frase que los barriles; conservera como «muchos creían»; buscados en voz, rótulos y textos «isla envenenada», «radiactiva» a secas, «trampa», «peligro», «ruina»: no salen. Marca `advertencia` quitada de «siguen allí» y anotado «Sin zoom de énfasis sobre las pintadas» (Respeto). Sin música de terror; sin música en el perdón. Contraste almacén → perdón → canoa (N14-7). Cada bloque abre con el cambio (cien mil barriles, 1982, hasta entonces, protestas, perdón, siguen allí, 2026). Cierre con pregunta y tarjeta, sin «eso es todo»."
+  },
+  "F1": {
+    "estado": "✅",
+    "como": "Revisor nuevo de segunda pasada: leídas enteras la ficha revisor-guion.md, las fichas 1, 2 y 4, el guion v2, el expediente, los textos y la primera revisión; filas N7, N10, M46 y P19 consultadas en video-checklist.md (ver _revisor)."
+  },
+  "G1": {
+    "estado": "❌",
+    "motivo": "Los 20 primeros segundos están diseñados aparte (tabla G1, coherente con las filas 1-5 del guion completo y con la franja «GUÁRDALO Y COMPÁRTELO» a los 20 s), pero Paco aún no los ha aprobado (es suyo, F3). No depende del guion: se pone ✅ cuando Paco dé el OK."
+  },
+  "G3": {
+    "estado": "✅",
+    "como": "Apertura «Los tao de Taiwán hacen sus canoas sin clavos» distinta de las de wodaabe, hezhen, iban y mentawai (comparadas en la primera pasada); comparte el esquema «Los X + verbo» con wodaabe, que G3 permite."
+  },
+  "N2": {
+    "estado": "✅",
+    "como": "Gancho útil desde el fotograma 0: clip en movimiento de la botadura (V1, 7l69KXacuMY) y «tao» en el s. 1 (nombre: ['tao'], G2). El segundo exacto del clip está por elegir (acta): se comprueba en el montaje."
+  },
+  "N9": {
+    "estado": "✅",
+    "como": "Gancho (1-2) → promesa (3) → mapa → contexto (1982, conservera) → dato clave/pico (protestas, 1996) → perdón → hoy → cierre con dato (canoa 2026) → pregunta → silencio → tarjeta."
+  },
+  "N15": {
+    "estado": "✅",
+    "como": "Justo tras el gancho, promesa concreta y real: «La presidenta de Taiwán acabó pidiéndoles perdón» (frase 3, F22), pagada en la frase 7."
+  },
+  "N16": {
+    "estado": "✅",
+    "como": "Desde los 3,5 s queda abierto qué pasa con los cien mil barriles; se cierra en la frase 8 «Los barriles siguen allí: Taiwán aún no tiene adónde llevarlos» (verdad, §25; sin alarmismo). El hilo de las canoas del s. 1 se cierra con la canoa de 2026."
+  },
+  "N27": {
+    "estado": "✅",
+    "como": "No es avance de un largo. Cierra con la pregunta P19 «¿Tú remarías hasta otro país?»."
+  },
+  "M1": {
+    "estado": "✅",
+    "como": "Gancho (0-12 s) → mapa España → Taiwán → isla Orquídea (12-14,5 s) → desarrollo (1982, conservera) → pico (protestas, marca pico) → perdón (humano) → hoy → cierre con dato → pregunta → silencio 0,75 s → tarjeta 4 s. En un short la ficha rápida va en las cifras en pantalla."
+  },
+  "M20": {
+    "estado": "✅",
+    "como": "No aplica: es un short."
+  },
+  "M32": {
+    "estado": "✅",
+    "como": "A valorar en el montaje: único gesto de oficio, los remeros levantando o empujando la canoa (V1, segundo a buscar); cámara lenta, si se usa, solo al final de ese gesto. Se comprueba en el montaje."
+  },
+  "M33": {
+    "estado": "✅",
+    "como": "A valorar en el montaje: saltos de tiempo marcados con rótulos de año (1982, 1996, 2016, 2026); corte duro dentro de botadura y protesta, fundido al saltar de época. Se comprueba en el montaje."
+  },
+  "M39": {
+    "estado": "✅",
+    "como": "No aplica: short sin vueltas a un lugar o persona de hace minutos (la botadura vuelve en la pregunta como imagen)."
+  },
+  "M46": {
+    "estado": "✅",
+    "como": "Fila 9: segunda línea «LA LEY DE TRASLADO, PARADA» (expediente §25, Taipei Times 18 may 2026; fila 8 de Fuentes), ya no repite «aún no tiene adónde llevarlos». Fila 10: «12 METROS · HASTA 20 REMEROS» (expediente §8), ya no repite «a Filipinas». Ningún rótulo repite la voz. tercera pasada 5 dic 2026"
+  },
+  "N1": {
+    "estado": "✅",
+    "como": "«Texto que va al montaje» frase 6 y fila 7 de la tabla: «Las protestas frenaron los barriles: desde 1996, ni uno más.»; la frase 7 «los guardaron» se apoya ya en «barriles»; recorte de reserva citado como «frase 6 del texto de montaje». Sin «los frenaron» en ningún sitio. tercera pasada 5 dic 2026"
+  },
+  "N3": {
+    "estado": "✅",
+    "como": "Un dato potente por intervención (cien mil barriles en la 2; 1996 en la 6; la canoa de 2026 en la 9), colgado de la historia; marcas datoFuerte en las filas 2 y 10 (silencio antes, S9)."
+  },
+  "N7": {
+    "estado": "✅",
+    "como": "Fila 6 (conservera): F29 *Aerial view of Yayo* rotulada «ALDEA DE YAYO · FOTO DE 2014» (expediente F29, 2014): lugar y fecha reales, ya no pasa por las obras. Resto de rótulos de foto con su año (2017, 2012, ago 2026). tercera pasada 5 dic 2026"
+  },
+  "N10": {
+    "estado": "✅",
+    "como": "Texto v2: 102 palabras escritas, ≈ 112-113 dichas (1982 y 1996 = 5 palabras cada uno, 2026 = 3, «Tsai Ing-wen» ≈ 3); 624 caracteres. 113 / 2,4 ≈ 47 s de voz + ~2,7 s de pausas entre frases + ~1,2 s de silencios datoFuerte + mapa 2,5 + silencio 0,75 + tarjeta 4 ≈ 58 s ≤ 60. Margen de ~2 s: se confirma midiendo el borrador; si pasa de 58 s, recorte de reserva (_arreglos 1). La línea «Duración estimada» del guion da bien el total pero omite las pausas en la suma (_arreglos 4)."
+  },
+  "N11": {
+    "estado": "✅",
+    "como": "En la voz quedan 1982, 1996 y 2026: las que cierran etapa (llegan, dejan de llegar, hoy). 2016 va en el rótulo."
+  },
+  "N17": {
+    "estado": "✅",
+    "como": "Valorado: el único dato adivinable sería la conservera; como pregunta alargaría una voz con ~2 s de margen (N10). No se usa; la pregunta va al final (P19)."
+  },
+  "N18": {
+    "estado": "✅",
+    "como": "Sin prueba social en la voz ni en los textos."
+  },
+  "N19": {
+    "estado": "✅",
+    "como": "No hay listas en la voz (el gancho son dos ideas en dos frases, la más fuerte al final como giro)."
+  },
+  "N20": {
+    "estado": "✅",
+    "como": "La única cifra grande (más de cien mil barriles) lleva en pantalla «UNAS 8 PISCINAS OLÍMPICAS»: cálculo del expediente §18 rehecho: 97.672 × 208 L ≈ 20,3 M L; piscina 50×25×2 m = 2,5 M L → 8,1; con «UNAS» y sobre lo recibido (no infla). «12 metros» no es cifra grande."
+  },
+  "N21": {
+    "estado": "✅",
+    "como": "Sin tramo práctico en la voz; la pregunta final va en tú; lo práctico de la descripción en tú («no toques», «pide permiso»)."
+  },
+  "N23": {
+    "estado": "✅",
+    "como": "Frase a frase: ninguna empieza por «Y», «Pero», «Entonces» ni «Además». Empiezan por «Los tao», «En su isla», «La presidenta», «En 1982», «Hasta entonces», «Las protestas», «Tsai Ing-wen», «Los barriles», «En 2026», «¿Tú». «Hasta entonces» no es un conector vacío: es el marco temporal que exige F4 (lo creían antes de 1982) y va en dos palabras. Las frases de _arreglos tampoco empiezan por conector."
+  },
+  "N24": {
+    "estado": "✅",
+    "como": "Causa antes que efecto en «Las protestas … : desde 1996, ni uno más». En la 7 el perdón va antes de su motivo porque es el pago de la promesa del gancho; en la 8 «siguen allí» va antes de «no tiene adónde llevarlos» porque cierra el bucle (N16): excepciones permitidas."
+  },
+  "N26": {
+    "estado": "✅",
+    "como": "No hay un caso concreto y una cifra general del mismo dato: no aplica."
+  },
+  "N28": {
+    "estado": "✅",
+    "como": "Datos duros (cien mil, 1982, conservera, 1996) juntos hasta el pico; lo emocional (perdón, humano, sin música) en su tramo; luego hoy y la canoa. La frase 3 es anuncio, no alternancia."
+  },
+  "N29": {
+    "estado": "✅",
+    "como": "No hay testimonios en la voz: no aplica."
+  },
+  "N30": {
+    "estado": "✅",
+    "como": "«En su isla hay más de cien mil barriles…»: el contexto antes de la cifra; «desde 1996, ni uno más» natural."
+  },
+  "N31": {
+    "estado": "✅",
+    "como": "Tras el daño (barriles guardados sin su conocimiento) se dice cómo está hoy: «desde 1996, ni uno más» y «Los barriles siguen allí: Taiwán aún no tiene adónde llevarlos» (§25). La salud no se plantea como peligro en la voz («de baja actividad»); la medición de 2011 bajo el límite y el fondo natural según el NUSC van en la descripción (§22, los dos datos juntos)."
+  },
+  "N32": {
+    "estado": "✅",
+    "como": "Fuera «LAS OBRAS · 1978-1980» de pantalla (el periodo queda en la descripción, línea 25 de textos-youtube.txt); referencias: 1982 Mundial, 1996 Atlanta, 2016 Río; 2014 y 2026 son fechas de foto/recientes. tercera pasada 5 dic 2026"
+  },
+  "S6": {
+    "estado": "✅",
+    "como": "Tramos definidos en el guion: música baja en giro y promesa (silencio antes del dato), mar en 1982 y conservera, voces reales de la protesta en el pico, sin música en el perdón, música baja en «siguen allí» y que sube en la canoa. El tempo lo elige Paco de oído (S5): más lento bajo «siguen allí», más vivo en la canoa. Se comprueba en el montaje."
+  },
+  "Y2": {
+    "estado": "✅",
+    "como": "Guion «Qué busca la gente» y expediente §3: autocompletar en español («pueblo tao» deriva a Taos Pueblo → «tao de Taiwán») e inglés («orchid island taiwan nuclear waste», «tao people batanes/boat»). Y12 (estudio-titulo.md) sigue pendiente en el acta; lo comprueba el script."
+  },
+  "Y11": {
+    "estado": "❌",
+    "motivo": "Título y carátula van primero en el guion con tres propuestas y la recomendada ★ (la 3 ya corregida a «CRUZARON»), pero Paco aún no ha elegido (Y13, suyo). No depende del guion: se pone ✅ cuando Paco elija, antes de generar la voz."
+  },
+  "Y15": {
+    "estado": "✅",
+    "como": "Carátula aún no hecha. El guion deja la marca: «PERDÓN» en naranja, «LA PRESIDENTA SE LO PIDIÓ» en caja, cara de Siyapen Nganaen; Barlow Condensed, bandera, país y sello los pone el generador. Se comprueba en la carátula (y que sea la misma imagen del blog y la Web Story)."
+  },
+  "Y19": {
+    "estado": "✅",
+    "como": "Solo la propuesta 3 va marcada como «lo que se pierde»; no las tres."
+  },
+  "Y20": {
+    "estado": "✅",
+    "como": "Lo que promete el título 1 ★ (canoas sin clavos + 100.000 barriles) son las frases 1 y 2, en los primeros 9,5 s, con «+100.000 BARRILES» en pantalla. La carátula (perdón) está en la frase 3."
+  },
+  "Y21": {
+    "estado": "✅",
+    "como": "Sin vídeos previos de Taiwán ni de los tao en publicaciones-registro.md (primera pasada): este fija la forma. La voz dice ahora «la isla Orquídea» (frase 4) y los textos «la isla Orquídea (Lanyu)» (descripción), «Orchid Island (Lanyu)» (EN), #IslaOrquídea #Lanyu: iguales. El anciano, «Siyapen Nganaen» en guion (F20 y F21, carátula, Respeto) y textos (AJUSTES); comprobar en Commons que F21 es la misma persona queda en el acta del guion."
+  },
+  "P1": {
+    "estado": "✅",
+    "como": "textos-youtube.txt: YouTube «contenido alterado o sintético: NO» (vídeos y fotos reales; la voz de Salma no cuenta); TikTok con etiqueta siempre. «IA» no aparece en título, descripción, etiquetas, comentario, paquete EN ni TikTok (solo en la nota interna de AJUSTES)."
+  },
+  "P8": {
+    "estado": "✅",
+    "como": "Vídeo nuevo; no toca nada publicado."
+  },
+  "P16": {
+    "estado": "✅",
+    "como": "Primeras líneas de la descripción = promesa del gancho con la palabra clave: «Los tao de Taiwán hacen sus canoas sin clavos, y en su isla, la isla Orquídea (Lanyu), se guardan más de 100.000 barriles de residuos nucleares de baja actividad. La presidenta de Taiwán acabó pidiéndoles perdón.» Igual en EN y TikTok."
+  },
+  "P17": {
+    "estado": "✅",
+    "como": "YouTube «#IslaOrquídea #Lanyu #Taiwán», EN «#OrchidIsland #Lanyu #Taiwan», TikTok «#IslaOrquídea #Lanyu #Taiwán #Cultura»: de lo más específico a lo más genérico."
+  },
+  "P19": {
+    "estado": "✅",
+    "como": "Voz: última frase antes de la tarjeta «¿Tú remarías hasta otro país?», concreta y de una línea. Franja a los 20 s «GUÁRDALO Y COMPÁRTELO» sin emoji (forma corta aprobada por Paco el 29 nov, fila P19 de la checklist). Comentario fijado: arriba la pregunta y, antes de los créditos, «📌 Guárdalo para tu viaje y compártelo con quien iría contigo». Contestar en 24 h es de después de publicar."
+  },
+  "G4": {
+    "estado": "✅",
+    "como": "No aplica: G4 es para biografías y viajeros; este short es de la serie Pueblos."
+  },
+  "_palabras": {
+    "texto_actual": "Texto v2: 102 palabras escritas; ≈ 112-113 dichas (1982 y 1996 = 5 cada uno, 2026 = 3, «Tsai Ing-wen» ≈ 3); 624 caracteres.",
+    "duracion_actual": "113 / 2,4 ≈ 47 s de voz + ~2,7 s de pausas + ~1,2 s de silencios datoFuerte + mapa 2,5 + silencio 0,75 + tarjeta 4 ≈ 58 s (≤ 60, margen ~2 s).",
+    "texto_propuesto": "Con _arreglos 1 el número de palabras no cambia (≈ 113 dichas, ≈ 58 s). Si el borrador pasa de 58 s, recorte de reserva (−3 palabras) ≈ 57 s."
+  },
+  "_arreglos": [
+    "Fuentes, fila 9 (menor, F4): añadir «hasta 20 remeros» al dato («ipanitika de 12 m y hasta 20 remeros, hecha a mano…»; expediente §8), porque el rótulo de la fila 10 lo enseña.",
+    "Duración (menor): el guion dice «unas 111 palabras» y la cuenta del revisor anterior daba 113; da igual para el total (57-58 s), mandan los segundos del borrador (ya anotado en el guion)."
+  ]
+}
