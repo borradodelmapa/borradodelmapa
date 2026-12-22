@@ -1381,7 +1381,7 @@ module.exports = [
     cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
   },
   // Short 9:16 · «Viajeros del mundo · 9» (P12/P15; Paco: «Sí, hazlas», 22 dic 2026) · montaje: salma marketing/pueblos/eberhardt-sahara (ULTIMA, v7)
-  // Textos: pueblos/eberhardt-sahara/textos-youtube.txt · datos y fuentes: pueblos/eberhardt-sahara/expediente.md. YouTube: id PENDIENTE, mié 30 dic 2026 a las 16:00 (poner youtube: SOLO cuando sea público).
+  // Textos: pueblos/eberhardt-sahara/textos-youtube.txt · datos y fuentes: pueblos/eberhardt-sahara/expediente.md. YouTube WF0zG2oK5aQ, programado mié 30 dic 2026 a las 16:00 (poner youtube: SOLO cuando sea público).
   // Fuera (❌ en el expediente): quién es su padre (Trofimovski / Rimbaud), quién ordenó el ataque y a qué cofradía pertenecía el agresor (se dice «se discute»), la pena exacta del agresor, cómo murió exactamente (la viga, «salvó a su marido»), «espía de Lyautey», el año de la primera edición de sus libros (se dice «después de su muerte»), su nacionalidad (suiza / rusa: se dice «nacida en Ginebra»).
   // Fuera también (una sola fuente o sin comprobar): «casa de adobe», el día en que apareció el cuerpo, la frase del agresor («Dios lo quiso»), la cita de Lyautey («réfractaire»), la Lista Indicativa de la UNESCO, si la tumba se puede visitar.
   // Fotos fuera: 04 (no es seguro que sea ella), 29 (niño), 19 (dos niños al fondo), 28 (lugar sin comprobar), 02 (duplicada de la 01); la 32 solo recortada, sin el visitante. Las de Biskra se rotulan «Biskra».
