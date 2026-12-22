@@ -1250,7 +1250,7 @@ module.exports = [
     cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
   },
   // Short 9:16 · «Viajeros del mundo · 8» (P12/P15; Paco: «Sí, hazlas», 22 dic 2026) · montaje: salma marketing/pueblos/amundsen-inuit (ULTIMA, v14)
-  // Textos: pueblos/amundsen-inuit/textos-youtube.txt · datos y fuentes: pueblos/amundsen-inuit/expediente.md. YouTube: id PENDIENTE (aún sin subir), mar 29 dic 2026 a las 16:00 (poner youtube: '<id>' SOLO cuando sea público).
+  // Textos: pueblos/amundsen-inuit/textos-youtube.txt · datos y fuentes: pueblos/amundsen-inuit/expediente.md. YouTube C_wWXVaYhBE, programado mar 29 dic 2026 a las 16:00 (poner youtube: SOLO cuando sea público).
   // Fuera (❌ en el expediente): tonelaje del Gjøa, día exacto de llegada a Gjøahavn, «seis» o «siete» tripulantes (se dice «Amundsen y seis hombres más»), el pasaje de las «mujeres a la venta», la sífilis de los inuit del oeste (no son netsilik), que la ropa inuit «ganó» el Polo, que el hijo del ADN fuera de Amundsen, la fecha de la devolución de los 16 objetos, vuelos y horarios como seguros, nombres de alojamiento, horarios del centro.
   // Fotos: sin la 22 (autoría dudosa), sin «Fire inuiter fra Grønland» (inuit de Groenlandia), sin la 04 de A. P. Low (es la de la carátula alt04, otra expedición). La 26 va recortada (sin las dos niñas del público). Pares estéreo: mitad izquierda (_izq).
   {
