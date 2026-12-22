@@ -1123,7 +1123,7 @@ module.exports = [
     cierre: 'Viajeros del mundo: viajeros que contaron lo que vieron, y lo que pasó después.',
   },
   // Short 9:16 · «Viajeros del mundo · 7» (P12/P15; Paco: «Sí, hazlas», 22 dic 2026) · montaje: salma marketing/pueblos/bell-beduinos (ULTIMA, v1)
-  // Textos: pueblos/bell-beduinos/textos-youtube.txt · datos y fuentes: pueblos/bell-beduinos/expediente.md. YouTube: id PENDIENTE (se sube para el mié 23 dic 2026 a las 16:00; poner youtube: '<id>' SOLO cuando sea público).
+  // Textos: pueblos/bell-beduinos/textos-youtube.txt · datos y fuentes: pueblos/bell-beduinos/expediente.md. YouTube fgzGaFUofVg, programado mié 23 dic 2026 a las 16:00 (poner youtube: SOLO cuando sea público).
   // Fuera (❌ en el expediente): «tomada prisionera» como secuestro (se dice «retenida»), la cita «murder is like the spilling of milk», el día exacto de la rendición de Ha'il (2 o 3 nov: solo «1921»), la población de Ha'il, la tasa del visado saudí, cifras exactas de población beduina, qué fue de Ghalib, Sayyah o Ibrahim. Que Bell trazara fronteras o estuviera en Uqair: no se dice.
   // También fuera (⚠ flojos): «I am free and my heart is at rest» (sin confirmar), las «1.800 millas» y «segunda mujer extranjera en Ha'il» (solo Wikipedia), Turkiyyeh, la causa de su muerte, Auda abu Tayi y Aqaba (Wikipedia no lo une a Bell).
   // Las fotos de Matson (1920-21) son beduinos de Transjordania, NO la gente de Bell: se dice en cada pie. Sin 11 (niño en la tienda), 17 (licencia débil) ni 18 (chico en camello). La 09 es de 1907 (Anatolia): rotulada así.
